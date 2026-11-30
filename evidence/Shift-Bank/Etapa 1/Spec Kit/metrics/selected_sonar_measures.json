@@ -1,0 +1,109 @@
+{
+  "analysis": {
+    "stage": "1",
+    "tool": "Spec Kit",
+    "dimension": "D2",
+    "analysis_id": "2714ed87-9fd6-42de-9919-e8e95fcfb9a6",
+    "origin": "retrospective",
+    "project_key": "shift-bank-retro-phase52-e1-speckit",
+    "analysis_date": "2026-11-28T18:57:42+0000",
+    "snapshot_commit": "d827294c1db991ba50055a9de6b36afc43b60fd4",
+    "snapshot_sha256": "ce4653758cc2147d942820529655467b71338e6d8c9bb7e56d0c88db440670cf",
+    "source": "D2/phase_5_2/api_exports/retrospective/e1-speckit/measures.json"
+  },
+  "component": {
+    "key": "shift-bank-retro-phase52-e1-speckit",
+    "qualifier": "TRK",
+    "measures": [
+      {
+        "metric": "complexity",
+        "value": "142"
+      },
+      {
+        "metric": "duplicated_lines_density",
+        "value": "0.0"
+      },
+      {
+        "metric": "software_quality_security_rating",
+        "value": "1.0"
+      },
+      {
+        "metric": "software_quality_security_issues",
+        "value": "0"
+      },
+      {
+        "metric": "software_quality_maintainability_remediation_effort",
+        "value": "107"
+      },
+      {
+        "metric": "sqale_index",
+        "value": "107"
+      },
+      {
+        "metric": "sqale_rating",
+        "value": "1.0"
+      },
+      {
+        "metric": "bugs",
+        "value": "1"
+      },
+      {
+        "metric": "software_quality_reliability_issues",
+        "value": "6"
+      },
+      {
+        "metric": "ncloc",
+        "value": "1216"
+      },
+      {
+        "metric": "software_quality_reliability_rating",
+        "value": "3.0"
+      },
+      {
+        "metric": "lines",
+        "value": "1497"
+      },
+      {
+        "metric": "reliability_rating",
+        "value": "2.0"
+      },
+      {
+        "metric": "code_smells",
+        "value": "23"
+      },
+      {
+        "metric": "software_quality_security_remediation_effort",
+        "value": "0"
+      },
+      {
+        "metric": "security_rating",
+        "value": "1.0"
+      },
+      {
+        "metric": "software_quality_reliability_remediation_effort",
+        "value": "18"
+      },
+      {
+        "metric": "security_hotspots",
+        "value": "0"
+      },
+      {
+        "metric": "cognitive_complexity",
+        "value": "108"
+      },
+      {
+        "metric": "software_quality_maintainability_issues",
+        "value": "23"
+      },
+      {
+        "metric": "vulnerabilities",
+        "value": "0"
+      },
+      {
+        "metric": "software_quality_maintainability_rating",
+        "value": "1.0"
+      }
+    ]
+  },
+  "source_sha256": "e6d822bf70b5c9437814f89c27568c6096ea89420bc7e4d0da37ae6e1f989a1d"
+}

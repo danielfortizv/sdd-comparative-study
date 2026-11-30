@@ -1,0 +1,137 @@
+{
+  "analysis": {
+    "stage": "3",
+    "tool": "Spec Kit",
+    "dimension": "D2",
+    "analysis_id": "26ed703a-58c0-41c2-99fd-c409559f9f63",
+    "origin": "retrospective",
+    "project_key": "shift-bank-retro-phase52-e3-speckit",
+    "analysis_date": "2026-11-28T19:00:58+0000",
+    "snapshot_commit": "d827294c1db991ba50055a9de6b36afc43b60fd4",
+    "snapshot_sha256": "f99747e98f353aef1e1700379df0de9f5f01a343d73dc204266f65dcb8f0dc8d",
+    "source": "D2/phase_5_2/api_exports/retrospective/e3-speckit/measures.json"
+  },
+  "component": {
+    "key": "shift-bank-retro-phase52-e3-speckit",
+    "qualifier": "TRK",
+    "measures": [
+      {
+        "metric": "complexity",
+        "value": "672"
+      },
+      {
+        "metric": "duplicated_lines_density",
+        "value": "0.0"
+      },
+      {
+        "metric": "software_quality_security_rating",
+        "value": "1.0"
+      },
+      {
+        "metric": "software_quality_security_issues",
+        "value": "0"
+      },
+      {
+        "metric": "software_quality_maintainability_remediation_effort",
+        "value": "488"
+      },
+      {
+        "metric": "sqale_index",
+        "value": "478"
+      },
+      {
+        "metric": "sqale_rating",
+        "value": "1.0"
+      },
+      {
+        "metric": "bugs",
+        "value": "3"
+      },
+      {
+        "metric": "lines_to_cover",
+        "value": "3260"
+      },
+      {
+        "metric": "uncovered_conditions",
+        "value": "149"
+      },
+      {
+        "metric": "software_quality_reliability_issues",
+        "value": "20"
+      },
+      {
+        "metric": "branch_coverage",
+        "value": "73.3"
+      },
+      {
+        "metric": "ncloc",
+        "value": "5094"
+      },
+      {
+        "metric": "software_quality_reliability_rating",
+        "value": "4.0"
+      },
+      {
+        "metric": "line_coverage",
+        "value": "76.9"
+      },
+      {
+        "metric": "lines",
+        "value": "6236"
+      },
+      {
+        "metric": "coverage",
+        "value": "76.4"
+      },
+      {
+        "metric": "reliability_rating",
+        "value": "3.0"
+      },
+      {
+        "metric": "code_smells",
+        "value": "64"
+      },
+      {
+        "metric": "software_quality_security_remediation_effort",
+        "value": "0"
+      },
+      {
+        "metric": "security_rating",
+        "value": "1.0"
+      },
+      {
+        "metric": "software_quality_reliability_remediation_effort",
+        "value": "69"
+      },
+      {
+        "metric": "security_hotspots",
+        "value": "0"
+      },
+      {
+        "metric": "uncovered_lines",
+        "value": "753"
+      },
+      {
+        "metric": "cognitive_complexity",
+        "value": "581"
+      },
+      {
+        "metric": "software_quality_maintainability_issues",
+        "value": "66"
+      },
+      {
+        "metric": "vulnerabilities",
+        "value": "0"
+      },
+      {
+        "metric": "conditions_to_cover",
+        "value": "558"
+      },
+      {
+        "metric": "software_quality_maintainability_rating",
+        "value": "1.0"
+      }
+    ]
+  },
+  "source_sha256": "c8a87562b7abeaadd2d62445dcecc5f8823c00800b6107239f5e868d1ff6ae8d"
+}

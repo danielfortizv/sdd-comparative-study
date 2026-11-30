@@ -25,3 +25,15 @@ Las cuatro semillas están en [seeds](../../seeds/). E1 preserva byte a byte la 
 - El manifest conserva rutas históricas, destinos canónicos, excepciones operativas y ubicación del respaldo local. Las utilidades de organización se archivaron fuera del repositorio.
 
 Las rutas con prefijo `~/` se resuelven desde la carpeta del usuario que custodia los originales. El manifiesto indexa los exports restringidos mediante su ruta local, su hash y su condici?n de acceso.
+
+## Demostraciones funcionales retrospectivas
+
+La fase 6 aporta 17 grabaciones de las implementaciones preservadas en el commit d827294c1db991ba50055a9de6b36afc43b60fd4. Los MP4 están en Etapa N/<instrumento>/video/. Son grabaciones silenciosas de ejecución local con datos sintéticos. [Inventario de videos y alcance](video_inventory.csv)
+
+BMAD E1 y OpenSpec E4 conservan el alcance incompleto de sus implementaciones históricas. El inventario identifica la evidencia visual y las limitaciones por caso.
+
+## Sincronización de métricas y evidencias
+
+Los ocho libros bilingües usan los valores académicos seleccionados de LaTeX v3. Consulte [la selección](datos_graficas.csv), [la procedencia](metric_provenance.csv) y [las limitaciones metodológicas](LIMITACIONES_METODOLOGICAS.md). Los archivos por etapa contienen las respuestas SonarQube seleccionadas y las capturas recuperadas.
+
+La [aceptación histórica](functional_compliance_historical.csv), las [observaciones de la fase 5.3](functional_compliance_retrospective.csv) y la [corroboración audiovisual](functional_video_observations.csv) se pueden consultar con sus identificadores de escenario. El [inventario de capturas](screenshot_inventory.csv) vincula las imágenes preservadas. El [registro de feedback](feedback_incidents.csv) documenta las 38 incidencias históricas disponibles.
