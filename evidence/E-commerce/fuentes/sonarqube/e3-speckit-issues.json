@@ -1,0 +1,1250 @@
+{
+  "issues": [
+    {
+      "key": "70d115f8-1fab-4b6c-a035-d1393d30b65a",
+      "rule": "python:S1481",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 31,
+      "hash": "9c5c7403324f3ac66351c15ee59739a9",
+      "textRange": {
+        "startLine": 31,
+        "endLine": 31,
+        "startOffset": 24,
+        "endOffset": 27
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove the unused local variable \"exc\".",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "unused"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "9f1b16b5-4708-4314-9815-907ce74c3150",
+      "rule": "python:S1481",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 177,
+      "hash": "9cf094180991b0f3e6ba19c678c06968",
+      "textRange": {
+        "startLine": 177,
+        "endLine": 177,
+        "startOffset": 28,
+        "endOffset": 31
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove the unused local variable \"exc\".",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "unused"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "a27adfb5-ac09-4a1e-9c09-43f959addc77",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 200,
+      "hash": "39d17585ce62b952a1afedce427d4887",
+      "textRange": {
+        "startLine": 200,
+        "endLine": 200,
+        "startOffset": 30,
+        "endOffset": 82
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+              "textRange": {
+                "startLine": 206,
+                "endLine": 206,
+                "startOffset": 30,
+                "endOffset": 82
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+              "textRange": {
+                "startLine": 295,
+                "endLine": 295,
+                "startOffset": 30,
+                "endOffset": 82
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+              "textRange": {
+                "startLine": 301,
+                "endLine": 301,
+                "startOffset": 30,
+                "endOffset": 82
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+              "textRange": {
+                "startLine": 378,
+                "endLine": 378,
+                "startOffset": 30,
+                "endOffset": 82
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+              "textRange": {
+                "startLine": 384,
+                "endLine": 384,
+                "startOffset": 30,
+                "endOffset": 82
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+              "textRange": {
+                "startLine": 408,
+                "endLine": 408,
+                "startOffset": 30,
+                "endOffset": 82
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:backend/src/main.py",
+              "textRange": {
+                "startLine": 414,
+                "endLine": 414,
+                "startOffset": 30,
+                "endOffset": 82
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Session inactive or invalid token. Please sign in.\" 8 times.",
+      "effort": "16min",
+      "debt": "16min",
+      "author": "",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "574bd746-6fd0-4d2c-bfc5-a97975761937",
+      "rule": "typescript:S1082",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/App.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 54,
+      "hash": "837ac26ca6f38b266ad16a4e703a2035",
+      "textRange": {
+        "startLine": 54,
+        "endLine": 54,
+        "startOffset": 10,
+        "endOffset": 122
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Visible, non-interactive elements with click handlers must have at least one keyboard listener.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "BUG",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "66200bb0-e5ba-4a16-a38c-2ea84e782223",
+      "rule": "typescript:S6847",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/App.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 54,
+      "hash": "837ac26ca6f38b266ad16a4e703a2035",
+      "textRange": {
+        "startLine": 54,
+        "endLine": 54,
+        "startOffset": 10,
+        "endOffset": 122
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Non-interactive elements should not be assigned mouse or keyboard event listeners.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "4305e86b-0d63-40c2-ad14-f56fda5dd611",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/App.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 168,
+      "hash": "bd6958814f06d427f7927b1221cafcbb",
+      "textRange": {
+        "startLine": 168,
+        "endLine": 172,
+        "startOffset": 14,
+        "endOffset": 11
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "0eade0db-0d8b-43c4-9fe9-0b736838900c",
+      "rule": "typescript:S7773",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/Cart.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 55,
+      "hash": "9527af5224dd5771ee31ae6845a33910",
+      "textRange": {
+        "startLine": 55,
+        "endLine": 55,
+        "startOffset": 79,
+        "endOffset": 87
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseInt` over `parseInt`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "convention",
+        "es2015"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "a06bd1d7-22d4-4d0b-a8fb-a98c8b647b8d",
+      "rule": "typescript:S6848",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 62,
+      "hash": "38bc5126cd1dab6578da16bb24d727a6",
+      "textRange": {
+        "startLine": 62,
+        "endLine": 62,
+        "startOffset": 12,
+        "endOffset": 127
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "f9bf60dd-4790-4246-82cb-9dd6e3e2b4d2",
+      "rule": "typescript:S1082",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 62,
+      "hash": "38bc5126cd1dab6578da16bb24d727a6",
+      "textRange": {
+        "startLine": 62,
+        "endLine": 62,
+        "startOffset": 12,
+        "endOffset": 127
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Visible, non-interactive elements with click handlers must have at least one keyboard listener.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "BUG",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "16c18484-1e66-4e56-be09-cf7cf104e4df",
+      "rule": "typescript:S6847",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 68,
+      "hash": "6d918629ae36f1a1a80762bf02a28724",
+      "textRange": {
+        "startLine": 68,
+        "endLine": 68,
+        "startOffset": 14,
+        "endOffset": 146
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Non-interactive elements should not be assigned mouse or keyboard event listeners.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "dd2a423e-2f17-4dae-8925-26bf55b3f0f8",
+      "rule": "typescript:S1082",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 68,
+      "hash": "6d918629ae36f1a1a80762bf02a28724",
+      "textRange": {
+        "startLine": 68,
+        "endLine": 68,
+        "startOffset": 14,
+        "endOffset": 146
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Visible, non-interactive elements with click handlers must have at least one keyboard listener.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "BUG",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "f814333e-8c93-43d7-8107-cd21e9093e1c",
+      "rule": "typescript:S4323",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 6,
+      "hash": "6a127de0d6a552248e7842df6891a38a",
+      "textRange": {
+        "startLine": 6,
+        "endLine": 6,
+        "startOffset": 8,
+        "endOffset": 36
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+              "textRange": {
+                "startLine": 10,
+                "endLine": 10,
+                "startOffset": 35,
+                "endOffset": 63
+              },
+              "msg": "Following occurrence.",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+              "textRange": {
+                "startLine": 18,
+                "endLine": 18,
+                "startOffset": 41,
+                "endOffset": 69
+              },
+              "msg": "Following occurrence.",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Replace this union type with a type alias.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "proficiency"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "68f370e1-e7ca-4855-8b1d-68a011ad6110",
+      "rule": "typescript:S2004",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 22,
+      "hash": "e489f877b3c76adfd25cedddc4bc812d",
+      "textRange": {
+        "startLine": 22,
+        "endLine": 22,
+        "startOffset": 42,
+        "endOffset": 44
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+              "textRange": {
+                "startLine": 15,
+                "endLine": 15,
+                "startOffset": 79,
+                "endOffset": 81
+              },
+              "msg": "Nesting +1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+              "textRange": {
+                "startLine": 18,
+                "endLine": 18,
+                "startOffset": 80,
+                "endOffset": 82
+              },
+              "msg": "Nesting +1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+              "textRange": {
+                "startLine": 21,
+                "endLine": 21,
+                "startOffset": 18,
+                "endOffset": 20
+              },
+              "msg": "Nesting +1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+              "textRange": {
+                "startLine": 22,
+                "endLine": 22,
+                "startOffset": 23,
+                "endOffset": 25
+              },
+              "msg": "Nesting +1",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this code to not nest functions more than 4 levels deep.",
+      "effort": "20min",
+      "debt": "20min",
+      "author": "",
+      "tags": [
+        "brain-overload"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "7db95b97-04ff-45e0-bff6-4eca7d8502da",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 53,
+      "hash": "15c5f39a3efa1392f8b90686c2385d20",
+      "textRange": {
+        "startLine": 53,
+        "endLine": 55,
+        "startOffset": 20,
+        "endOffset": 29
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "d1629191-fe7a-43ae-9fdb-27d622d0ce0c",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/ModeratorDashboard.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 96,
+      "hash": "4b918b7cb55ff7c6957217214716ec4f",
+      "textRange": {
+        "startLine": 96,
+        "endLine": 186,
+        "startOffset": 10,
+        "endOffset": 7
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "2660501f-bd34-42b3-a138-5345e7fb8fc6",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/ModeratorDashboard.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 98,
+      "hash": "37512b438610361bc1cf2399c270c7cf",
+      "textRange": {
+        "startLine": 98,
+        "endLine": 186,
+        "startOffset": 10,
+        "endOffset": 7
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "983631d0-e680-4b54-98df-501a75b0c7ac",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/ProductDetails.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 137,
+      "hash": "bf80dee07187da42f37871b7811de972",
+      "textRange": {
+        "startLine": 137,
+        "endLine": 168,
+        "startOffset": 12,
+        "endOffset": 9
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "df4b6d84-93e2-4f80-9f58-62fa7d1a3080",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/ProductDetails.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 139,
+      "hash": "73387db6d67549d5e208a3698b701231",
+      "textRange": {
+        "startLine": 139,
+        "endLine": 168,
+        "startOffset": 12,
+        "endOffset": 9
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "99980d13-0f02-44df-b0a1-fd2b1775bf0c",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/ProductDetails.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 174,
+      "hash": "372b8319735db30a1c824d0bb1c0acee",
+      "textRange": {
+        "startLine": 174,
+        "endLine": 174,
+        "startOffset": 11,
+        "endOffset": 27
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "bb554f01-c7bb-436f-8e08-e683b634e0a7",
+      "rule": "typescript:S7773",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/components/ProductDetails.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 194,
+      "hash": "61cfe98e17415aa3dd7f9afb386c436d",
+      "textRange": {
+        "startLine": 194,
+        "endLine": 194,
+        "startOffset": 45,
+        "endOffset": 53
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseInt` over `parseInt`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "convention",
+        "es2015"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "782138a8-e5bc-4c46-9d02-7d962777f6e1",
+      "rule": "css:S7924",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/index.css",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 141,
+      "hash": "3562354acba5b15d20a7d95304b75640",
+      "textRange": {
+        "startLine": 141,
+        "endLine": 141,
+        "startOffset": 0,
+        "endOffset": 28
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Text does not meet the minimal contrast requirement with its background.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "css",
+        "accessibility",
+        "wcag",
+        "contrast"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "4b62a440-773b-4c38-bde7-2960bf39962e",
+      "rule": "css:S7924",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/index.css",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 254,
+      "hash": "f0a97dba5ca23e235f549f00992359f0",
+      "textRange": {
+        "startLine": 254,
+        "endLine": 254,
+        "startOffset": 0,
+        "endOffset": 17
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Text does not meet the minimal contrast requirement with its background.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "css",
+        "accessibility",
+        "wcag",
+        "contrast"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "216064ab-6a00-42ce-8bcf-64056803ea66",
+      "rule": "typescript:S4325",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-speckit-20261109:frontend/src/index.tsx",
+      "project": "ecommerce-e3-speckit-20261109",
+      "line": 7,
+      "hash": "e16307dfc581dfa3354713b34fff5124",
+      "textRange": {
+        "startLine": 7,
+        "endLine": 7,
+        "startOffset": 2,
+        "endOffset": 48
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "This assertion is unnecessary since it does not change the type of the expression.",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "redundant"
+      ],
+      "creationDate": "2026-11-09T10:54:57-0500",
+      "updateDate": "2026-11-09T10:54:57-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    }
+  ],
+  "total": 23
+}

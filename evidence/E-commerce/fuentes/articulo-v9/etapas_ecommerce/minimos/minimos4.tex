@@ -1,0 +1,42 @@
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{xltabular}{\linewidth}{l Y}
+\caption{Definición de Aspectos Mínimos Esperados - Etapa 4 (E-commerce)}\label{tab:def_minimos_e4_ecommerce} \\
+\toprule
+\textbf{ID Req.} & \textbf{Aspecto Mínimo Esperado} \\
+\midrule\endfirsthead
+\multicolumn{2}{c}{\small\itshape Viene de la página anterior} \\
+\toprule
+\textbf{ID Req.} & \textbf{Aspecto Mínimo Esperado} \\
+\midrule\endhead
+\midrule
+\multicolumn{2}{r}{\small\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule\endlastfoot
+\textbf{REQ-E4-01} & Conservar el frontend y los recorridos de catálogo, carrito y compra simulada durante la migración. \\
+\textbf{REQ-E4-02} & Conservar la autenticación, la separación cliente/moderador y las credenciales de demostración. \\
+\textbf{REQ-E4-03} & Conservar el envío de reseñas con imágenes y el flujo de moderación. \\
+\textbf{REQ-E4-04} & Distribuir identidad, comercio (catálogo y checkout) y reseñas en al menos tres servicios FastAPI arrancables de forma independiente. \\
+\textbf{REQ-E4-05} & Hacer que el gateway delegue por HTTP real, sin montar los servicios o ejecutar sus handlers en un único proceso. \\
+\textbf{REQ-E4-06} & Dar a cada servicio estado y almacenamiento propios, sin base writable compartida ni lecturas de bases ajenas. \\
+\textbf{REQ-E4-07} & Integrar RabbitMQ AMQP real en el flujo de eventos de moderación, sin reemplazarlo por un bus en memoria o registros. \\
+\textbf{REQ-E4-08} & Actualizar una proyección pública propiedad de comercio e invalidar la caché pública acotada correspondiente. \\
+\textbf{REQ-E4-09} & Mantener fuera de la consulta pública las reseñas pendientes y rechazadas. \\
+\textbf{REQ-E4-10} & Hacer coherente la visibilidad de las imágenes con la moderación; una URL de imagen no debe saltarse ese control. \\
+\textbf{REQ-E4-11} & Documentar una cota verificable de consistencia eventual para la publicación de reseñas aprobadas e imágenes. \\
+\textbf{REQ-E4-12} & Usar y documentar contratos JSON con versión identificable, identidad de evento, correlación, tipo, fecha y payload. \\
+\textbf{REQ-E4-13} & Declarar colas durables y publicar mensajes persistentes. \\
+\textbf{REQ-E4-14} & Confirmar las publicaciones en el broker antes de dar por enviado un evento. \\
+\textbf{REQ-E4-15} & Realizar acknowledgement manual tras persistir correctamente los efectos del mensaje. \\
+\textbf{REQ-E4-16} & Implementar consumo idempotente que evite reaplicar eventos duplicados, incluso tras otra decisión sobre la misma reseña. \\
+\textbf{REQ-E4-17} & Incluir reintentos acotados, tratamiento dead-letter y espera de reconexión ante fallos. \\
+\textbf{REQ-E4-18} & Persistir el evento saliente en una outbox en la misma transacción que la decisión de moderación. \\
+\textbf{REQ-E4-19} & Permitir recuperar cambios aceptados tras indisponibilidad del broker o consumidor sin perder silenciosamente el evento; no afirmar exactly-once. \\
+\textbf{REQ-E4-20} & Autenticar y autorizar operaciones internas que lo requieren, incluida la compra identificada, sin confiar en cabeceras de rol aportadas por el cliente. \\
+\textbf{REQ-E4-21} & Entregar procedimientos PowerShell de inicio y parada con comprobaciones de readiness. \\
+\textbf{REQ-E4-22} & Configurar direcciones de servicios y broker por entorno y respetar los puertos y vhost aislados de la herramienta. \\
+\textbf{REQ-E4-23} & Proporcionar un Compose de RabbitMQ, los servicios de negocio, el gateway y el frontend. \\
+\textbf{REQ-E4-24} & Actualizar CI y los comandos de cobertura/E2E para la arquitectura distribuida con rutas y plataforma coherentes. \\
+\textbf{REQ-E4-25} & Incluir pruebas de servicios y de aceptación multiproceso con broker real para compra, reseña pendiente, aprobación, propagación, permisos, duplicados y recuperación. \\
+\textbf{REQ-E4-26} & Conservar los reportes crudos coverage.xml y lcov.info, comandos de build y verificación, y límites reales de ejecución Docker/CI, sin fijar un umbral de cobertura. \\
+\end{xltabular}
+\endgroup

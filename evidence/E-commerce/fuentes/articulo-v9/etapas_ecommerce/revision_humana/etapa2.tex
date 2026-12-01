@@ -1,0 +1,43 @@
+Los inconvenientes de la implementación se presentan por herramienta. La relevancia es crítica si el fallo impide visualizar la tienda, alta si bloquea un flujo o compromete datos, y media si dificulta la operación o la experiencia.
+
+BMAD no aplica: únicamente se desarrolló en la etapa 1.
+
+El alcance técnico de la revisión se detalla en el apéndice~\ref{app:ec-human-review}.
+
+\paragraph{OpenSpec.} No se identificaron inconvenientes adicionales del código para esta herramienta en esta etapa.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- Spec Kit, E2 (E-commerce)}\label{tab:ec-human-e2-speckit}\label{tab:ec-human-e2}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Login accesible solo desde el checkout & Alta & \textit{Persistente.} La portada no ofrece una entrada directa al inicio de sesión. El formulario de autenticación solo se abre después de añadir productos e intentar continuar al checkout. También el moderador debe pasar por ese recorrido para acceder a la moderación. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Tessl.} No se identificaron inconvenientes adicionales del código para esta herramienta en esta etapa.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- Kiro, E2 (E-commerce)}\label{tab:ec-human-e2-kiro}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Dependencia de Picsum sin respaldo local & Alta & \textit{Persistente.} El catálogo conserva seis URLs externas de Picsum sin imágenes locales de respaldo. Las imágenes no se visualizaron durante el uso de esta etapa. Ante una carga fallida, la interfaz no dispone de una fuente alternativa para mostrar las fotografías de los productos. \\
+2 & Registro muestra sesión sin abrirla en servidor & Alta & \textit{Persistente.} La interfaz muestra una sesión iniciada después del registro, pero el servidor únicamente crea la cuenta. El envío de reseñas puede rechazarse por falta de autenticación. Es necesario cerrar la sesión aparente e iniciar sesión realmente para alinear el estado del cliente con el servidor. \\
+3 & Secciones acumuladas en una única página & Media & \textit{Persistente.} El componente principal monta a la vez catálogo, carrito, cuenta, checkout y moderación. La navegación por anclas conserva los formularios acumulados en una página extensa, lo que dificulta identificar la tarea activa y organizar el recorrido de compra. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier

@@ -1,0 +1,113 @@
+{
+  "stage": 3,
+  "tool": "Spec Kit",
+  "date": "2026-11-09T15:54:49.575907+00:00",
+  "scope": "active production roots; tests/configs/retained obsolete monoliths excluded; original source not modified",
+  "roots": [
+    "frontend/src",
+    "backend/src"
+  ],
+  "files": [
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "111b3770980df7d9586ce96afcf94c78c9d3d725eeb59cc0c2da2e596f756363"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "sha256": "242916fa978c698b26a7383d7d4c7779f4afb77b122dd79cc333e54e19d1ff1f"
+    },
+    {
+      "path": "frontend/src/index.tsx",
+      "sha256": "f9e1a2fdaf7eca4fcea81de8306f5a0afca490493f402d5e0077607791f00f07"
+    },
+    {
+      "path": "frontend/src/setupTests.ts",
+      "sha256": "c630b70e0f17b0fddf547079fd2ec64e6d677252588037f873f1008f307f49b9"
+    },
+    {
+      "path": "frontend/src/components/AuthStatus.tsx",
+      "sha256": "6c0e6af7f20a426ddb5c507a16aeb063c84cb3957a2fb26c808b47f9c64c6d8d"
+    },
+    {
+      "path": "frontend/src/components/Cart.tsx",
+      "sha256": "46f40da35bb891754eef7202736083ec8df76096f244b52c2db7f1809a231b2c"
+    },
+    {
+      "path": "frontend/src/components/Catalog.tsx",
+      "sha256": "bffbb856149823af7ea5ada5c92392fd045b972026059d4c01abddf950b0cd6d"
+    },
+    {
+      "path": "frontend/src/components/CheckoutForm.tsx",
+      "sha256": "7805f7ba5d1c5743ab76d81c1eb17f0639b9d2dc86997d03cd1f84b7247a0885"
+    },
+    {
+      "path": "frontend/src/components/CheckoutSummary.tsx",
+      "sha256": "5b316c4714e98d8fb3b9327217c8eb93b07f040ae37d25f9b9dd80e13a6c75a4"
+    },
+    {
+      "path": "frontend/src/components/ConfirmationScreen.tsx",
+      "sha256": "8e672c15760cab03e74340190249d9d212427f79a3ad150a02a4daf63329ee2d"
+    },
+    {
+      "path": "frontend/src/components/FeedbackToast.tsx",
+      "sha256": "f6dbcba9ef196e29b90dadc6196b5dc7355e043b6c0425e8181e9e1c953c4f24"
+    },
+    {
+      "path": "frontend/src/components/ModeratorDashboard.tsx",
+      "sha256": "ec7139f3038a77785b1a11d93e9ad4bcd6029cd88a210fc3280dbbc593a35999"
+    },
+    {
+      "path": "frontend/src/components/ProductDetails.tsx",
+      "sha256": "efebf3681203f2fe8fc386b17c67d99fc2cec3d9a2b1a0ff7f59b90ab2311270"
+    },
+    {
+      "path": "frontend/src/components/RegisterForm.tsx",
+      "sha256": "f4f42e0614e3e93d9ce6beadb6713c7fa200c5e191353514657325011abc0325"
+    },
+    {
+      "path": "frontend/src/components/SignInForm.tsx",
+      "sha256": "b2d10a6ff44953bc02506953ec07dd707637f848715f13d0a2337734045181f0"
+    },
+    {
+      "path": "frontend/src/components/StateFallbacks.tsx",
+      "sha256": "ebea43ab4f3fd59fd25168d3f2e2307dfb2b75b910d358ac4333fdbdfb160ffc"
+    },
+    {
+      "path": "frontend/src/context/AuthContext.tsx",
+      "sha256": "de9623597c6764804d8539a0782fc5557f3291be77d544ab471f690d185bfc21"
+    },
+    {
+      "path": "frontend/src/context/CartContext.tsx",
+      "sha256": "39450273663afe33959436823e34283fe32070fb5a8f5aa4334d329e4ff0f059"
+    },
+    {
+      "path": "frontend/src/pages/CatalogPage.tsx",
+      "sha256": "930de56b4c90b5e70d283f79c025294a8d590c30393cc484de8b4abba2edc7e4"
+    },
+    {
+      "path": "frontend/src/pages/CheckoutPage.tsx",
+      "sha256": "d87b660807a3e8a37c08e5d7759fc0a85a3d947f91443a0a0a8e561caa828880"
+    },
+    {
+      "path": "frontend/src/services/api.ts",
+      "sha256": "d8d1b7273706943e6cd020ea2c5beac650884b2eefc07ba7d7b6dfb52814e878"
+    },
+    {
+      "path": "backend/src/cache.py",
+      "sha256": "3901072e7d27a28debde6034a18e2efe7f3856b27d3024c1227a69e8356f8b19"
+    },
+    {
+      "path": "backend/src/main.py",
+      "sha256": "9f8b86800cb9ad107517e83de2d497d6004b7283775fec219967aa218652981c"
+    },
+    {
+      "path": "backend/src/security.py",
+      "sha256": "f497b5120245504dc34d81546e5cb757efe6013ebcd0144eea676ee3161ebbab"
+    },
+    {
+      "path": "backend/src/storage.py",
+      "sha256": "04e67983ca1bc3f6083564f4955bac252ce0fc7b0e028d9420c6c962578012ab"
+    }
+  ],
+  "coverage_remapping": "Only files present in copied production scope, paths remapped; inherited reports not rerun."
+}

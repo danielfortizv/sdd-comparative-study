@@ -1,0 +1,73 @@
+{
+  "stage": 3,
+  "tool": "Tessl",
+  "date": "2026-11-09T15:55:25.387501+00:00",
+  "scope": "active production roots; tests/configs/retained obsolete monoliths excluded; original source not modified",
+  "roots": [
+    "frontend/src",
+    "backend/app"
+  ],
+  "files": [
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "8a8134c4aa43de3f1ae898f4371c97cecb4b31de660469e1f2038cf533e0b406"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "sha256": "57b690c23480a686c856144f1d44d79309019b123f7b139d1dd4da42f4b1b3a1"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "1a2c80094fecd6b181676d20c622bdae01eb6680429428274d9ee37e4f96036b"
+    },
+    {
+      "path": "frontend/src/components/Auth.tsx",
+      "sha256": "b026d07af6e9abbe9fdba1ded033bbc01909d4cb6de009d1b814cb774980ca05"
+    },
+    {
+      "path": "frontend/src/components/Cart.tsx",
+      "sha256": "eb56b47bfc5b57b32d0cd85ae111dd5971c19f8dd3dbb82888dd4ddab06a5869"
+    },
+    {
+      "path": "frontend/src/components/Catalog.tsx",
+      "sha256": "a03501fb235d02d4e367e6b5a7ca78ff76157e801529fee317753bfeb048e590"
+    },
+    {
+      "path": "frontend/src/components/Checkout.tsx",
+      "sha256": "995f3930d98742557311d09799a499f175f3c1a2d24f0b443c46844489e30cac"
+    },
+    {
+      "path": "frontend/src/components/Header.tsx",
+      "sha256": "da890c0494cc3dc71e973e1f48eccfddc5e96ed93f0f24a9d4a0dd2227dfdf75"
+    },
+    {
+      "path": "frontend/src/components/Moderation.tsx",
+      "sha256": "3fecdaa3a1ba40f8ff392f875498444a52e100edb23fda9ba332f4145a4274f0"
+    },
+    {
+      "path": "frontend/src/context/AppContext.tsx",
+      "sha256": "f021c781b5c891c3a8646fb7b97eaed643bea3f426d42cf7c216ad158b9ca338"
+    },
+    {
+      "path": "backend/app/auth.py",
+      "sha256": "32cc333c7c7e92e8fdf718ca37290aa75a29a6d28e1c8111ed12a9f8acdd8253"
+    },
+    {
+      "path": "backend/app/cache.py",
+      "sha256": "c5f5ef4377a2cfdd91d610cb2d3c95c7f38abcb028be5ccaf30c3de4d64bffa3"
+    },
+    {
+      "path": "backend/app/database.py",
+      "sha256": "dc0aaba2a3ce87ae29803abcd60ac354747f74da32986915265d86b414292fd2"
+    },
+    {
+      "path": "backend/app/main.py",
+      "sha256": "1d816fd023988f8580273860048db546b1e00ee3d8d242cd97cd5283f8f6d1d8"
+    },
+    {
+      "path": "backend/app/models.py",
+      "sha256": "94973b9cb8e3090ca9ff752afab420cc00c4cc4692c068b45a6a5f0500347b87"
+    }
+  ],
+  "coverage_remapping": "Only files present in copied production scope, paths remapped; inherited reports not rerun."
+}

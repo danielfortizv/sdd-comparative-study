@@ -1,0 +1,28 @@
+\subsection{Cobertura de líneas desde la primera etapa}
+\label{app:ec-coverage}
+La cobertura se informa desde E1, separando su medición de la existencia de una exigencia en la semilla. Se utiliza \texttt{line\_coverage} de SonarQube para mantener la misma métrica de las tablas de E3 y E4. El porcentaje no se obtiene promediando frontend y backend, y no se intercambia con la cobertura compuesta \texttt{coverage}, que también puede incluir condiciones.
+
+\begin{table}[H]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Cobertura de líneas recuperada de los informes SonarQube -- E-commerce E1}
+\label{tab:ec-coverage-trace-e1}
+\begin{tabularx}{\linewidth}{l Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{Líneas cubiertas / medibles} & \textbf{Cobertura (\%)} \\
+\midrule
+OpenSpec & 912 / 1028 & 88,70 \\
+Spec Kit & 1131 / 1167 & 96,90 \\
+Tessl & 753 / 773 & 97,40 \\
+BMAD & 523 / 587 & 89,10 \\
+Kiro & 1041 / 1163 & 89,50 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Los escaneos de E1 incorporan pruebas complementarias de evaluación sobre las implementaciones. Por ello, la cobertura de esta línea base no debe atribuirse exclusivamente a las pruebas incluidas por cada herramienta. Tampoco demuestra ausencia de defectos: en Spec Kit E1, las pruebas de componentes pueden cubrir código aunque falte el archivo HTML necesario para arrancar el frontend completo. Los valores publicados conservan el redondeo de SonarQube.
+
+En E2 no se recuperaron informes válidos de cobertura. Los escaneos existentes no configuraron la importación de XML de backend ni de LCOV de frontend; el 0\% registrado en esas condiciones no demuestra que se ejecutaran pruebas con cobertura nula. Para esta etapa se presenta una estimación orientativa, identificada expresamente en la cabecera y en la nota de la tabla:
+\[
+\widehat{\mathrm{Cob}}_{E2}=\frac{\mathrm{Cob}_{E1}+\mathrm{Cob}_{E3}}{2}.
+\]
+Este promedio aritmético no constituye un resultado de pruebas ni una estimación estadística validada. Las suites y el código cambian entre etapas, por lo que no puede asegurarse que el valor represente la cobertura real de E2. Se excluye de la evaluación de cumplimiento y del cálculo de variaciones E1--E2 y E2--E3. BMAD únicamente tiene implementación en E1. En E3 y E4 se conservan los porcentajes medidos y su alcance de líneas de producción.

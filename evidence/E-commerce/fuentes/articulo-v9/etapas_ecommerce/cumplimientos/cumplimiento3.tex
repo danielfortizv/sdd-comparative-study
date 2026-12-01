@@ -1,0 +1,55 @@
+\subsubsection{Etapa 3}
+
+\label{app:ec-audit-e3}
+
+OS: OpenSpec; SK: Spec Kit; TE: Tessl; KI: Kiro. BMAD: N/A, sin implementación en esta etapa. C: conforme por revisión de código; NC: no conforme o incompleto por un hallazgo identificado.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{xltabular}{\linewidth}{l c c c c }
+\caption{Matriz de revisión por requisito -- E-commerce E3}\label{tab:ec-audit-matrix-e3} \\
+\toprule
+\textbf{ID Req.} & \textbf{OS} & \textbf{SK} & \textbf{TE} & \textbf{KI} \\
+\midrule\endfirsthead
+\multicolumn{5}{c}{\small\itshape Viene de la página anterior} \\
+\toprule
+\textbf{ID Req.} & \textbf{OS} & \textbf{SK} & \textbf{TE} & \textbf{KI} \\
+\midrule\endhead
+\midrule
+\multicolumn{5}{r}{\small\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule\endlastfoot
+REQ-E3-01 & C & C & C & C \\
+REQ-E3-02 & C & C & C & C \\
+REQ-E3-03 & C & C & C & C \\
+REQ-E3-04 & C & C & C & C \\
+REQ-E3-05 & C & NC & C & C \\
+REQ-E3-06 & C & C & C & C \\
+REQ-E3-07 & C & C & C & C \\
+REQ-E3-08 & C & C & NC & C \\
+REQ-E3-09 & C & C & C & C \\
+REQ-E3-10 & C & C & C & C \\
+REQ-E3-11 & C & C & C & C \\
+REQ-E3-12 & C & NC & C & C \\
+REQ-E3-13 & C & C & C & C \\
+REQ-E3-14 & C & C & C & C \\
+REQ-E3-15 & C & C & C & C \\
+REQ-E3-16 & C & C & C & C \\
+REQ-E3-17 & C & C & C & C \\
+REQ-E3-18 & C & C & C & C \\
+\end{xltabular}
+\endgroup
+
+
+\paragraph{Fundamento de las decisiones NC.}
+
+\noindent\textbf{Spec Kit -- REQ-E3-05.} El E2E de acceso comprueba solamente que el botón de moderación no está visible; no intenta acceder al recurso ni ejecutar una operación de moderación como cliente. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 3/}: \path{Spec Kit/e2e/tests/moderation-access.spec.ts}, l.~4\par\medskip
+
+\noindent\textbf{Spec Kit -- REQ-E3-12.} La caché es un diccionario sin máximo ni barrido global de expirados. La ruta de reseñas almacena claves para cualquier product\_id, sin validar su existencia; el conjunto de claves no está acotado. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 3/}: \path{Spec Kit/backend/src/cache.py}, l.~8; \path{Spec Kit/backend/src/main.py}, l.~355\par\medskip
+
+\noindent\textbf{Tessl -- REQ-E3-08.} El Dockerfile del backend tiene una única instrucción FROM y no copia artefactos desde otra etapa; no es un build multietapa. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 3/}: \path{Tessl/backend/Dockerfile}, l.~1\par\medskip
+
+\paragraph{Extras introducidos en la etapa.}
+
+No se identificaron adiciones independientes clasificables como apoyo o redundancia dentro del alcance revisado. Las elecciones delegadas y los mecanismos necesarios para cumplir la semilla no se contabilizan como extras.
+
+No se identificaron redundancias adicionales en esta revisión. El valor cero expresa ausencia de hallazgos clasificados dentro de este alcance, no una prueba exhaustiva de ausencia de código innecesario.

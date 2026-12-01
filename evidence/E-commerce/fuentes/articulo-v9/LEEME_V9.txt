@@ -1,0 +1,17 @@
+V9 - PROMEDIOS ORIENTATIVOS DE COBERTURA EN E2
+
+PARA OVERLEAF
+Reemplazar completa la carpeta etapas_ecommerce y compilar articulo_practico/articulo_main.tex.
+
+E2: VALORES ESTIMADOS, NO MEDIDOS
+OpenSpec: 50,75 %
+Spec Kit: 86,60 %
+Tessl: 54,90 %
+Kiro: 85,50 %
+BMAD: no desarrollado en E2.
+
+Cada valor es el promedio aritmético entre los porcentajes medidos de E1 y E3 de esa herramienta. La tabla indica cobertura estimada en el título y la cabecera, y presenta una nota con la fórmula y su alcance. El apéndice distingue expresamente estos promedios de los resultados de pruebas. No son estimaciones estadísticas validadas; las suites y el código cambian entre etapas. Se excluyen del cumplimiento y de los cálculos de variación.
+
+Solo se modificaron etapa2.tex y cobertura/trazabilidad.tex respecto de V8. Las mediciones de E1/E3/E4, las gráficas, tendencias, tablas funcionales, capturas y revisión humana se conservan. V8 y su ZIP permanecen intactos.
+
+vista_previa_estimacion.pdf muestra la tabla actualizada, compilada y revisada visualmente. El ZIP contiene únicamente etapas_ecommerce. La auditoría conserva el cálculo reproducible y las fuentes recuperadas de E1; no es necesario subirla a Overleaf.

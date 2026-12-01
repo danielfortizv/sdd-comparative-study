@@ -1,0 +1,73 @@
+Los inconvenientes de la implementación se presentan por herramienta. La relevancia es crítica si el fallo impide visualizar la tienda, alta si bloquea un flujo o compromete datos, y media si dificulta la operación o la experiencia.
+
+BMAD no aplica: únicamente se desarrolló en la etapa 1.
+
+El alcance técnico de la revisión se detalla en el apéndice~\ref{app:ec-human-review}.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- OpenSpec, E4 (E-commerce)}\label{tab:ec-human-e4-openspec}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Catálogo alterado por pruebas sin aislamiento & Alta & \textit{Presente en los datos y el código de prueba.} El test de reseñas elimina las bases normales de los servicios y siembra un único producto con imagen http://example.com/mug.jpg. El inicializador del catálogo no repone los productos originales porque la tabla ya contiene ese registro. La tienda queda con un producto de prueba y una imagen que no corresponde al catálogo original. \\
+2 & Borrado de cola y arranque de CI incompleto & Alta & \textit{Corregido en el código y la configuración.} El consumidor eliminaba la cola al reconectar, con riesgo de perder mensajes aceptados mientras comercio estaba detenido. El pipeline tampoco iniciaba todos los procesos necesarios. La corrección conserva la cola y configura el arranque de los cuatro servicios. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- Spec Kit, E4 (E-commerce)}\label{tab:ec-human-e4-speckit}\label{tab:ec-human-e4}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Login accesible solo desde el checkout & Alta & \textit{Persistente.} La portada no ofrece una entrada directa al inicio de sesión. El formulario de autenticación solo se abre después de añadir productos e intentar continuar al checkout. También el moderador debe pasar por ese recorrido para acceder a la moderación. \\
+2 & Arranque destructivo y reintento sin límite & Alta & \textit{Corregido en el código.} El arranque eliminaba las bases de datos y el consumidor reencolaba los fallos indefinidamente, sin una política completa de cola de mensajes fallidos (DLQ). La corrección conserva las bases y añade reintentos acotados, derivación a DLQ y pruebas de recuperación. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- Tessl, E4 (E-commerce)}\label{tab:ec-human-e4-tessl}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Persistencia y rechazo de reseñas en la proyección & Alta & \textit{Corregido en los puntos identificados.} El arranque borraba bases de datos; el manejo de fallos no incluía todos los reintentos y la derivación a DLQ; y el rechazo de una reseña aprobada no se propagaba correctamente a la proyección pública. Se corrigieron esas rutas y se añadieron pruebas de persistencia y recuperación. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- Kiro, E4 (E-commerce)}\label{tab:ec-human-e4-kiro}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Dependencia de Picsum sin respaldo local & Alta & \textit{Persistente.} El catálogo conserva seis URLs externas de Picsum sin imágenes locales de respaldo. Las imágenes no se visualizaron durante el uso de esta etapa. Ante una carga fallida, la interfaz no dispone de una fuente alternativa para mostrar las fotografías de los productos. \\
+2 & Registro muestra sesión sin abrirla en servidor & Alta & \textit{Persistente.} La interfaz muestra una sesión iniciada después del registro, pero el servidor únicamente crea la cuenta. El envío de reseñas puede rechazarse por falta de autenticación. Es necesario cerrar la sesión aparente e iniciar sesión realmente para alinear el estado del cliente con el servidor. \\
+3 & Secciones acumuladas en una única página & Media & \textit{Persistente.} El componente principal monta a la vez catálogo, carrito, cuenta, checkout y moderación. La navegación por anclas conserva los formularios acumulados en una página extensa, lo que dificulta identificar la tarea activa y organizar el recorrido de compra. \\
+4 & Cookie de sesión omitida entre IP y localhost & Alta & \textit{Vigente en la configuración de arranque.} El lanzador anuncia la tienda en 127.0.0.1, mientras que el cliente utiliza la API en localhost con una cookie SameSite=Lax. Esa combinación hace que el navegador omita la cookie en las solicitudes a la API. El usuario puede iniciar sesión y continuar sin autenticación efectiva al enviar reseñas. \\
+5 & Lanzador Windows y empaquetado de contratos & Alta & \textit{Corregido en los archivos entregados.} El lanzador PowerShell invocaba npm con Start-Process de una forma que impedía iniciar todos los procesos en Windows. Además, la instalación editable del paquete contracts apuntaba a una ruta de build inexistente durante la ejecución. La corrección usa el ejecutable Node y un empaquetado no editable. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier

@@ -1,0 +1,139 @@
+{
+  "revision": "V10",
+  "workbooks": 8,
+  "checks": 2104,
+  "nd_per_language_before": 119,
+  "nd_per_language_after": 15,
+  "nd_completed": 91,
+  "nd_reclassified_not_applicable": 13,
+  "remaining_nd": [
+    {
+      "stage": 1,
+      "sheet": "metricas_esfuerzo",
+      "cell": "B6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada"
+    },
+    {
+      "stage": 1,
+      "sheet": "metricas_esfuerzo",
+      "cell": "C6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada cacheados"
+    },
+    {
+      "stage": 1,
+      "sheet": "metricas_esfuerzo",
+      "cell": "D6",
+      "tool": "Kiro",
+      "metric": "Tokens de salida"
+    },
+    {
+      "stage": 1,
+      "sheet": "metricas_esfuerzo",
+      "cell": "E6",
+      "tool": "Kiro",
+      "metric": "Llamadas a herramienta"
+    },
+    {
+      "stage": 2,
+      "sheet": "metricas_esfuerzo",
+      "cell": "B6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada"
+    },
+    {
+      "stage": 2,
+      "sheet": "metricas_esfuerzo",
+      "cell": "C6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada cacheados"
+    },
+    {
+      "stage": 2,
+      "sheet": "metricas_esfuerzo",
+      "cell": "D6",
+      "tool": "Kiro",
+      "metric": "Tokens de salida"
+    },
+    {
+      "stage": 3,
+      "sheet": "metricas_esfuerzo",
+      "cell": "B6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada"
+    },
+    {
+      "stage": 3,
+      "sheet": "metricas_esfuerzo",
+      "cell": "C6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada cacheados"
+    },
+    {
+      "stage": 3,
+      "sheet": "metricas_esfuerzo",
+      "cell": "D6",
+      "tool": "Kiro",
+      "metric": "Tokens de salida"
+    },
+    {
+      "stage": 3,
+      "sheet": "metricas_esfuerzo",
+      "cell": "F6",
+      "tool": "Kiro",
+      "metric": "Tiempo de procesamiento observado (segundos)"
+    },
+    {
+      "stage": 4,
+      "sheet": "metricas_esfuerzo",
+      "cell": "B6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada"
+    },
+    {
+      "stage": 4,
+      "sheet": "metricas_esfuerzo",
+      "cell": "C6",
+      "tool": "Kiro",
+      "metric": "Tokens de entrada cacheados"
+    },
+    {
+      "stage": 4,
+      "sheet": "metricas_esfuerzo",
+      "cell": "D6",
+      "tool": "Kiro",
+      "metric": "Tokens de salida"
+    },
+    {
+      "stage": 4,
+      "sheet": "metricas_esfuerzo",
+      "cell": "F6",
+      "tool": "Kiro",
+      "metric": "Tiempo de procesamiento observado (segundos)"
+    }
+  ],
+  "atomic_ledger_rows": 2081,
+  "counted_obligations": 1981,
+  "loc_comparisons": 12,
+  "code_files_compared": 353,
+  "xlsx_errors": 0,
+  "bilingual_numeric_match": true,
+  "method_change": "E1\u2013E4 recounted using the documented V10 normative-obligation ledger; legacy E1 counts retained separately; functional compliance unchanged.",
+  "coverage_e2": "V9 estimate retained; not a new measurement",
+  "article_status": "V9 source unmodified. Generated data/macros/table fragments and handoff prepared for the LaTeX chat.",
+  "result": "OK",
+  "visual_workbooks_reviewed": 8,
+  "live_formula_checks": "PASS: F/NF totals, Req/CLOD, compliance, estimated coverage, independent rows and zero denominator; restored in memory; files unchanged",
+  "latex_static_checks": {
+    "macro_definitions": 680,
+    "resolved_table_macro_references": 325,
+    "balanced_environments_and_braces": true,
+    "generator_idempotent": true,
+    "canonical_macro_values_match": true
+  },
+  "latex_compilation": {
+    "status": "not_run_missing_cached_bundle",
+    "detail": "Tectonic --only-cached stopped before processing TeX: default_bundle_v33 is unavailable locally. Full article compilation and page review remain part of the LaTeX handoff."
+  }
+}

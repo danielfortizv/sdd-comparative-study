@@ -1,0 +1,2054 @@
+[
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G2",
+    "before": "N/D",
+    "after": 33,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H2",
+    "before": "N/D",
+    "after": 5,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I2",
+    "before": 31,
+    "after": null,
+    "formula": "=SUM(G2:H2)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J2",
+    "before": 14.339622641509434,
+    "after": null,
+    "formula": "=IFERROR(I2/C2*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H2",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 30,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 8,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I3",
+    "before": 25,
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J3",
+    "before": 19,
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "volumen_especificaciones",
+    "cell": "C7",
+    "before": "N/D",
+    "after": 40,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "volumen_especificaciones",
+    "cell": "C8",
+    "before": "N/D",
+    "after": 15,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "volumen_especificaciones",
+    "cell": "C9",
+    "before": "N/D",
+    "after": 117,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "volumen_especificaciones",
+    "cell": "C10",
+    "before": "N/D",
+    "after": 28,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "distribucion_especificaciones",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 15,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "distribucion_especificaciones",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 24.75,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "distribucion_especificaciones",
+    "cell": "D3",
+    "before": "N/D",
+    "after": 34,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "distribucion_especificaciones",
+    "cell": "E3",
+    "before": "N/D",
+    "after": 59.25,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "distribucion_especificaciones",
+    "cell": "F3",
+    "before": "N/D",
+    "after": 117,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 64,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 62,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I4",
+    "before": 90,
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J4",
+    "before": 16.470588235294116,
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 35,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 36,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I5",
+    "before": 40,
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J5",
+    "before": 65.13761467889908,
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 52,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 56,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I6",
+    "before": 101,
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J6",
+    "before": 17.763157894736842,
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G2",
+    "before": "N/D",
+    "after": 33,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H2",
+    "before": "N/D",
+    "after": 5,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I2",
+    "before": 31,
+    "after": null,
+    "formula": "=SUM(G2:H2)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J2",
+    "before": 14.339622641509434,
+    "after": null,
+    "formula": "=IFERROR(I2/C2*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H2",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 30,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 8,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I3",
+    "before": 25,
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J3",
+    "before": 19,
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Volume",
+    "cell": "C7",
+    "before": "N/D",
+    "after": 40,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Volume",
+    "cell": "C8",
+    "before": "N/D",
+    "after": 15,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Volume",
+    "cell": "C9",
+    "before": "N/D",
+    "after": 117,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Volume",
+    "cell": "C10",
+    "before": "N/D",
+    "after": 28,
+    "formula": null,
+    "reason": "Recovered first pre-implementation read_file response; four files sum 200"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Distribution",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 15,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Distribution",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 24.75,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Distribution",
+    "cell": "D3",
+    "before": "N/D",
+    "after": 34,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Distribution",
+    "cell": "E3",
+    "before": "N/D",
+    "after": 59.25,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Distribution",
+    "cell": "F3",
+    "before": "N/D",
+    "after": 117,
+    "formula": null,
+    "reason": "Linear-interpolation distribution from recovered historical documents"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 64,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 62,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I4",
+    "before": 90,
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J4",
+    "before": 16.470588235294116,
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 35,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 36,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I5",
+    "before": 40,
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J5",
+    "before": 65.13761467889908,
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 52,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 56,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I6",
+    "before": 101,
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_1_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J6",
+    "before": 17.763157894736842,
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 42,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 9,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 919,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 12,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 78,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 60,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "B4",
+    "before": "N/D",
+    "after": 683,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "C4",
+    "before": "N/D",
+    "after": 16,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 49,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 35,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "B5",
+    "before": "N/D",
+    "after": 1051,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "C5",
+    "before": "N/D",
+    "after": 8,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 98,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 93,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "B6",
+    "before": "N/D",
+    "after": 1096,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2.xlsx",
+    "sheet": "LOC Etapa 2",
+    "cell": "C6",
+    "before": "N/D",
+    "after": 103,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 42,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 9,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 919,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 12,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 78,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 60,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "B4",
+    "before": "N/D",
+    "after": 683,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "C4",
+    "before": "N/D",
+    "after": 16,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 49,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 35,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "B5",
+    "before": "N/D",
+    "after": 1051,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "C5",
+    "before": "N/D",
+    "after": 8,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 98,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 93,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "B6",
+    "before": "N/D",
+    "after": 1096,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_2_english.xlsx",
+    "sheet": "LOC Stage 2",
+    "cell": "C6",
+    "before": "N/D",
+    "after": 103,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 42,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 15,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 90,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 19,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 78,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 72,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "B4",
+    "before": "N/D",
+    "after": 56,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "C4",
+    "before": "N/D",
+    "after": 9,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 49,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 55,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "B5",
+    "before": "N/D",
+    "after": 38,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "C5",
+    "before": "N/D",
+    "after": 0,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 100,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 115,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "B6",
+    "before": "N/D",
+    "after": 148,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3.xlsx",
+    "sheet": "LOC Etapa 3",
+    "cell": "C6",
+    "before": "N/D",
+    "after": 1,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 42,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 15,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 90,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 19,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 78,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 72,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "B4",
+    "before": "N/D",
+    "after": 56,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "C4",
+    "before": "N/D",
+    "after": 9,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 49,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 55,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "B5",
+    "before": "N/D",
+    "after": 38,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "C5",
+    "before": "N/D",
+    "after": 0,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 100,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 115,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "B6",
+    "before": "N/D",
+    "after": 148,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_3_english.xlsx",
+    "sheet": "LOC Stage 3",
+    "cell": "C6",
+    "before": "N/D",
+    "after": 1,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 42,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 25,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 725,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 301,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 80,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 89,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "B4",
+    "before": "N/D",
+    "after": 872,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "C4",
+    "before": "N/D",
+    "after": 311,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 49,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 63,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_esfuerzo",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "B5",
+    "before": "N/D",
+    "after": 850,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "C5",
+    "before": "N/D",
+    "after": 290,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 110,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 152,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "I6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "metricas_especificaciones",
+    "cell": "J6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "B6",
+    "before": "N/D",
+    "after": 1994,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4.xlsx",
+    "sheet": "LOC Etapa 4",
+    "cell": "C6",
+    "before": "N/D",
+    "after": 1018,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G3",
+    "before": "N/D",
+    "after": 42,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": 25,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G3:H3)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J3",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I3/C3*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H3",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "B3",
+    "before": "N/D",
+    "after": 725,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "C3",
+    "before": "N/D",
+    "after": 301,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G4",
+    "before": "N/D",
+    "after": 80,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": 89,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G4:H4)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J4",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I4/C4*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H4",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "B4",
+    "before": "N/D",
+    "after": 872,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "C4",
+    "before": "N/D",
+    "after": 311,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G5",
+    "before": "N/D",
+    "after": 49,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": 63,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G5:H5)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J5",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I5/C5*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Effort Metrics",
+    "cell": "H5",
+    "before": "N/D",
+    "after": "N/A",
+    "formula": null,
+    "reason": "Kiro credits are not a metric applicable to Gemini tools"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "B5",
+    "before": "N/D",
+    "after": 850,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "C5",
+    "before": "N/D",
+    "after": 290,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "G6",
+    "before": "N/D",
+    "after": 110,
+    "formula": null,
+    "reason": "Reviewed functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "H6",
+    "before": "N/D",
+    "after": 152,
+    "formula": null,
+    "reason": "Reviewed non-functional obligation ledger V10"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "I6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=SUM(G6:H6)",
+    "reason": "F + NF under common reviewed counting protocol"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "Specification Metrics",
+    "cell": "J6",
+    "before": "N/D",
+    "after": null,
+    "formula": "=IFERROR(I6/C6*100,\"n.a.\")",
+    "reason": "Revised requirements per 100 specification lines"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "B6",
+    "before": "N/D",
+    "after": 1994,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  },
+  {
+    "file": "metrics_stage_4_english.xlsx",
+    "sheet": "LOC Stage 4",
+    "cell": "C6",
+    "before": "N/D",
+    "after": 1018,
+    "formula": null,
+    "reason": "Verified inherited snapshot and lexical code diff"
+  }
+]

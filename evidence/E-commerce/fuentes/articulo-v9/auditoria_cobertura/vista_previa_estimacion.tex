@@ -1,0 +1,24 @@
+\documentclass{article}
+\input{styles}
+\begin{document}
+\section*{E-commerce E2: cobertura estimada}
+\begin{table}[H]
+\centering
+\caption{Volumen, densidad y cobertura estimada -- E-commerce E2}\label{tab:ec-coverage-table-e2}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{LOC} & \textbf{Hallazgos} & \textbf{Hal/KLOC} & \textbf{Cob. estimada (\%)} \\
+\midrule
+OpenSpec & 2.240\newline (+67,4\%) & 19\newline (+58,3\%) & 8,482\newline (-5,4\%) & 50,75 \\
+Spec Kit & 2.419\newline (+39,5\%) & 24\newline (+71,4\%) & 9,921\newline (+22,9\%) & 86,60 \\
+Tessl & 2.601\newline (+68,3\%) & 21\newline (+162,5\%) & 8,074\newline (+55,9\%) & 54,90 \\
+BMAD & NE & NE & NE & NE \\
+Kiro & 2.690\newline (+59,9\%) & 38\newline (+111,1\%) & 14,126\newline (+32,0\%) & 85,50 \\
+\bottomrule
+\end{tabularx}\endgroup
+\par\smallskip
+\noindent{\footnotesize\textit{Nota:} Cob. estimada es el promedio aritmético de los porcentajes de E1 y E3 de la misma herramienta: $(\mathrm{Cob}_{E1}+\mathrm{Cob}_{E3})/2$. Es una estimación orientativa para E2, no una medición de pruebas. No se utiliza para verificar cumplimiento ni calcular variaciones de cobertura.}
+\end{table}
+No se dispone de una medición de cobertura para E2. Los escaneos preservados no importaron informes de backend ni frontend y su 0\% automático no se interpreta como cobertura medida. La tabla presenta un promedio orientativo entre E1 y E3, identificado como estimación. Los distintos alcances de las suites y los cambios de código impiden asegurar que ese promedio se aproxime a la cobertura real de E2. BMAD no se desarrolló en esta etapa.
+\end{document}

@@ -1,0 +1,947 @@
+{
+  "issues": [
+    {
+      "key": "b04ba673-b0dc-4178-8792-30a6492e0b6b",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/App.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 17,
+      "hash": "5f48244a0290604c5b7568c157c03fb7",
+      "textRange": {
+        "startLine": 17,
+        "endLine": 17,
+        "startOffset": 10,
+        "endOffset": 95
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "66624bd0-dc71-4150-9215-50d47a1edd53",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Auth.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 115,
+      "hash": "82e598dce6c1e23b0f021db48d1fd4ee",
+      "textRange": {
+        "startLine": 115,
+        "endLine": 115,
+        "startOffset": 14,
+        "endOffset": 60
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "a0e98100-ddef-4281-adf6-4654b72ab681",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 9,
+      "hash": "81590f43e4bb97574787269eaf5b45ab",
+      "textRange": {
+        "startLine": 9,
+        "endLine": 9,
+        "startOffset": 21,
+        "endOffset": 65
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "6c1e1207-487f-4a6d-9f51-052df2312f82",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 67,
+      "hash": "b11cd6abe7fe27154162adefcf502cda",
+      "textRange": {
+        "startLine": 67,
+        "endLine": 67,
+        "startOffset": 29,
+        "endOffset": 68
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "cb5aba05-d860-46c7-aa86-bf7eb689e168",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 137,
+      "hash": "e8ddf664c017b605b8914dd041ec8fbc",
+      "textRange": {
+        "startLine": 137,
+        "endLine": 137,
+        "startOffset": 4,
+        "endOffset": 106
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <dialog> instead of the \"dialog\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "75330361-e496-49f9-9c26-b6f26a58c001",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 153,
+      "hash": "4de768256dcc7559b21f6c7143167ab7",
+      "textRange": {
+        "startLine": 153,
+        "endLine": 153,
+        "startOffset": 69,
+        "endOffset": 89
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b1defd99-c62f-4290-92bf-a52a1486b8a6",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 166,
+      "hash": "73387db6d67549d5e208a3698b701231",
+      "textRange": {
+        "startLine": 166,
+        "endLine": 193,
+        "startOffset": 18,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "221f4eb6-26da-4c6e-bea6-c883a287545b",
+      "rule": "typescript:S6479",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 181,
+      "hash": "5c1125adf6d36f587bc78cfa2467970e",
+      "textRange": {
+        "startLine": 181,
+        "endLine": 181,
+        "startOffset": 37,
+        "endOffset": 40
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Do not use Array index in keys",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "performance",
+        "react",
+        "jsx"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "d8026875-86f1-4668-a46a-fbdad6d716ba",
+      "rule": "typescript:S6853",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 202,
+      "hash": "1035fa6487cbe75b31750ef4ae4b0d3d",
+      "textRange": {
+        "startLine": 202,
+        "endLine": 202,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "feda081f-8e53-4883-ad86-83cf73619634",
+      "rule": "typescript:S6848",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 203,
+      "hash": "fb63ff7854663397aa3a3f431abe3b0e",
+      "textRange": {
+        "startLine": 203,
+        "endLine": 203,
+        "startOffset": 20,
+        "endOffset": 94
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "435cb8a6-1449-443b-9d6b-83fb775cc136",
+      "rule": "typescript:S6479",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 208,
+      "hash": "d70e7b08084a8dc0b1ddca1896b51181",
+      "textRange": {
+        "startLine": 208,
+        "endLine": 208,
+        "startOffset": 33,
+        "endOffset": 36
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Do not use Array index in keys",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "performance",
+        "react",
+        "jsx"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "54e20960-9cb0-441b-ac6a-4215424b2fe0",
+      "rule": "typescript:S6853",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Catalog.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 235,
+      "hash": "21bc5b60a6da736515cd87f949da895f",
+      "textRange": {
+        "startLine": 235,
+        "endLine": 235,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "ec78af89-b2c8-49a2-8dc9-924a5fa1ae07",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Header.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 11,
+      "hash": "8e45bb2ec10421b6d227b55946de0dba",
+      "textRange": {
+        "startLine": 11,
+        "endLine": 11,
+        "startOffset": 8,
+        "endOffset": 175
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <input type=\"button\">, <input type=\"image\">, <input type=\"reset\">, <input type=\"submit\">, or <button> instead of the \"button\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "a336a557-8dff-4a91-9228-b90c7c8d8be7",
+      "rule": "typescript:S6582",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Header.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 27,
+      "hash": "7394a1d22ab19db4da911715c0848af1",
+      "textRange": {
+        "startLine": 27,
+        "endLine": 27,
+        "startOffset": 11,
+        "endOffset": 48
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "deb3b72f-1c73-4c6a-acab-78dd33e04682",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Moderation.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 82,
+      "hash": "37512b438610361bc1cf2399c270c7cf",
+      "textRange": {
+        "startLine": 82,
+        "endLine": 137,
+        "startOffset": 10,
+        "endOffset": 7
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "13903eb5-bc77-456d-be8d-0cc50fe23923",
+      "rule": "typescript:S6479",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/components/Moderation.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 103,
+      "hash": "5a38994aaa1d68aa5a9c1c28e93c735d",
+      "textRange": {
+        "startLine": 103,
+        "endLine": 103,
+        "startOffset": 31,
+        "endOffset": 32
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Do not use Array index in keys",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "performance",
+        "react",
+        "jsx"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "ff2f331d-cef2-489e-827f-3e4b341132dd",
+      "rule": "typescript:S2486",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/context/AppContext.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 260,
+      "hash": "9dcd66fc3d98a347c205c43e822e7ebd",
+      "textRange": {
+        "startLine": 260,
+        "endLine": 262,
+        "startOffset": 6,
+        "endOffset": 5
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Handle this exception or don't catch it at all.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "",
+      "tags": [
+        "cwe",
+        "error-handling",
+        "suspicious"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b70ba3b9-171d-4ee5-a79b-5005969e46eb",
+      "rule": "typescript:S6582",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/context/AppContext.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 364,
+      "hash": "e031f5b6f4bd88b31fa2b57f3d5fa167",
+      "textRange": {
+        "startLine": 364,
+        "endLine": 364,
+        "startOffset": 8,
+        "endOffset": 46
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "ecd7d959-6ad6-4180-9486-34b98796e72b",
+      "rule": "typescript:S6582",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/context/AppContext.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 389,
+      "hash": "e031f5b6f4bd88b31fa2b57f3d5fa167",
+      "textRange": {
+        "startLine": 389,
+        "endLine": 389,
+        "startOffset": 8,
+        "endOffset": 46
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "e8ef29fe-0ef7-42e3-a6f4-f58dc91f8657",
+      "rule": "css:S7924",
+      "severity": "MAJOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/index.css",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 1065,
+      "hash": "061f410a1305d54e1c10e6895127e2ff",
+      "textRange": {
+        "startLine": 1065,
+        "endLine": 1065,
+        "startOffset": 0,
+        "endOffset": 17
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Text does not meet the minimal contrast requirement with its background.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "css",
+        "accessibility",
+        "wcag",
+        "contrast"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b4ddfa4e-b7cb-4c72-89b0-3ed3ed8afc1c",
+      "rule": "typescript:S4325",
+      "severity": "MINOR",
+      "component": "ecommerce-e3-tessl-20261109:frontend/src/main.tsx",
+      "project": "ecommerce-e3-tessl-20261109",
+      "line": 6,
+      "hash": "2570677257326f571cbd8a13be574d04",
+      "textRange": {
+        "startLine": 6,
+        "endLine": 6,
+        "startOffset": 20,
+        "endOffset": 52
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "This assertion is unnecessary since it does not change the type of the expression.",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "redundant"
+      ],
+      "creationDate": "2026-11-09T10:55:31-0500",
+      "updateDate": "2026-11-09T10:55:31-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    }
+  ],
+  "total": 21
+}

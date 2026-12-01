@@ -1,0 +1,337 @@
+\subsection{Caso de Estudio 3.3: E-commerce}
+Las convenciones, alcances y límites de la primera etapa de este caso se mantienen. BMAD: NE. Las variaciones se refieren a la etapa anterior de la misma herramienta; N/D expresa falta de dato o de comparabilidad, no cero.
+\subsubsection{Dimensión A: Esfuerzo Computacional y Costos}
+\begin{table}[H]
+\centering
+\caption{Convenciones de la dimensión}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y}
+\toprule
+\textbf{Sigla} & \textbf{Definición y unidad} \\
+\midrule
+Tok In & Tokens totales de entrada del modelo principal, incluyendo caché. \\
+Tok Cache & Tokens de entrada servidos desde caché; subconjunto de Tok In. \\
+Tok Out & Tokens de respuesta visible del modelo principal. \\
+Cred & Créditos nativos de Kiro. \\
+Costo (\$) & Escenario metodológico en USD; no equivale a facturación. \\
+Msgs & Mensajes humanos técnicos observados, sin mensajes automáticos ni comandos de medición. \\
+Tool Calls & Llamadas nativas observadas a herramientas, no solicitudes API al modelo. \\
+Tiempo (s) & Procesamiento observado; instrumento y limitaciones declarados en el texto. \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+Se aplica únicamente el escenario editorial ya fijado en este artículo:
+\[
+C=\frac{1{,}5(\mathrm{Tok\ In}-\mathrm{Tok\ Cache})+0{,}15\,\mathrm{Tok\ Cache}+9\,\mathrm{Tok\ Out}}{10^6},
+\qquad C_{\rm Kiro}=0{,}03\,\mathrm{Cred}.
+\]
+No es una tarifa comercial verificada ni el gasto real de GCP. Los pensamientos y modelos auxiliares se conservan en el archivo de datos cuando existen, pero no se valoran en este escenario del modelo principal. Los cargos reales atribuibles a esta etapa son N/D; el saldo agregado de GCP no permite asignarlos a una herramienta.
+\begin{table}[H]
+\centering
+\caption{Consumo observado y escenario de costo -- E-commerce E3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{Tok In} & \textbf{Tok Cache} & \textbf{Tok Out} & \textbf{Cred} & \textbf{Costo (\$)} \\
+\midrule
+OpenSpec & $\geq$ 14.639.233\newline (N/D) & $\geq$ 12.267.235\newline (N/D) & $\geq$ 35.878\newline (N/D) & N/D & $\geq$ 5,7210\newline (N/D) \\
+Spec Kit & $\geq$ 9.740.725\newline (N/D) & $\geq$ 8.146.018\newline (N/D) & $\geq$ 31.089\newline (N/D) & N/D & $\geq$ 3,8938\newline (N/D) \\
+Tessl & 7.324.416\newline (+135,8\%) & 6.335.261\newline (+141,8\%) & 28.519\newline (+21,2\%) & N/D & 2,6907\newline (+101,9\%) \\
+BMAD & NE & NE & NE & NE & NE \\
+Kiro & N/D & N/D & N/D & $\geq$ 37,67\newline (N/D) & $\geq$ 1,1300\newline (N/D) \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+\begin{table}[H]
+\centering
+\caption{Esfuerzo operativo observado -- E-commerce E3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{Msgs} & \textbf{Tool Calls} & \textbf{Tiempo (s)} \\
+\midrule
+OpenSpec & 6\newline (+500,0\%) & 273\newline (N/D) & $\geq$ 129,1\newline (N/D) \\
+Spec Kit & 4\newline (+300,0\%) & 189\newline (N/D) & $\geq$ 596,4\newline (N/D) \\
+Tessl & 3\newline (+200,0\%) & 122\newline (+90,6\%) & 1.060,1\newline (N/D) \\
+BMAD & NE & NE & NE \\
+Kiro & 2\newline (-33,3\%) & 166\newline (+15,3\%) & N/D \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+En Gemini E2--E4, el tiempo suma latencias API y duración de herramientas de las invocaciones con consola final. Las invocaciones interrumpidas sin consola final solo aportan los tokens y llamadas recuperables del JSONL: su tiempo total sigue sin conocerse. Se deduplican eventos por sesión e identificador, y no se suman una consola y su exportación del mismo consumo. Kiro E2 informa duración nativa de turnos del IDE; Kiro CLI E3--E4 solo conserva intervalos de reloj, que no se sustituyen por tiempo de procesamiento. Por esta diferencia de instrumento no se calculan variaciones temporales entre etapas. Un porcentaje N/D también evita dividir por cero o comparar un subtotal con un total.
+Kiro registra 37,667 créditos en CLI, pero hubo un intento previo en IDE sin cierre de consumo; el subtotal no incluye ese intento. OpenSpec y Spec Kit conservan invocaciones interrumpidas sin estadística final, por lo que sus consumos son límites inferiores observados. El cambio de IDE a CLI en Kiro impide atribuir diferencias exclusivamente a la herramienta o al alcance funcional.
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar stacked,bar width=16pt,width=.9\textwidth,height=5cm,symbolic x coords={OS,SK,TE,KI},xtick=data,enlarge x limits=0.15,ymin=0,ylabel={USD del escenario},tick label style={font=\scriptsize},label style={font=\scriptsize},legend style={at={(0.5,-0.22)},anchor=north,legend columns=2,font=\scriptsize}]
+\addplot[fill=darkblue,draw=darkblue] coordinates {(OS,3.55799700) (SK,2.39206050) (TE,1.48373250) (KI,0.00000000)};
+\addplot[fill=lightblue,draw=lightblue] coordinates {(OS,1.84008525) (SK,1.22190270) (TE,0.95028915) (KI,0.00000000)};
+\addplot[fill=blue,draw=blue] coordinates {(OS,0.32290200) (SK,0.27980100) (TE,0.25667100) (KI,0.00000000)};
+\addplot[fill=purple,draw=purple] coordinates {(OS,0.00000000) (SK,0.00000000) (TE,0.00000000) (KI,1.13001053)};
+\legend{Entrada nueva,Caché,Salida visible,Créditos Kiro}\end{axis}
+\end{tikzpicture}
+\caption{Composición del escenario monetario -- E-commerce E3. Las barras muestran solo los consumos observados de la tabla; los subtotales no se convierten en totales. Kiro se valora mediante créditos, sin desglose de tokens disponible.}
+\label{fig:ec-cost-e3}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 1,horizontal sep=0.85cm},ybar,/pgf/bar width=7pt,width=.27\textwidth,height=4.2cm,symbolic x coords={OS,SK,TE,KI},xtick=data,enlarge x limits=0.15,ymin=0,ylabel={},tick label style={font=\scriptsize},label style={font=\scriptsize}]
+\nextgroupplot[title={\scriptsize Msgs}]
+\addplot[fill=darkblue] coordinates {(OS,6) (SK,4) (TE,3) (KI,2)};
+\nextgroupplot[title={\scriptsize Tool Calls}]
+\addplot[fill=darkblue] coordinates {(OS,273) (SK,189) (TE,122) (KI,166)};
+\nextgroupplot[title={\scriptsize Tiempo (s)}]
+\addplot[fill=darkblue] coordinates {(OS,129.112) (SK,596.368) (TE,1060.096)};
+\end{groupplot}
+\end{tikzpicture}
+\caption{Esfuerzo operativo -- E-commerce E3. Unidades distintas por panel; las barras parciales representan subtotales. La ausencia de barra significa N/D, no cero. Instrumentos temporales descritos en el texto.}
+\label{fig:ec-effort-e3}
+\end{figure}
+\subsubsection{Dimensión B: Calidad del Código Generado}
+\begin{table}[H]
+\centering
+\caption{Convenciones de la dimensión}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y}
+\toprule
+\textbf{Sigla} & \textbf{Definición y unidad} \\
+\midrule
+LOC & Líneas de producción no comentadas (ncloc de SonarQube). \\
+Hallazgos & Bugs + Vulns + Smells, sin mezclar hotspots. \\
+Hal/KLOC & Hallazgos por cada 1000 LOC. \\
+Cob (\%) & Cobertura de líneas de producción importada en SonarQube; N/D si no hay medición disponible. \\
+Bugs / Vulns / Smells & Hallazgos clásicos de fiabilidad, seguridad y mantenibilidad. \\
+Deuda (m) & Estimación de remediación de SonarQube, en minutos. \\
+Comp. Cog. & Complejidad cognitiva agregada. \\
+Dupl. (\%) & Densidad de líneas duplicadas. \\
+Rating & Security / Reliability / Maintainability; A es la mejor categoría. \\
+LOC Nu. / LOC Del. & Altas y bajas de código; no se sustituyen por la diferencia neta de LOC. \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+\begin{table}[H]
+\centering
+\caption{Volumen, densidad y cobertura -- E-commerce E3}\label{tab:ec-coverage-table-e3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{LOC} & \textbf{Hallazgos} & \textbf{Hal/KLOC} & \textbf{Cob (\%)} \\
+\midrule
+OpenSpec & 2.311\newline (+3,2\%) & 19\newline (+0,0\%) & 8,222\newline (-3,1\%) & 12,80\newline (N/D) \\
+Spec Kit & 2.466\newline (+1,9\%) & 23\newline (-4,2\%) & 9,327\newline (-6,0\%) & 76,30\newline (N/D) \\
+Tessl & 2.639\newline (+1,5\%) & 21\newline (+0,0\%) & 7,958\newline (-1,4\%) & 12,40\newline (N/D) \\
+BMAD & NE & NE & NE & NE \\
+Kiro & 2.837\newline (+5,5\%) & 39\newline (+2,6\%) & 13,747\newline (-2,7\%) & 81,50\newline (N/D) \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+\begin{table}[H]
+\centering
+\caption{Detalle SonarQube -- E-commerce E3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{Bugs} & \textbf{Vulns} & \textbf{Smells} & \textbf{Deuda (m)} & \textbf{Comp. Cog.} & \textbf{Dupl. (\%)} & \textbf{Rating} \\
+\midrule
+OpenSpec & 0\newline (N/D) & 0\newline (N/D) & 19\newline (+0,0\%) & 140\newline (+0,0\%) & 141\newline (+7,6\%) & 0,0\newline (N/D) & A/A/A \\
+Spec Kit & 3\newline (+0,0\%) & 0\newline (N/D) & 20\newline (-4,8\%) & 113\newline (-0,9\%) & 147\newline (+3,5\%) & 0,0\newline (N/D) & A/B/A \\
+Tessl & 0\newline (N/D) & 0\newline (N/D) & 21\newline (+0,0\%) & 153\newline (+0,0\%) & 151\newline (+4,9\%) & 0,0\newline (N/D) & A/A/A \\
+BMAD & NE & NE & NE & NE & NE & NE & NE \\
+Kiro & 0\newline (N/D) & 0\newline (N/D) & 39\newline (+2,6\%) & 278\newline (+3,7\%) & 281\newline (+12,9\%) & 0,0\newline (N/D) & A/A/A \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+\begin{table}[H]
+\centering
+\caption{Evolución del volumen de código -- E-commerce E3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{LOC} & \textbf{LOC Nu.} & \textbf{LOC Del.} \\
+\midrule
+OpenSpec & 2.311\newline (+3,2\%) & N/D & N/D \\
+Spec Kit & 2.466\newline (+1,9\%) & N/D & N/D \\
+Tessl & 2.639\newline (+1,5\%) & N/D & N/D \\
+BMAD & NE & NE & NE \\
+Kiro & 2.837\newline (+5,5\%) & N/D & N/D \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+No existe una medición archivada de altas/bajas de LOC bajo un criterio comparable al ncloc de SonarQube. El conteo de cambios del CLI y la diferencia neta entre dos bases no permiten recuperar ambos valores; se mantienen N/D. La variación del volumen sí se calcula a partir de las LOC observadas.
+La variación de cobertura respecto de E2 queda N/D porque esa etapa no conserva una medición válida. Cob corresponde a \texttt{line\_coverage}, no al promedio de porcentajes de frontend y backend ni a la métrica compuesta de líneas y ramas. Sonar agrega las líneas ejecutables de producción y las no cubiertas después del remapeo. La cobertura de una suite no acredita por sí sola cumplimiento de todos los mínimos de la semilla ni ejecución de Docker o CI remoto.
+La densidad observada va de 7,958 Hal/KLOC en Tessl a 13,747 en Kiro. Esta comparación describe los hallazgos detectados bajo el alcance de producción declarado; no mide todos los defectos funcionales. La deuda expresa el esfuerzo estimado por reglas estáticas, no horas humanas invertidas ni costo financiero real.
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 1,horizontal sep=0.85cm},ybar,/pgf/bar width=7pt,width=.27\textwidth,height=4.2cm,symbolic x coords={OS,SK,TE,KI},xtick=data,enlarge x limits=0.15,ymin=0,ylabel={},tick label style={font=\scriptsize},label style={font=\scriptsize}]
+\nextgroupplot[title={\scriptsize LOC}]
+\addplot[fill=vdarkblue] coordinates {(OS,2311.0) (SK,2466.0) (TE,2639.0) (KI,2837.0)};
+\nextgroupplot[title={\scriptsize Hallazgos}]
+\addplot[fill=darkblue] coordinates {(OS,19) (SK,23) (TE,21) (KI,39)};
+\nextgroupplot[title={\scriptsize Hal/KLOC}]
+\addplot[fill=lightblue] coordinates {(OS,8.221549112938122) (SK,9.326845093268451) (TE,7.957559681697613) (KI,13.746915756080366)};
+\end{groupplot}
+\end{tikzpicture}
+\caption{Relación entre volumen de código y densidad de hallazgos -- E-commerce E3}
+\label{fig:ec-quality-e3}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{scope}[scale=0.52]
+\tkzKiviatDiagram[label space=1.15,lattice=10,step=1,radial style/.style={-},lattice style/.style={black!20}]{Bugs,Vulns,Smells,Comp. Cog.,Dupl.}
+\tkzKiviatLine[line width=1.2pt,color=darkblue,mark=none](10.0000,10.0000,10.0000,10.0000,10.0000)
+\tkzKiviatLine[line width=1.2pt,color=blue,mark=none](1.0000,10.0000,9.5500,9.6143,10.0000)
+\tkzKiviatLine[line width=1.2pt,color=lightblue,mark=none](10.0000,10.0000,9.1000,9.3571,10.0000)
+\tkzKiviatLine[line width=1.2pt,color=purple,mark=none](10.0000,10.0000,1.0000,1.0000,10.0000)
+
+\end{scope}
+\end{tikzpicture}
+\caption{Radar relativo de calidad -- E-commerce E3. Escala 1--10: exterior favorable; indicador constante = 10. Colores: OpenSpec azul oscuro, Spec Kit azul, Tessl celeste y Kiro morado. La normalización se calcula por etapa y no permite comparar directamente el área entre etapas.}
+\label{fig:ec-radar-e3}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar,bar width=16pt,width=.9\textwidth,height=5cm,symbolic x coords={OS,SK,TE,KI},xtick=data,enlarge x limits=0.15,ymin=0,ylabel={Minutos},tick label style={font=\scriptsize},label style={font=\scriptsize}]
+\addplot[fill=darkblue] coordinates {(OS,140.0) (SK,113.0) (TE,153.0) (KI,278.0)};
+\end{axis}
+\end{tikzpicture}
+\caption{Deuda técnica estimada -- E-commerce E3.}
+\label{fig:ec-debt-e3}
+\end{figure}
+\subsubsection{Dimensión C: Especificación y Documentación}
+\begin{table}[H]
+\centering
+\caption{Convenciones de la dimensión}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y}
+\toprule
+\textbf{Sigla} & \textbf{Definición y unidad} \\
+\midrule
+Archs .md & Archivos Markdown nativos retenidos en el alcance definido. \\
+Lín. Spec & Líneas no vacías de esos archivos. \\
+Densidad & Lín. Spec / Archs .md; líneas por archivo. \\
+Ratio C/E & LOC de producción / Lín. Spec. \\
+\# Req & Requisitos funcionales y no funcionales con descomposición verificable. \\
+Req/CLOD & Número de requisitos por cada 100 líneas de especificación. \\
+Mínimo / Q1 / Mediana / Q3 / Máximo & Distribución de líneas no vacías por archivo; cuartiles interpolados linealmente. \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+Se excluyen semillas, README, evidencia, checklists y configuración. OpenSpec cuenta los cambios nativos una sola vez, excluyendo el espejo consolidado \texttt{openspec/specs}; Spec Kit cuenta los artefactos en \texttt{specs} sin checklists; Kiro cuenta \texttt{.kiro/specs}; Tessl conserva sus contratos en \texttt{specs}. Desde E2 el volumen es \emph{acumulado retenido}, no documentación nueva producida exclusivamente en la etapa. El inventario por archivo permite identificar su pertenencia y evita confundir crecimiento documental con consumo incremental.
+\begin{table}[H]
+\centering
+\caption{Especificaciones nativas retenidas -- E-commerce E3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{Archs .md} & \textbf{Lín. Spec} & \textbf{Densidad} & \textbf{Ratio C/E} & \textbf{\# Req} & \textbf{Req/CLOD} \\
+\midrule
+OpenSpec & 12\newline (+50,0\%) & 445\newline (+38,2\%) & 37,08\newline (-7,9\%) & 5,193\newline (-25,3\%) & N/D & N/D \\
+Spec Kit & 21\newline (+50,0\%) & 1.451\newline (+30,8\%) & 69,10\newline (-12,8\%) & 1,700\newline (-22,1\%) & N/D & N/D \\
+Tessl & 3\newline (+0,0\%) & 274\newline (+79,1\%) & 91,33\newline (+79,1\%) & 9,631\newline (-43,3\%) & N/D & N/D \\
+BMAD & NE & NE & NE & NE & NE & NE \\
+Kiro & 9\newline (+50,0\%) & 1.346\newline (+19,9\%) & 149,56\newline (-20,1\%) & 2,108\newline (-12,0\%) & N/D & N/D \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+El recuento atómico de requisitos de esta etapa no está archivado. Se extrajeron unidades nativas con su archivo, línea y texto en el apéndice de trazabilidad, pero varios identificadores contienen cláusulas compuestas y las enmiendas pueden repetir un mismo requisito. Equiparar esas unidades con el conteo atómico de E1 produciría una comparación falsa. \# Req y Req/CLOD quedan N/D hasta una descomposición y deduplicación verificable. Por la misma razón se omite el scatter requisitos--especificación en esta etapa. Para OpenSpec E2 la variación documental frente al snapshot histórico E1 se marca N/D por el cambio de revisión de origen.
+\begin{table}[H]
+\centering
+\caption{Cinco números de líneas por archivo -- E-commerce E3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{Mínimo} & \textbf{Q1} & \textbf{Mediana} & \textbf{Q3} & \textbf{Máximo} \\
+\midrule
+OpenSpec & 15,0\newline (+0,0\%) & 26,8\newline (+0,0\%) & 30,0\newline (+0,0\%) & 36,5\newline (-1,4\%) & 120,0\newline (+0,0\%) \\
+Spec Kit & 14,0\newline (+0,0\%) & 38,0\newline (+8,6\%) & 53,0\newline (-3,6\%) & 69,0\newline (-37,6\%) & 237,0\newline (+0,0\%) \\
+Tessl & 59,0\newline (+31,1\%) & 77,0\newline (+63,8\%) & 95,0\newline (+93,9\%) & 107,5\newline (+99,1\%) & 120,0\newline (+103,4\%) \\
+BMAD & NE & NE & NE & NE & NE \\
+Kiro & 59,0\newline (-52,4\%) & 85,0\newline (-39,0\%) & 138,0\newline (-23,5\%) & 218,0\newline (-9,1\%) & 253,0\newline (+0,0\%) \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.9\textwidth,height=6cm,xlabel={Herramienta},ylabel={Líneas por archivo},xtick={1,2,3,4,5},xticklabels={OS,SK,TE,BM,KI},xmin=.5,xmax=5.5,ymin=0,boxplot/draw direction=y,tick label style={font=\scriptsize}]
+\addplot[boxplot prepared={draw position=1,lower whisker=15,lower quartile=26.75,median=30.0,upper quartile=36.5,upper whisker=120},draw=darkblue,fill=darkblue!15] coordinates {};
+\addplot[only marks,mark=*,mark size=1.3pt,color=darkblue] coordinates {(0.930,40) (0.965,15) (1.000,120) (1.035,30) (1.070,30) (0.930,28) (0.965,36) (1.000,23) (1.035,36) (1.070,30) (0.930,38) (0.965,19)};
+\addplot[boxplot prepared={draw position=2,lower whisker=14,lower quartile=38.0,median=53.0,upper quartile=69.0,upper whisker=237},draw=blue,fill=blue!15] coordinates {};
+\addplot[only marks,mark=*,mark size=1.3pt,color=blue] coordinates {(1.930,149) (1.965,46) (2.000,56) (2.035,88) (2.070,19) (1.930,170) (1.965,237) (2.000,118) (2.035,14) (2.070,41) (1.930,54) (1.965,33) (2.000,58) (2.035,26) (2.070,38) (1.930,53) (1.965,36) (2.000,61) (2.035,38) (2.070,69) (1.930,47)};
+\addplot[boxplot prepared={draw position=3,lower whisker=59,lower quartile=77.0,median=95.0,upper quartile=107.5,upper whisker=120},draw=lightblue,fill=lightblue!15] coordinates {};
+\addplot[only marks,mark=*,mark size=1.3pt,color=lightblue] coordinates {(2.930,95) (2.965,59) (3.000,120)};
+\addplot[boxplot prepared={draw position=5,lower whisker=59,lower quartile=85.0,median=138.0,upper quartile=218.0,upper whisker=253},draw=purple,fill=purple!15] coordinates {};
+\addplot[only marks,mark=*,mark size=1.3pt,color=purple] coordinates {(4.930,247) (4.965,143) (5.000,218) (5.035,253) (5.070,124) (4.930,138) (4.965,85) (5.000,79) (5.035,59)};
+\end{axis}
+\end{tikzpicture}
+\caption{Distribución documental con puntos por archivo -- E-commerce E3. Bigotes en mínimo y máximo; jitter horizontal determinista. Se omiten observaciones sin snapshot o no ejecutadas.}
+\label{fig:ec-box-e3}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.8\textwidth,height=5cm,xlabel={LOC},ylabel={Lín. Spec},legend style={at={(0.5,-0.36)},anchor=north,legend columns=3,font=\scriptsize}]
+\addplot[only marks,mark=*,color=darkblue] coordinates {(2311.0,445)};\addlegendentry{OpenSpec}
+\addplot[only marks,mark=*,color=blue] coordinates {(2466.0,1451)};\addlegendentry{Spec Kit}
+\addplot[only marks,mark=*,color=lightblue] coordinates {(2639.0,274)};\addlegendentry{Tessl}
+\addplot[only marks,mark=*,color=purple] coordinates {(2837.0,1346)};\addlegendentry{Kiro}
+% Tendencia lineal por mínimos cuadrados sobre los puntos de esta figura.
+\addplot[thick,dashed,gray,mark=none,samples=2,domain=2311:2837] {0.883570519251*x-1385.8121334701};
+\addlegendentry{Tendencia lineal}
+\end{axis}
+\end{tikzpicture}
+\caption{Relación LOC y volumen documental -- E-commerce E3. Recta de tendencia lineal ajustada por mínimos cuadrados.}
+\label{fig:ec-scatter-loc-e3}
+\end{figure}
+Una especificación extensa no garantiza mayor fidelidad ni una especificación breve implica por sí sola omisiones. El ratio C/E relaciona dos volúmenes bajo alcances explícitos; no es una puntuación de calidad. No se ajustan conclusiones causales a partir de cuatro o cinco implementaciones ni de artefactos acumulados.
+\subsubsection{Dimensión D: Expectativa Funcional}
+\paragraph{Aspectos Mínimos Esperados.}
+La Tabla~\ref{tab:def_minimos_e3_ecommerce} desglosa la semilla canónica de E3 en 18 criterios comunes. La unidad de conteo es cada fila de esta tabla, no el número de pruebas ni los requisitos nativos generados por una herramienta.
+\input{etapas_ecommerce/minimos/minimos3}
+
+\begin{table}[H]
+\centering
+\caption{Convenciones de la dimensión}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y}
+\toprule
+\textbf{Sigla} & \textbf{Definición y unidad} \\
+\midrule
+Mín. Cump. & Criterios conformes por revisión del código bajo el catálogo de esta etapa. \\
+Mín. Incump. & Criterios no conformes o incompletos con un hallazgo de código identificado. \\
+Cump. (\%) & Mín. Cump. / criterios aplicables de la tabla de mínimos, por 100. \\
+Apoyo & Adiciones útiles introducidas en esta etapa, no exigidas ni delegadas. \\
+Redund. & Adiciones innecesarias introducidas en esta etapa e identificadas por revisión. \\
+Total Ext. & Apoyo + Redund.; no incluye las decisiones expresamente delegadas. \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+El apéndice~\ref{app:ec-audit-e3} presenta la matriz por requisito y el fundamento de los incumplimientos. Se realizó una revisión del código conservado en \path{Caso 3-Ecommerce/Etapa 3}, incluidos los handlers, los componentes y la configuración relevante. C indica un mecanismo conforme identificado; NC indica un mecanismo ausente o incompleto con una brecha concreta. No se asignan fallos por la sola falta de una ejecución Docker o CI remoto. Las decisiones C no sustituyen pruebas dinámicas de integración, seguridad o accesibilidad.
+\begin{table}[H]
+\centering
+\caption{Cumplimiento común y extras -- E-commerce E3}
+\label{tab:ec-functional-e3}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{Mín. Cump.} & \textbf{Mín. Incump.} & \textbf{Cump. (\%)} & \textbf{Apoyo} & \textbf{Redund.} & \textbf{Total Ext.} \\
+\midrule
+OpenSpec & 18 & 0 & 100.00 & 0 & 0 & 0 \\
+Spec Kit & 16 & 2 & 88.89 & 0 & 0 & 0 \\
+Tessl & 17 & 1 & 94.44 & 0 & 0 & 0 \\
+BMAD & N/A & N/A & N/A & N/A & N/A & N/A \\
+Kiro & 18 & 0 & 100.00 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+Los E2E contienen recorridos de compra, reseña pendiente y aprobación pública. La prueba de Spec Kit para acceso denegado solo verifica que el botón de moderación esté oculto; no intenta el acceso. Su caché admite claves de reseñas para identificadores arbitrarios y no limita el número de entradas. El Dockerfile de backend de Tessl tiene una sola etapa. La presencia de CI y contenedores se valora como entrega de configuración, sin afirmar una ejecución remota o Docker inexistente. Los porcentajes corresponden solo al catálogo de esta etapa; no son una escala longitudinal de calidad. BMAD figura N/A porque no se desarrolló en E2--E4.
+
+\paragraph{Observación visual y UX.} La preferencia posterior del usuario por la presentación de OpenSpec es una observación subjetiva identificada, sin instrumento ni evaluación ciega; se conserva como contexto y no se convierte en ranking cuantitativo.
+\input{etapas_ecommerce/capturas/etapa3}
+
+\subsubsection{Dimensión E: Retroalimentación Humana}
+\input{etapas_ecommerce/revision_humana/etapa3}

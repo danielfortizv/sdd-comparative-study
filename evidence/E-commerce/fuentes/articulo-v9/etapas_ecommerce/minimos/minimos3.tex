@@ -1,0 +1,34 @@
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{xltabular}{\linewidth}{l Y}
+\caption{Definición de Aspectos Mínimos Esperados - Etapa 3 (E-commerce)}\label{tab:def_minimos_e3_ecommerce} \\
+\toprule
+\textbf{ID Req.} & \textbf{Aspecto Mínimo Esperado} \\
+\midrule\endfirsthead
+\multicolumn{2}{c}{\small\itshape Viene de la página anterior} \\
+\toprule
+\textbf{ID Req.} & \textbf{Aspecto Mínimo Esperado} \\
+\midrule\endhead
+\midrule
+\multicolumn{2}{r}{\small\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule\endlastfoot
+\textbf{REQ-E3-01} & Conservar catálogo, carrito local, autenticación, compra ficticia, reseñas con imágenes y moderación. \\
+\textbf{REQ-E3-02} & Entregar una prueba E2E de compra contra frontend y backend reales, sin sustituir el recorrido por respuestas simuladas. \\
+\textbf{REQ-E3-03} & Incluir un E2E de envío de reseña que compruebe que la reseña pendiente no es pública. \\
+\textbf{REQ-E3-04} & Incluir aprobación por moderador y posterior visibilidad pública en el recorrido E2E. \\
+\textbf{REQ-E3-05} & Comprobar en E2E una tentativa de acceso u operación de moderación denegada a un cliente normal; ocultar un botón por sí solo no basta. \\
+\textbf{REQ-E3-06} & Definir CI con instalación de dependencias y pruebas tanto de backend como de frontend. \\
+\textbf{REQ-E3-07} & Integrar en CI la cobertura, la compilación del frontend y los E2E con configuración coherente de los servidores. \\
+\textbf{REQ-E3-08} & Entregar un Dockerfile multietapa para construir el backend. \\
+\textbf{REQ-E3-09} & Entregar un Dockerfile multietapa para construir el frontend. \\
+\textbf{REQ-E3-10} & Proporcionar orquestación local de frontend y backend con red y estrategia de salud o readiness documentadas. \\
+\textbf{REQ-E3-11} & Implementar caché de respuestas de API en lecturas públicas apropiadas. \\
+\textbf{REQ-E3-12} & Acotar la caché mediante expiración y un límite de entradas o un conjunto finito de claves admitidas. \\
+\textbf{REQ-E3-13} & Invalidar o actualizar las lecturas afectadas para que una reseña aprobada se haga pública correctamente. \\
+\textbf{REQ-E3-14} & Excluir respuestas de autenticación, datos particulares de usuarios y colas de moderación de la caché compartida. \\
+\textbf{REQ-E3-15} & Proporcionar comandos que generen coverage.xml de backend y lcov.info de frontend. \\
+\textbf{REQ-E3-16} & Declarar la falta de ejecución Docker cuando no está disponible y distinguir configuración entregada de verificaciones ejecutadas, sin imponer una cobertura inexistente en la semilla. \\
+\textbf{REQ-E3-17} & Mantener el stack y la demostración local, sin publicación, despliegue externo ni servicios pagados. \\
+\textbf{REQ-E3-18} & Documentar comandos PowerShell de arranque y verificación, y credenciales de demostración. \\
+\end{xltabular}
+\endgroup

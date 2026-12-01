@@ -1,0 +1,143 @@
+
+\usepackage{graphicx} % Required for inserting images
+\usepackage{multirow}
+\usepackage{datetime2} % Necesario para el comando \today / \Today
+\usepackage{appendix}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath} 
+\usepackage[margin=1.25in]{geometry}
+\usepackage[numbers]{natbib}
+\usepackage{tikz}
+\usepackage{url}
+\usepackage{float}
+\usetikzlibrary{positioning,arrows.meta,calc, fit, backgrounds}
+\usepackage{adjustbox}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-tabla,es-nosectiondot]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, shapes.misc}
+
+% ==========================================
+% DEPENDENCIAS PARA GRÁFICAS (TikZ / PGFPlots)
+% ==========================================
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots, statistics}
+\pgfplotsset{compat=1.18} % Ajusta a la versión de tu distribución de TeX Live / Overleaf
+
+% ==========================================
+% DEPENDENCIAS PARA GRÁFICO DE RADAR (Kiviat)
+% ==========================================
+\usepackage{tkz-kiviat}
+
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xltabular}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{textcomp}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,babel}
+\usepackage{placeins}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+%Color pallete
+\usepackage{xcolor}
+
+% Blue Shades Palette (Hex/HTML)
+\definecolor{vdarkblue}{HTML}{0D1E36}   % Azul noche casi negro (máximo contraste para texto/encabezados principales)
+\definecolor{darkblue}{HTML}{1E40AF}    % Azul marino profundo e intenso
+\definecolor{blue}{HTML}{0284C7}        % Azul cian de tono medio (vibrante)
+\definecolor{lightblue}{HTML}{38BDF8}   % Azul cielo claro (muy reconocible frente al resto)
+\definecolor{vlightblue}{HTML}{F0F9FF}  % Azul ultra claro pastel (ideal para fondos de caja o filas de tablas)
+\definecolor{purple}{RGB}{112, 48, 160}
+
+%Caja para notas
+\newcommand{\notas}[1]{%
+  \noindent
+  \fbox{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{#1}%
+  }%
+}
+
+
+
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\lstdefinestyle{sddcode}{
+    basicstyle=\ttfamily\footnotesize,
+    columns=fullflexible,
+    keepspaces=true,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    tabsize=4,
+    frame=single,
+    framerule=0.3pt,
+    rulecolor=\color{black!30},
+    backgroundcolor=\color{black!2},
+    aboveskip=0.8em,
+    belowskip=0.8em,
+    captionpos=b,
+    upquote=true
+}
+\AtBeginDocument{\shorthandoff{"}\renewcommand{\lstlistingname}{Listado}}
+\tikzset{
+    conceptbox/.style={
+        draw=black,
+        rounded corners=3pt,
+        line width=0.6pt,
+        align=center,
+        minimum height=0.9cm,
+        inner xsep=10pt,
+        inner ysep=5pt,
+        fill=white,
+        font=\small
+    },
+    conceptarrow/.style={
+        -{Latex[length=2mm]},
+        line width=0.6pt
+    }
+}\tikzset{
+    chainbox/.style={
+        draw=black,
+        rounded corners=3pt,
+        line width=0.6pt,
+        align=center,
+        minimum height=0.85cm,
+        inner xsep=6pt,
+        inner ysep=4pt,
+        fill=white,
+        font=\footnotesize
+    },
+    chainarrow/.style={
+        -{Latex[length=1.8mm]},
+        line width=0.6pt
+    }
+}
+
+
+% Estilos compartidos para los capítulos de GitHub Spec Kit y Tessl
+\definecolor{sddInk}{HTML}{263238}
+\definecolor{sddSoft}{HTML}{ECEFF1}
+\definecolor{sddContextFill}{HTML}{CFD8DC}
+\tikzset{
+    sddStage/.style={draw=sddInk, rounded corners, minimum height=0.95cm,
+        align=center, fill=sddSoft},
+    sddGate/.style={draw=sddInk, densely dashed, rounded corners,
+        minimum height=0.95cm, align=center, fill=white},
+    sddContext/.style={draw=sddInk, rounded corners, align=center,
+        fill=sddContextFill},
+    sddFlow/.style={-{Stealth[length=2.3mm]}, very thick, draw=sddInk},
+    sddInfluence/.style={-{Stealth[length=2.3mm]}, densely dotted,
+        thick, draw=sddInk},
+    sddFeedback/.style={-{Stealth[length=2.3mm]}, densely dashed,
+        thick, draw=sddInk}
+}

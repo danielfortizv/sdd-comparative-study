@@ -1,0 +1,522 @@
+{
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 39
+  },
+  "baseComponent": {
+    "key": "ecommerce-e2-kiro-20261109",
+    "name": "Ecommerce E2 Kiro posthoc 2026-11-09",
+    "qualifier": "TRK",
+    "measures": []
+  },
+  "components": [
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/models/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/app/models/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/api/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/app/api/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/app/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/App.tsx",
+      "name": "App.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/App.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/api/auth_register.py",
+      "name": "auth_register.py",
+      "qualifier": "FIL",
+      "path": "backend/app/api/auth_register.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "51"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/api/auth_signin.py",
+      "name": "auth_signin.py",
+      "qualifier": "FIL",
+      "path": "backend/app/api/auth_signin.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "38"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "name": "AuthView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/AuthView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "272"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/state/cart.ts",
+      "name": "cart.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/state/cart.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "86"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/views/CartView.tsx",
+      "name": "CartView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/CartView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "90"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/api/catalog.py",
+      "name": "catalog.py",
+      "qualifier": "FIL",
+      "path": "backend/app/api/catalog.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "22"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/catalog_service.py",
+      "name": "catalog_service.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/catalog_service.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "14"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/views/CatalogView.tsx",
+      "name": "CatalogView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/CatalogView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "133"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/models/checkout.py",
+      "name": "checkout.py",
+      "qualifier": "FIL",
+      "path": "backend/app/models/checkout.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "24"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/api/checkout.py",
+      "name": "checkout.py",
+      "qualifier": "FIL",
+      "path": "backend/app/api/checkout.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "14"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/checkout_service.py",
+      "name": "checkout_service.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/checkout_service.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/views/CheckoutView.tsx",
+      "name": "CheckoutView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/CheckoutView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "187"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/api/client.ts",
+      "name": "client.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/api/client.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "168"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/models/customer.py",
+      "name": "customer.py",
+      "qualifier": "FIL",
+      "path": "backend/app/models/customer.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/state/JourneyState.tsx",
+      "name": "JourneyState.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/state/JourneyState.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "107"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "backend/app/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/main.tsx",
+      "name": "main.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/main.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "13"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/api/moderation.py",
+      "name": "moderation.py",
+      "qualifier": "FIL",
+      "path": "backend/app/api/moderation.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/views/ModerationView.tsx",
+      "name": "ModerationView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/ModerationView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "126"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/moderator_seed.py",
+      "name": "moderator_seed.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/moderator_seed.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/password.py",
+      "name": "password.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/password.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/password_verify.py",
+      "name": "password_verify.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/password_verify.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "18"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/models/product.py",
+      "name": "product.py",
+      "qualifier": "FIL",
+      "path": "backend/app/models/product.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "14"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "name": "ProductReviews.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/ProductReviews.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "114"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/registration_service.py",
+      "name": "registration_service.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/registration_service.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/models/review.py",
+      "name": "review.py",
+      "qualifier": "FIL",
+      "path": "backend/app/models/review.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "51"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/review_service.py",
+      "name": "review_service.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/review_service.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "167"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/views/ReviewForm.tsx",
+      "name": "ReviewForm.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/ReviewForm.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "214"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/api/reviews.py",
+      "name": "reviews.py",
+      "qualifier": "FIL",
+      "path": "backend/app/api/reviews.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "134"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/state/reviews.ts",
+      "name": "reviews.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/state/reviews.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "87"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/models/session.py",
+      "name": "session.py",
+      "qualifier": "FIL",
+      "path": "backend/app/models/session.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "11"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:backend/app/services/signin_service.py",
+      "name": "signin_service.py",
+      "qualifier": "FIL",
+      "path": "backend/app/services/signin_service.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "37"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/styles.css",
+      "name": "styles.css",
+      "qualifier": "FIL",
+      "path": "frontend/src/styles.css",
+      "language": "css",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "93"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e2-kiro-20261109:frontend/src/types.ts",
+      "name": "types.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/types.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "81"
+        }
+      ]
+    }
+  ]
+}

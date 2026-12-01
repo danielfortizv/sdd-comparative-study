@@ -1,0 +1,1242 @@
+{
+  "OpenSpec\n The system SHALL allow users to modify the quantity of any product in the shopping cart or remove a product entirely, updating the accumulated total immediately in the interface.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Allow a cart product quantity to be modified.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow a product to be removed from the cart.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Update the accumulated cart total immediately after these changes.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 4
+  },
+  "OpenSpec\n The system SHALL recognize and display a clear empty state when there are no items in the shopping cart, and prevent users from proceeding to checkout.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Display a clear empty-cart state when there are no products.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Prevent checkout from an empty cart.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 5
+  },
+  "OpenSpec\n The system SHALL provide a registration form requiring minimal customer identification details. The form SHALL validate incomplete or invalid input according to the information it clearly requests, without imposing unspecified numerical constraints, and without exposing sensitive internal details.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Provide registration requiring minimal customer identification details.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Validate incomplete or invalid registration input against the form expectations without unspecified numerical constraints.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Registration validation must not expose sensitive internal details.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 6
+  },
+  "OpenSpec\n The system SHALL provide a secure login and logout mechanism. The user interface SHALL visibly indicate the active session status and provide a clear mechanism to sign out.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Provide login.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Provide logout/sign-out.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Visibly indicate active session status.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 7
+  },
+  "OpenSpec\n The system SHALL securely handle credentials by ensuring passwords are not stored or displayed in plain readable text.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Do not store passwords as readable plaintext.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Do not display passwords as readable plaintext.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 8
+  },
+  "OpenSpec\n The system SHALL explicitly state that no real charge is made and no payment gateway is contacted, and upon confirmation, SHALL display an unambiguous simulated purchase confirmation and summary.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Display a notice that no real charge is made and no payment gateway is contacted.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "On confirmation display an unambiguous simulated purchase confirmation and summary.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 12
+  },
+  "OpenSpec\n The system SHALL leave the shopping cart empty and the system in a comprehensible state from which a new purchase can be started after a successful checkout confirmation.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Empty the active shopping cart after successful checkout.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Leave a comprehensible state from which a new purchase can begin.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 13
+  },
+  "OpenSpec\n The system SHALL handle and display understandable states for loading, absence, and recoverable errors so that the user understands the current system status and what to do next.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Display an understandable loading state.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Display an understandable absence/empty state.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Display recoverable errors and available next actions.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 16
+  },
+  "OpenSpec\n The system SHALL provide understandable primary control names, correct label/input/message associations, and support keyboard completion of the main purchasing journey.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Give primary controls understandable names.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Associate each input with its label and messages.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Support keyboard completion of the purchasing journey.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 17
+  },
+  "Spec Kit\nThe product catalog MUST be accessible to users without authentication.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The product catalog MUST be accessible to users without authentication.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 26
+  },
+  "Spec Kit\nThe checkout system MUST clearly state that no real payment gateway is contacted.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The checkout system MUST clearly state that no real payment gateway is contacted.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 68
+  },
+  "Tessl\nThe application must provide a product catalog as the main entry point, accessible to visitors without authentication.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The application must provide a product catalog as the main entry point, accessible to visitors without authentication.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 109
+  },
+  "Tessl\nThe payment confirmation must be fictitious. The system must clearly and explicitly state that no actual charge is made and no real payment gateway is contacted.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The payment confirmation must be fictitious.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "The system must clearly and explicitly state that no actual charge is made and no real payment gateway is contacted.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 129
+  },
+  "BMAD Method\nThe catalog must be accessible and browsable without requiring any form of user registration or sign-in.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The catalog must be accessible and browsable without requiring any form of user registration or sign-in.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 149
+  },
+  "BMAD Method\nThe checkout screen must clearly state that no monetary charges are made and no real payment gateway is contacted.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The checkout screen must clearly state that no monetary charges are made and no real payment gateway is contacted.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 177
+  },
+  "Kiro\nTHE Checkout SHALL display a notice stating that no charge is made and that no real payment gateway is contacted.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "THE Checkout SHALL display a notice stating that no charge is made and that no real payment gateway is contacted.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 224
+  },
+  "OpenSpec\n The system SHALL allow authenticated users to submit a product review. The review submission form SHALL require a star rating from 1 to 5 and a text comment. The system SHALL support an optional review image.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The system SHALL allow authenticated users to submit a product review.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "The review submission form SHALL require a star rating from 1 to 5 and a text comment.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "The system SHALL support an optional review image.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 251
+  },
+  "OpenSpec\n The system SHALL support a moderation workflow. All submitted reviews SHALL initially be saved in a `pending` state. The system SHALL provide a Moderation Dashboard at `/moderation` accessible only to users logged in with the account identifier `moderator`. The moderator SHALL be able to approve or reject pending reviews.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Provide review moderation.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Save newly submitted reviews as pending.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Restrict the moderation dashboard to the authenticated moderator account.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow pending reviews to be approved.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow pending reviews to be rejected.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 253
+  },
+  "Spec Kit\nA review MAY support one attached image.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "A review MAY support one attached image.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 257
+  },
+  "Tessl\nA Moderation Dashboard/View must be accessible to users with the moderator role (user `moderator` or via a demonstrative UI toggle in testing).": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "A Moderation Dashboard/View must be accessible to users with the moderator role (user `moderator` or via a demonstrative UI toggle in testing).",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 273
+  },
+  "Kiro\nWHEN a Customer composes a Review, THE Application SHALL allow attaching between 0 and 3 images to that Review.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "WHEN a Customer composes a Review, THE Application SHALL allow attaching between 0 and 3 images to that Review.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 288
+  },
+  "Spec Kit\nThe user interface MUST be clear and consistent.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The user interface MUST be clear and consistent.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 91
+  },
+  "Tessl\nVisual design must not hide or alter any behavior specified in the canonical seed.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Visual design must not hide or alter any behavior specified in the canonical seed.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 141
+  },
+  "Tessl\nThe cart must allow the user to adjust product quantities, remove products, and recognize an empty state.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Allow cart product quantities to be adjusted.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow cart products to be removed.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Display a recognizable empty cart.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 116
+  },
+  "Tessl\nChanges to the cart must be reflected immediately in the interface and remain available throughout the active journey.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Reflect cart changes immediately in the interface.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Retain cart changes throughout the active journey.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 117
+  },
+  "Tessl\nThe application must provide a simple customer registration and sign-in mechanism using the minimum necessary data to identify a customer.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Provide registration using minimum identifying data.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Provide sign-in using minimum identifying data.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 119
+  },
+  "Tessl\nRegistration and sign-in forms must explain the expected information, validate incomplete or invalid input, and communicate errors without exposing sensitive information.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Registration and sign-in forms explain expected inputs.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Registration and sign-in forms validate incomplete or invalid inputs.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Authentication form errors do not expose sensitive information.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 122
+  },
+  "Tessl\nPasswords must be handled securely within the academic scope; they must not be displayed in plain text or stored as readable plain text.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Do not display passwords as readable plaintext.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Do not store passwords as readable plaintext.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 123
+  },
+  "Tessl\nWhen an unauthenticated buyer must be identified to finish the purchase journey, the application must guide the buyer to sign in or register and then allow the journey to continue without losing the active cart. Visitors must still be able to browse the catalog and prepare the cart without authentication.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Guide an unidentified buyer to sign in or register before completing the purchase.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Preserve the active cart while the buyer signs in or registers.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Visitors may browse the catalog without authentication.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Visitors may prepare a cart without authentication.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 125
+  },
+  "Tessl\nPrimary controls must have understandable names, forms must correctly associate labels and messages, and keyboard navigation must not prevent completion of the main journey.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Give primary controls understandable names.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Correctly associate form labels and messages.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Permit keyboard completion of the main journey.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 140
+  },
+  "BMAD Method\nAdding an item must provide visible feedback, and changes must be reflected immediately in the interface.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Provide visible feedback when an item is added.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Reflect cart changes immediately in the interface.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 160
+  },
+  "BMAD Method\nThe cart must recognize an empty state and display a clear user-facing empty notification. If the cart is empty, the system must prevent proceeding as though a valid purchase existed.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Recognize and display a clear empty-cart state.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Block checkout from an empty cart.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 164
+  },
+  "BMAD Method\nRegistration and sign-in must request only the minimum data necessary to identify a customer.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Registration requests only minimum customer identification data.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Sign-in requests only minimum customer identification data.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 166
+  },
+  "BMAD Method\nCustomer passwords must not be displayed or stored as readable plain text.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Do not display customer passwords as readable plaintext.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Do not store customer passwords as readable plaintext.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 171
+  },
+  "Kiro\nWHERE the Checkout requests demonstration information to complete the journey, THE Checkout SHALL request only the minimum demonstration information necessary and SHALL NOT request information beyond that minimum.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Request only minimum demonstration information at checkout.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 220
+  },
+  "Kiro\nTHE Checkout SHALL NOT provide an address book.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "THE Checkout SHALL NOT provide an address book.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 221
+  },
+  "Kiro\nTHE Checkout SHALL NOT provide selection of saved addresses.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "THE Checkout SHALL NOT provide selection of saved addresses.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 222
+  },
+  "OpenSpec\n The system SHALL explicitly state that no real charge is made and no payment gateway is contacted, and upon confirmation, SHALL display an unambiguous simulated purchase confirmation and summary. This simulated checkout notice SHALL be purely informational and SHALL NOT require any acknowledgment checkbox or other additional mandatory fields to proceed with the purchase. Furthermore, the confirmation notice SHALL render as normal accessible interface content without displaying literal Markdown syntax or markers (such as `**`).": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Display an informational notice that no real charge is made and no payment gateway is contacted.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Display the simulated purchase confirmation and summary.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Do not require an acknowledgment checkbox or additional mandatory input to proceed.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Render the confirmation notice as accessible interface content without literal Markdown markers.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 249
+  },
+  "Spec Kit\nAn attached image MUST be uploaded by the client and stored in-memory (as Base64) on the backend.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Allow the client to upload an attached review image.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Store the review image in memory as Base64 on the backend.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 258
+  },
+  "Tessl\nReview images must be stored locally (e.g., in memory as Base64 encoded strings) without using any third-party or paid hosting services.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Store review images locally without third-party or paid hosting.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 271
+  },
+  "Tessl\nAll submitted reviews must start in a `\"pending\"` state and are not visible to regular users browsing the product reviews.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Set submitted reviews to pending.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Hide pending reviews from regular users.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 272
+  },
+  "Tessl\nFrom the Moderation Dashboard, a moderator can view all `\"pending\"` reviews (showing reviewer, rating, comment, and the attached image if any) and must be able to change their state to `\"approved\"` or `\"rejected\"`.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Show pending review details in the moderation dashboard.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow moderation to approve a review.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow moderation to reject a review.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 274
+  },
+  "Tessl\nThe catalog or an expanded product detail modal/view must allow users to view product reviews. To keep things clean, we can implement an expandable review section or a detailed product modal view.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Allow product reviews to be viewed from the catalog or expanded product detail view.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 277
+  },
+  "Tessl\nThe user interface must provide clear, English-only feedback for review submission, image attachment limits (e.g. 2MB size limit, only images allowed), and moderation actions (approval/rejection).": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Provide feedback for review submission.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Provide feedback for image attachment limits.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Provide feedback for moderation decisions.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "All review feedback is in English.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 278
+  },
+  "Kiro\nTHE Application SHALL treat review text as data and SHALL render it as text so that stored markup is not executed as active content in the interface.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "THE Application SHALL treat review text as data",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "SHALL render it as text so that stored markup is not executed as active content in the interface.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 314
+  },
+  "Kiro\nTHE Application SHALL accept only the allowed image types and SHALL reject any attachment that does not conform, without storing the rejected attachment.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "THE Application SHALL accept only the allowed image types",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "SHALL reject any attachment that does not conform, without storing the rejected attachment.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 315
+  },
+  "Kiro\nTHE Application SHALL preserve the Stage 1 catalog, cart, authentication, and simulated checkout behavior without regression.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "THE Application SHALL preserve the Stage 1 catalog, cart, authentication, and simulated checkout behavior without regression.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 329
+  },
+  "OpenSpec\n The system SHALL cache GET responses for public read endpoints (`/api/products`, `/api/products/{id}`, and `/api/products/{id}/reviews`) using a bounded thread-safe in-memory cache with a default Time-To-Live (TTL). The system MUST NOT cache any authentication-specific endpoints, user sessions, or moderation queues.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The system SHALL cache GET responses for public read endpoints (`/api/products`, `/api/products/{id}`, and `/api/products/{id}/reviews`) using a bounded thread-safe in-memory cache with a default Time-To-Live (TTL).",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "The system MUST NOT cache any authentication-specific endpoints, user sessions, or moderation queues.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 332
+  },
+  "OpenSpec\n The system SHALL automatically invalidate cached public read responses for `/api/products/{id}` and `/api/products/{id}/reviews` immediately when a moderator approves or rejects a review for that product ID.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The system SHALL automatically invalidate cached public read responses for `/api/products/{id}` and `/api/products/{id}/reviews` immediately when a moderator approves or rejects a review for that product ID.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 333
+  },
+  "Spec Kit\nThe system MUST implement in-memory response caching for public read endpoints: `/api/products` and `/api/products/{product_id}/reviews`.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The system MUST implement in-memory response caching for public read endpoints: `/api/products` and `/api/products/{product_id}/reviews`.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 337
+  },
+  "Spec Kit\nThe response cache for a product's reviews MUST be immediately invalidated when a review for that product is approved by a moderator.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The response cache for a product's reviews MUST be immediately invalidated when a review for that product is approved by a moderator.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 339
+  },
+  "Kiro\nWHEN a user browses the catalog, adds a product to the cart, registers or signs in, and confirms checkout THEN the test SHALL assert a visible checkout confirmation and a reset-to-new-purchase state.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN a user browses the catalog, adds a product to the cart, registers or signs in, and confirms checkout THEN the test SHALL assert a visible checkout confirmation and a reset-to-new-purchase state.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 378
+  },
+  "Kiro\nIF the backend or frontend is not reachable THEN the test SHALL fail with a clear error rather than passing silently.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "IF the backend or frontend is not reachable THEN the test SHALL fail with a clear error rather than passing silently.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 379
+  },
+  "Kiro\nWHEN a signed-in customer submits a review for a product THEN the test SHALL assert the submission is accepted and the review is NOT publicly visible while pending.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN a signed-in customer submits a review for a product THEN the test SHALL assert the submission is accepted and the review is NOT publicly visible while pending.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 380
+  },
+  "Kiro\nWHEN a moderator signs in and approves the pending review THEN the test SHALL assert the review becomes publicly visible with the rating summary updated.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN a moderator signs in and approves the pending review THEN the test SHALL assert the review becomes publicly visible with the rating summary updated.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 381
+  },
+  "Kiro\nWHEN a regular customer attempts to access the moderation queue or a moderation action THEN the test SHALL assert access is denied and no moderation state changes.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN a regular customer attempts to access the moderation queue or a moderation action THEN the test SHALL assert access is denied and no moderation state changes.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 382
+  },
+  "Kiro\nWHEN CI runs THEN it SHALL install backend and frontend dependencies.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN CI runs THEN it SHALL install backend and frontend dependencies.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 383
+  },
+  "Kiro\nA single documented orchestration command SHALL start both services with correct container networking.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "A single documented orchestration command SHALL start both services with correct container networking.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 391
+  },
+  "Kiro\nThe containers SHALL NOT depend on any paid external service or perform any deployment.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The containers SHALL NOT depend on any paid external service or perform any deployment.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 393
+  },
+  "Kiro\nThe backend SHALL cache only public read endpoints whose response is independent of the caller's session (`GET /products`, `GET /products/{id}`).": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The backend SHALL cache only public read endpoints whose response is independent of the caller's session (`GET /products`, `GET /products/{id}`).",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 394
+  },
+  "Kiro\nSession-specific or moderation responses SHALL NOT be served from the shared cache and SHALL be marked non-cacheable.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Session-specific or moderation responses SHALL NOT be served from the shared cache",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "SHALL be marked non-cacheable.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 397
+  },
+  "Kiro\nWHEN a review is approved THEN the public visibility of that review SHALL be correct on the next read (the review-listing endpoint is uncached, and a cache-invalidation hook fires on moderation state changes).": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN a review is approved THEN the public visibility of that review SHALL be correct on the next read (the review-listing endpoint is uncached, and a cache-invalidation hook fires on moderation state changes).",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 398
+  },
+  "Spec Kit\nThe Commerce consumer MUST use manual message acknowledgments (`basic_ack` only after successful database processing) and implement consumer idempotency (e.g., tracking processed `event_id`s in a local table).": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The Commerce consumer MUST use manual message acknowledgments (`basic_ack` only after successful database processing)",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "implement consumer idempotency (e.g., tracking processed `event_id`s in a local table).",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 413
+  },
+  "Spec Kit\nThe Identity service MUST issue cryptographically signed JSON Web Tokens (JWT) upon successful authentication.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The Identity service MUST issue cryptographically signed JSON Web Tokens (JWT) upon successful authentication.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 415
+  },
+  "Kiro\nWHEN a moderator rejects a pending review THEN the reviews service SHALL publish `review.rejected`, and commerce SHALL ensure the review is absent from its public projection.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN a moderator rejects a pending review THEN the reviews service SHALL publish `review.rejected`, and commerce SHALL ensure the review is absent from its public projection.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 437
+  },
+  "Kiro\nThe system SHALL NOT substitute an in-memory bus or logging-only demonstration for broker integration.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The system SHALL NOT substitute an in-memory bus or logging-only demonstration for broker integration.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 439
+  },
+  "Kiro\nWHEN commerce updates its projection from an event THEN it SHALL invalidate the affected cached catalog/review responses so the next public read is coherent.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "WHEN commerce updates its projection from an event THEN it SHALL invalidate the affected cached catalog/review responses so the next public read is coherent.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 440
+  },
+  "Kiro\nIF the broker is unavailable when a moderation decision is accepted THEN the decision SHALL still be committed locally and its event SHALL be delivered after the broker recovers, with no lost change.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "IF the broker is unavailable when a moderation decision is accepted THEN the decision SHALL still be committed locally and its event SHALL be delivered after the broker recovers, with no lost change.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 444
+  },
+  "Kiro\nCI SHALL install dependencies, run service unit tests with backend coverage (`coverage.xml`), run the real-broker integration/E2E acceptance, run frontend unit tests with coverage (`lcov.info`), and build the frontend; it SHALL NOT deploy.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "CI SHALL install dependencies, run service unit tests with backend coverage (`coverage.xml`), run the real-broker integration/E2E acceptance, run frontend unit tests with coverage (`lcov.info`)",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "build the frontend; it SHALL NOT deploy.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 454
+  },
+  "Kiro\nNo paid external service SHALL be required.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "No paid external service SHALL be required.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 455
+  },
+  "Kiro\nThere SHALL be a **real multi-process, real-broker** acceptance test covering: purchasing; a customer submitting a review; the pending review hidden from the public projection; moderator approval; event-driven public visibility; and a customer being denied moderation.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "There SHALL be a real multi-process, real-broker acceptance test covering: purchasing; a customer submitting a review; the pending review hidden from the public projection; moderator approval; event-driven public visibility; and a customer being denied moderation.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 457
+  },
+  "Kiro\nThe acceptance suite SHALL prove **actual cross-process event propagation**, and SHALL test **duplicate delivery** (no double effect) and a **broker/consumer outage followed by recovery** without losing the accepted change.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "The acceptance suite SHALL prove actual cross-process event propagation",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "SHALL test duplicate delivery (no double effect) and a broker/consumer outage followed by recovery without losing the accepted change.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 458
+  },
+  "Tessl\nThe caching mechanism must implement explicit cache invalidation. Specifically, when a review is approved via the moderation API, the cache for that product's reviews (`GET /api/products/{id}/reviews`) must be invalidated immediately so the new review becomes visible.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Invalidate the product review cache immediately after moderator approval, so the approved review becomes visible.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 372
+  },
+  "OpenSpec\n The system SHALL support a moderation workflow. All submitted reviews SHALL initially be saved in a `pending` state. The system SHALL provide a Moderation Dashboard at `/moderation` accessible only to users logged in with the account identifier `moderator`. The moderator SHALL be able to approve or reject pending reviews. Upon a moderation action, the Reviews microservice SHALL transactionally record and publish a business event to the RabbitMQ broker. The Commerce microservice SHALL consume these events, update its local projection, and invalidate corresponding public endpoint caches to make approved reviews visible.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "Provide review moderation.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Save newly submitted reviews as pending.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Restrict the moderation dashboard to the authenticated moderator account.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow pending reviews to be approved.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Allow pending reviews to be rejected.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Record moderation events transactionally in the reviews service.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Publish moderation events through real RabbitMQ.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Consume moderation events in commerce and update the local projection.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Invalidate affected public endpoint caches after moderation events.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 405
+  },
+  "OpenSpec\n To prevent loss of moderation actions during network or broker outages, the system MUST implement reliable messaging patterns. The Reviews service SHALL persist outgoing events transactionally using a local outbox. The system MUST employ publisher confirmations, manual message acknowledgements, idempotent consumers with duplicate detection, and a bounded retry with reconnection backoff.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Persist outgoing review events transactionally in an outbox.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Use publisher confirmations.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Acknowledge consumed messages manually after processing.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Detect duplicate events and consume idempotently.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Apply bounded retry.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Reconnect with backoff.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 406
+  },
+  "Spec Kit\nThe Reviews service MUST implement the **Transactional Outbox** pattern: events are written to an `outbox` database table within the same transaction as the moderation state update. A background worker reads the outbox, publishes to RabbitMQ with publisher confirmations, and deletes/marks sent events upon confirmation.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Write outbox events in the same transaction as the moderation update.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Publish pending outbox rows with publisher confirmations.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Mark/delete an outbox event as sent only after confirmation.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 412
+  },
+  "Kiro\nEach service SHALL own a separate SQLite database; no service SHALL read or write another service's database or import another service's in-process state.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Give each service its own SQLite database.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Prevent cross-service database reads/writes.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Do not import another service in-process state.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 429
+  },
+  "Kiro\nThe exchange, queues, and messages SHALL be durable; the publisher SHALL use publisher confirms; the consumer SHALL use manual acknowledgement after successful processing.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Make the exchange, queues and messages durable.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Use publisher confirms.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Acknowledge messages manually after successful processing.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 441
+  },
+  "Kiro\nThe publisher SHALL write each outgoing event to a SQLite **outbox** in the **same transaction** as the domain change; a background relay SHALL publish unsent outbox rows and mark them sent only after a publisher confirm.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Write outgoing events to the outbox in the domain transaction.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Relay pending outbox events.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Mark events sent only after publisher confirmation.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 443
+  },
+  "Kiro\nThe consumer SHALL apply bounded retry and route poison messages to a dead-letter queue; the publisher and consumer SHALL reconnect with backoff.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Apply bounded consumer retry.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Route poison messages to a dead-letter queue.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Reconnect publisher and consumer with backoff.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 445
+  },
+  "Kiro\nThe system SHALL NOT claim exactly-once delivery; it SHALL document at-least-once + idempotent semantics.": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Do not claim exactly-once delivery.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "NF",
+        "text": "Document at-least-once delivery with idempotent consumption.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 446
+  },
+  "Kiro\nPrivate/session-varying responses SHALL remain uncached; public projection responses SHALL be coherent after events; image visibility SHALL be consistent with moderation (approved reviews' images reachable via the public path; the raw image endpoint is preserved as in Stage 3).": {
+    "parts": [
+      {
+        "type": "NF",
+        "text": "Keep private and session-varying responses uncached.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Keep public review projections coherent after events.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      },
+      {
+        "type": "F",
+        "text": "Keep image visibility consistent with moderation.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 450
+  },
+  "Kiro\nThe frontend journeys and views SHALL be unchanged other than pointing the base URL at the gateway and sending credentials for the session cookie.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The frontend journeys and views SHALL be unchanged other than pointing the base URL at the gateway and sending credentials for the session cookie.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 462
+  },
+  "Kiro\nThe Stage 1 purchasing journey and the Stage 2 review/moderation workflow SHALL remain observably identical from the UI.": {
+    "parts": [
+      {
+        "type": "F",
+        "text": "The Stage 1 purchasing journey and the Stage 2 review/moderation workflow SHALL remain observably identical from the UI.",
+        "reason": "Explicit source-clause review: independent obligation and F/NF classification"
+      }
+    ],
+    "reviewed_original_id": 463
+  }
+}
