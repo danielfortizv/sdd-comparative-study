@@ -37,3 +37,12 @@ BMAD E1 y OpenSpec E4 conservan el alcance incompleto de sus implementaciones hi
 Los ocho libros bilingües usan los valores académicos seleccionados de LaTeX v3. Consulte [la selección](datos_graficas.csv), [la procedencia](metric_provenance.csv) y [las limitaciones metodológicas](LIMITACIONES_METODOLOGICAS.md). Los archivos por etapa contienen las respuestas SonarQube seleccionadas y las capturas recuperadas.
 
 La [aceptación histórica](functional_compliance_historical.csv), las [observaciones de la fase 5.3](functional_compliance_retrospective.csv) y la [corroboración audiovisual](functional_video_observations.csv) se pueden consultar con sus identificadores de escenario. El [inventario de capturas](screenshot_inventory.csv) vincula las imágenes preservadas. El [registro de feedback](feedback_incidents.csv) documenta las 38 incidencias históricas disponibles.
+
+
+## D4 · Cumplimiento funcional atómico
+
+La auditoría desglosa los 19 grupos originales en 116 subcriterios y 476 combinaciones. Los libros conservan las filas históricas y añaden las adjudicaciones por criterio. Cada fila cuenta una vez y solo PASS suma al porcentaje acreditado. Los parciales conservan su estado. El límite superior excluye los fallos y los parciales con un componente fallido demostrado.
+
+La evidencia disponible acredita 63,45 % en la adjudicación histórica y 75,63 % en la consolidada. El rango compatible consolidado es 75,63–93,91 %. Las diferencias reflejan evidencia adicional del mismo cierre experimental. E1 y E2 usan referencias retrospectivas. E3 y E4 usan contratos históricos comunes con decisiones nativas documentadas.
+
+Los [resultados por criterio](D4-Atomic/D4_ATOMIC_COMPLIANCE.csv), [el resumen por etapa y herramienta](D4-Atomic/D4_COMPLIANCE_SUMMARY.csv) y [el resumen por grupo original](D4-Atomic/D4_PARENT_COMPLIANCE.csv) complementan la [matriz histórica](functional_compliance_historical.csv), las [observaciones retrospectivas](functional_compliance_retrospective.csv) y la [evidencia audiovisual](functional_video_observations.csv). Se conservan las [87 verificaciones pendientes](D4-Atomic/D4_PENDING_VERIFICATION.csv) y las [limitaciones metodológicas](D4-Atomic/D4_METHODOLOGICAL_ISSUES.md). El fallo histórico AC-45 de Spec Kit E4 registró un p95 de transferencias de 2.803,02 ms frente a 500 ms y queda fuera de los 35 criterios comunes. [Registro de fallos históricos](D4-Atomic/D4_HISTORICAL_FAILURES.csv)
