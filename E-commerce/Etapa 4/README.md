@@ -50,7 +50,7 @@ Puedes sustituir `OpenSpec` por `Kiro`, `Tessl` o `SpecKit`. Esto detiene la apl
 
 ## Fuentes para el análisis posterior
 
-`Evaluacion/` conserva la semilla común, los prompts enviados, las sesiones originales, las estadísticas nativas disponibles, las versiones y tiempos de ejecución. La cobertura XML y LCOV queda en las carpetas de cada implementación. `Evaluacion/source-manifest.json` inventaría las fuentes con SHA-256; no calcula costos ni métricas del estudio. Las intervenciones del orquestador están separadas en `Evaluacion/driver-interventions.md`.
+Cada herramienta conserva sus semillas, prompts, sesiones originales, estadísticas nativas y metadatos en su carpeta `docs/`, siguiendo la organización de Calculadora. La cobertura XML y LCOV queda en las carpetas de cada implementación. Las métricas auditadas y su trazabilidad se encuentran en `../../evidence/E-commerce/`.
 
 Las especificaciones nativas se encuentran en `OpenSpec/openspec/changes/stage-4-microservices/`, `Kiro/.kiro/specs/ecommerce-stage4/`, `Tessl/specs/` y `Spec Kit/specs/004-stage4-microservices/`.
 
