@@ -1,0 +1,33 @@
+{
+  "resultado": "OK",
+  "tipo_de_valores": "Promedios orientativos, no medidos",
+  "formula": "(Cobertura E1 + Cobertura E3) / 2",
+  "estimaciones_E2": {
+    "OpenSpec": {
+      "E1_medida": "88.70",
+      "E3_medida": "12.80",
+      "E2_estimada": "50.75"
+    },
+    "Spec Kit": {
+      "E1_medida": "96.90",
+      "E3_medida": "76.30",
+      "E2_estimada": "86.60"
+    },
+    "Tessl": {
+      "E1_medida": "97.40",
+      "E3_medida": "12.40",
+      "E2_estimada": "54.90"
+    },
+    "Kiro": {
+      "E1_medida": "89.50",
+      "E3_medida": "81.50",
+      "E2_estimada": "85.50"
+    }
+  },
+  "excluidas_de_cumplimiento_y_variaciones": true,
+  "archivos_modificados": [
+    "etapa2.tex",
+    "cobertura/trazabilidad.tex"
+  ],
+  "resto_de_archivos": "idénticos a V8"
+}

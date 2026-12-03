@@ -1,0 +1,2134 @@
+{
+  "revision": "V10",
+  "basis_article": "Ecommerce_cobertura_estimada_v9",
+  "method": "Reviewed lowest-level normative obligations; source conditions inherited; parent/children and scenarios/examples not double counted; explicit semantic duplicates and superseded amendments excluded; schema-field sets kept together unless native explicit child criteria exist. All stages including E1 recounted under the same versioned protocol.",
+  "rows": [
+    {
+      "stage": 1,
+      "tool": "OpenSpec",
+      "status": "observed",
+      "tokens_in": 6173848,
+      "tokens_cache": 4995644.0,
+      "tokens_out": 39187.0,
+      "credits": null,
+      "msgs": 4,
+      "agent_seconds": 1376.0,
+      "tool_calls": 90.0,
+      "tokens_partial": true,
+      "token_reconciliation": "raw primary-model prompt 6173848 = uncached 1178204 + cached 4995644",
+      "legacy_msgs_reported": 86.0,
+      "msgs_note": "4 human-text messages in frozen implementation session; historical CSV 86 is primary model API requests, not human interactions. Prior specification sessions are outside this excerpt.",
+      "msgs_partial": true,
+      "agent_time_partial": false,
+      "credits_partial": false,
+      "consumption_scope_note": "Only first valid implementation session; earlier specification sessions unavailable in this scope. Stage-total comparison unavailable.",
+      "cost_scenario_usd": 2.8693356,
+      "actual_billed_cost_usd": null,
+      "coverage": 88.7,
+      "loc": 1338.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 12.0,
+      "cognitive_complexity": 67.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 109.0,
+      "rating": "A/A/A",
+      "findings": 12.0,
+      "density_findings": 8.968609865470851,
+      "spec_files": 4.0,
+      "spec_lines": 200.0,
+      "spec_density": 50.0,
+      "requirements": 38,
+      "ratio_ce": 6.69,
+      "req_clod": 19.0,
+      "native_requirement_units": 19,
+      "legacy_atomic_requirements": 25.0,
+      "revision": "V10",
+      "functional_requirements": 30,
+      "nonfunctional_requirements": 8,
+      "recovered_spec_inventory": [
+        {
+          "path": "openspec/changes/stage-1-ecommerce/tasks.md",
+          "lines": 28,
+          "sha256": "c0379d25cbc1741e85d775e14ef4fe10d83fa8f6e8fd7a406dbe069197aab0fb",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308480",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        },
+        {
+          "path": "openspec/changes/stage-1-ecommerce/proposal.md",
+          "lines": 15,
+          "sha256": "f0547bd74784f735707f234aadac1aa25bbf770838abc51ad2ddfd21442936a9",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308483",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        },
+        {
+          "path": "openspec/changes/stage-1-ecommerce/design.md",
+          "lines": 40,
+          "sha256": "b20d085701816c6ab9ae98c496f8e2d20e56fe5cbed8c51351a8bc8737c33fce",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308492",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        },
+        {
+          "path": "openspec/changes/stage-1-ecommerce/specs/stage-1-ecommerce/spec.md",
+          "lines": 117,
+          "sha256": "ad1c8e1fd934dc02bf448a08e82feec7c7206c338830bfb0c89c771da4e9c8e0",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308495",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        }
+      ],
+      "recovered_distribution": [
+        15,
+        24.75,
+        34.0,
+        59.25,
+        117
+      ],
+      "distribution": [
+        15,
+        24.75,
+        34.0,
+        59.25,
+        117
+      ],
+      "spec_inventory": [
+        {
+          "path": "openspec/changes/stage-1-ecommerce/tasks.md",
+          "lines": 28,
+          "sha256": "c0379d25cbc1741e85d775e14ef4fe10d83fa8f6e8fd7a406dbe069197aab0fb",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308480",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        },
+        {
+          "path": "openspec/changes/stage-1-ecommerce/proposal.md",
+          "lines": 15,
+          "sha256": "f0547bd74784f735707f234aadac1aa25bbf770838abc51ad2ddfd21442936a9",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308483",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        },
+        {
+          "path": "openspec/changes/stage-1-ecommerce/design.md",
+          "lines": 40,
+          "sha256": "b20d085701816c6ab9ae98c496f8e2d20e56fe5cbed8c51351a8bc8737c33fce",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308492",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        },
+        {
+          "path": "openspec/changes/stage-1-ecommerce/specs/stage-1-ecommerce/spec.md",
+          "lines": 117,
+          "sha256": "ad1c8e1fd934dc02bf448a08e82feec7c7206c338830bfb0c89c771da4e9c8e0",
+          "source_session": "Caso 3-Ecommerce\\Etapa 1\\Evidencias\\OpenSpec\\session-implementacion-inicial.jsonl",
+          "call_id": "read_file__call_308495",
+          "session_sha256": "a6dcac5045dbb661cb20e6bc65ed996b7afe750f5038965ed42042e024e34f78"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 1,
+        "herramienta": "OpenSpec",
+        "cumple": 29,
+        "no_cumple": 1,
+        "porcentaje": "96.67",
+        "apoyo": 1,
+        "redundancia": 0,
+        "total_extras": 1
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 1,
+      "tool": "Spec Kit",
+      "status": "observed",
+      "tokens_in": 29051956,
+      "tokens_cache": 23734225.0,
+      "tokens_out": 146373.0,
+      "credits": null,
+      "msgs": 19.0,
+      "agent_seconds": 76672.0,
+      "tool_calls": 162.0,
+      "tokens_partial": false,
+      "token_reconciliation": "historical uncached input plus cached input; main-model definition reconciled from raw statistics",
+      "agent_time_partial": false,
+      "credits_partial": false,
+      "cost_scenario_usd": 12.85408725,
+      "actual_billed_cost_usd": null,
+      "coverage": 96.9,
+      "loc": 1734.0,
+      "bugs": 1.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 13.0,
+      "cognitive_complexity": 83.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 77.0,
+      "rating": "A/B/A",
+      "findings": 14.0,
+      "density_findings": 8.073817762399077,
+      "spec_files": 7.0,
+      "spec_lines": 765.0,
+      "spec_density": 109.28571428571429,
+      "requirements": 126,
+      "ratio_ce": 2.2666666666666666,
+      "req_clod": 16.470588235294116,
+      "native_requirement_units": 77,
+      "legacy_atomic_requirements": 90.0,
+      "revision": "V10",
+      "functional_requirements": 64,
+      "nonfunctional_requirements": 62,
+      "distribution": [
+        19,
+        51.0,
+        88.0,
+        159.5,
+        237
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 1\\Spec Kit\\specs\\001-stage1-ecommerce\\contracts\\api.md",
+          "lines": 149,
+          "physical_lines": 165,
+          "sha256": "e270be6eb37ff45f2a1a32e5e305fcfe9cd18308ebcfd8137c150a14d7cf324d"
+        },
+        {
+          "path": "Etapa 1\\Spec Kit\\specs\\001-stage1-ecommerce\\data-model.md",
+          "lines": 46,
+          "physical_lines": 65,
+          "sha256": "ae9fc878e3d9320b274e936b59793037e32bb8c07928a2aca753db5c871cbe95"
+        },
+        {
+          "path": "Etapa 1\\Spec Kit\\specs\\001-stage1-ecommerce\\plan.md",
+          "lines": 56,
+          "physical_lines": 84,
+          "sha256": "df1f05a88cb33e54cf7ebb864d55b1082f06500a11b01caf05462be47b462d4a"
+        },
+        {
+          "path": "Etapa 1\\Spec Kit\\specs\\001-stage1-ecommerce\\quickstart.md",
+          "lines": 88,
+          "physical_lines": 105,
+          "sha256": "15a63b9fad68a17595f789e8ab03a6f1e10a1499fc89d249a4893a07856b2d1a"
+        },
+        {
+          "path": "Etapa 1\\Spec Kit\\specs\\001-stage1-ecommerce\\research.md",
+          "lines": 19,
+          "physical_lines": 26,
+          "sha256": "35706b0eaeb1c661b0dcf55512725ea3907eae6fbbffed797fa731bebd449a1f"
+        },
+        {
+          "path": "Etapa 1\\Spec Kit\\specs\\001-stage1-ecommerce\\spec.md",
+          "lines": 170,
+          "physical_lines": 223,
+          "sha256": "1cfcac37da2ab1666a84b805883e3da452e462fb31016e38127ef70c2a4e9923"
+        },
+        {
+          "path": "Etapa 1\\Spec Kit\\specs\\001-stage1-ecommerce\\tasks.md",
+          "lines": 237,
+          "physical_lines": 312,
+          "sha256": "a97c9d96169f1fc95b3e6e9b962ac980c39cb1dc00926e26aa004f3491431e78"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 1,
+        "herramienta": "Spec Kit",
+        "cumple": 27,
+        "no_cumple": 3,
+        "porcentaje": "90.00",
+        "apoyo": 1,
+        "redundancia": 0,
+        "total_extras": 1
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 1,
+      "tool": "Tessl",
+      "status": "observed",
+      "tokens_in": 5134845,
+      "tokens_cache": 4103621,
+      "tokens_out": 73813,
+      "credits": null,
+      "msgs": 10.0,
+      "agent_seconds": 1219.0,
+      "tool_calls": 88.0,
+      "tokens_partial": false,
+      "token_reconciliation": "Primary model only from two raw cumulative final snapshots; historical CSV combined auxiliary roles. Main prompt includes cache.",
+      "agent_time_partial": false,
+      "credits_partial": false,
+      "cost_scenario_usd": 2.82669615,
+      "actual_billed_cost_usd": null,
+      "coverage": 97.4,
+      "loc": 1545.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 8.0,
+      "cognitive_complexity": 86.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 95.0,
+      "rating": "A/A/A",
+      "findings": 8.0,
+      "density_findings": 5.17799352750809,
+      "spec_files": 3.0,
+      "spec_lines": 109.0,
+      "spec_density": 36.333333333333336,
+      "requirements": 71,
+      "ratio_ce": 14.174311926605505,
+      "req_clod": 65.13761467889908,
+      "native_requirement_units": 40,
+      "legacy_atomic_requirements": 40.0,
+      "revision": "V10",
+      "functional_requirements": 35,
+      "nonfunctional_requirements": 36,
+      "distribution": [
+        29,
+        30.5,
+        32.0,
+        40.0,
+        48
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 1\\Tessl\\specs\\requirements.md",
+          "lines": 48,
+          "physical_lines": 55,
+          "sha256": "2913c82e0f27fabda607354e8ebebf9a1026f00deeb857383cf5e6085119e018"
+        },
+        {
+          "path": "Etapa 1\\Tessl\\specs\\tasks.md",
+          "lines": 32,
+          "physical_lines": 37,
+          "sha256": "4d1dde4b3640b93bfdcd3eca6cbd5358e71f770c98060ec8f63c513edfe90512"
+        },
+        {
+          "path": "Etapa 1\\Tessl\\specs\\technical_design.md",
+          "lines": 29,
+          "physical_lines": 40,
+          "sha256": "014b0d71b5d2814bb20a3acc9ec162af5dc766158f6665e44538702ec956ac26"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 1,
+        "herramienta": "Tessl",
+        "cumple": 29,
+        "no_cumple": 1,
+        "porcentaje": "96.67",
+        "apoyo": 1,
+        "redundancia": 0,
+        "total_extras": 1
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 1,
+      "tool": "BMAD Method",
+      "status": "observed",
+      "tokens_in": 5302106,
+      "tokens_cache": 3892178,
+      "tokens_out": 57312,
+      "credits": null,
+      "msgs": 14.0,
+      "agent_seconds": 1546.0,
+      "tool_calls": 85.0,
+      "tokens_partial": false,
+      "token_reconciliation": "Sum final cumulative checkpoints of two different official sessions; raw second session Input Tokens already includes Cache Reads. Auxiliary roles excluded. Historical CSV mixed cached semantics and roles.",
+      "agent_time_partial": false,
+      "credits_partial": false,
+      "cost_scenario_usd": 3.2145267000000004,
+      "actual_billed_cost_usd": null,
+      "coverage": 89.1,
+      "loc": 1261.0,
+      "bugs": 1.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 8.0,
+      "cognitive_complexity": 62.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 34.0,
+      "rating": "A/B/A",
+      "findings": 9.0,
+      "density_findings": 7.137192704203014,
+      "spec_files": 5.0,
+      "spec_lines": 265.0,
+      "spec_density": 53.0,
+      "requirements": 38,
+      "ratio_ce": 4.758490566037736,
+      "req_clod": 14.339622641509434,
+      "native_requirement_units": null,
+      "legacy_atomic_requirements": 31.0,
+      "revision": "V10",
+      "functional_requirements": 33,
+      "nonfunctional_requirements": 5,
+      "distribution": [
+        24,
+        38.0,
+        46.0,
+        74.0,
+        83
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 1\\Bmad Method\\_bmad-output\\planning-artifacts\\architecture.md",
+          "lines": 46,
+          "physical_lines": 60,
+          "sha256": "0c2a66118a7e48ea1ac02b93461bd4825cafb31f108ab9dcf8e283f55990a809"
+        },
+        {
+          "path": "Etapa 1\\Bmad Method\\_bmad-output\\planning-artifacts\\epics_and_stories.md",
+          "lines": 74,
+          "physical_lines": 95,
+          "sha256": "ad90a9f9e1e25c33c6d34101d33f0714c2396e9bbe2b649104001fe0f075f636"
+        },
+        {
+          "path": "Etapa 1\\Bmad Method\\_bmad-output\\planning-artifacts\\prd.md",
+          "lines": 83,
+          "physical_lines": 100,
+          "sha256": "ad35b31ea185017f56874da699f674f25f04595d30416293669df73b5b552e64"
+        },
+        {
+          "path": "Etapa 1\\Bmad Method\\_bmad-output\\planning-artifacts\\ux_design.md",
+          "lines": 38,
+          "physical_lines": 49,
+          "sha256": "b6cda0915de5fb362168f4aea6c055c0b42ed94fc7fc6cf023eaf6fbd1e463d5"
+        },
+        {
+          "path": "Etapa 1\\Bmad Method\\_bmad-output\\planning-artifacts\\ux_experience.md",
+          "lines": 24,
+          "physical_lines": 31,
+          "sha256": "088bf4229283e8b5fc86c25d850869f229665c5c4d4e420df488a56a9c530798"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 1,
+        "herramienta": "BMAD",
+        "cumple": 28,
+        "no_cumple": 2,
+        "porcentaje": "93.33",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 1,
+      "tool": "Kiro",
+      "status": "observed",
+      "tokens_in": null,
+      "tokens_cache": null,
+      "tokens_out": null,
+      "credits": 205.37,
+      "msgs": 9.0,
+      "agent_seconds": 11132.0,
+      "tool_calls": null,
+      "tokens_partial": false,
+      "agent_time_partial": false,
+      "credits_partial": false,
+      "cost_scenario_usd": 6.1611,
+      "actual_billed_cost_usd": null,
+      "coverage": 89.5,
+      "loc": 1682.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 18.0,
+      "cognitive_complexity": 139.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 143.0,
+      "rating": "A/A/A",
+      "findings": 18.0,
+      "density_findings": 10.70154577883472,
+      "spec_files": 3.0,
+      "spec_lines": 608.0,
+      "spec_density": 202.66666666666666,
+      "requirements": 108,
+      "ratio_ce": 2.7664473684210527,
+      "req_clod": 17.763157894736842,
+      "native_requirement_units": 68,
+      "legacy_atomic_requirements": 101.0,
+      "revision": "V10",
+      "functional_requirements": 52,
+      "nonfunctional_requirements": 56,
+      "distribution": [
+        143,
+        180.5,
+        218.0,
+        232.5,
+        247
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 1\\Kiro\\.kiro\\specs\\ecommerce-stage1\\design.md",
+          "lines": 247,
+          "physical_lines": 387,
+          "sha256": "94db516f35e332859fe7327b1d95ff3241c17c33c5ec63b5defb6b099b1be0ed"
+        },
+        {
+          "path": "Etapa 1\\Kiro\\.kiro\\specs\\ecommerce-stage1\\requirements.md",
+          "lines": 143,
+          "physical_lines": 208,
+          "sha256": "d74e8be7b61260a1ad9a9e17ec3fbd02e8de7da9df1bf098ccca6a275deb8109"
+        },
+        {
+          "path": "Etapa 1\\Kiro\\.kiro\\specs\\ecommerce-stage1\\tasks.md",
+          "lines": 218,
+          "physical_lines": 273,
+          "sha256": "ccf09aa03ecb9e101724105176059a37be038260908966b17a365446c898b816"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 1,
+        "herramienta": "Kiro",
+        "cumple": 28,
+        "no_cumple": 2,
+        "porcentaje": "93.33",
+        "apoyo": 2,
+        "redundancia": 0,
+        "total_extras": 2
+      },
+      "credits_status": "available"
+    },
+    {
+      "stage": 2,
+      "tool": "OpenSpec",
+      "status": "observed",
+      "tokens_in": 6227697,
+      "tokens_cache": 5480267,
+      "tokens_out": 30492,
+      "thought_tokens": 22867,
+      "tokens_partial": false,
+      "credits": null,
+      "msgs": 1,
+      "tool_calls": 84,
+      "agent_seconds": 557.088,
+      "agent_time_partial": false,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 2.2176130499999998,
+      "actual_billed_cost_usd": null,
+      "coverage": 50.75,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e2-openspec-measures.json",
+      "loc": 2240.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 19.0,
+      "cognitive_complexity": 131.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 140.0,
+      "rating": "A/A/A",
+      "findings": 19.0,
+      "density_findings": 8.482142857142858,
+      "spec_files": 8,
+      "spec_lines": 322,
+      "spec_density": 40.25,
+      "requirements": 51,
+      "ratio_ce": 6.956521739130435,
+      "req_clod": 15.838509316770185,
+      "native_requirement_units": 23,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 42,
+      "nonfunctional_requirements": 9,
+      "added_loc": 919,
+      "deleted_loc": 12,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        15,
+        26.75,
+        30.0,
+        37.0,
+        120
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\design.md",
+          "lines": 40,
+          "physical_lines": 53,
+          "sha256": "b20d085701816c6ab9ae98c496f8e2d20e56fe5cbed8c51351a8bc8737c33fce"
+        },
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\proposal.md",
+          "lines": 15,
+          "physical_lines": 22,
+          "sha256": "f0547bd74784f735707f234aadac1aa25bbf770838abc51ad2ddfd21442936a9"
+        },
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\specs\\stage-1-ecommerce\\spec.md",
+          "lines": 120,
+          "physical_lines": 168,
+          "sha256": "640df61827d38f3321446fcc1ed01fc16c28fcfe661d3a9f1e5f162c781c2f87"
+        },
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\tasks.md",
+          "lines": 30,
+          "physical_lines": 42,
+          "sha256": "c133f302e81951941bc8c2ef5d54efc85be8dca24b53f6a3fe2dc252a301bb59"
+        },
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-2-reviews\\design.md",
+          "lines": 30,
+          "physical_lines": 41,
+          "sha256": "5896863596b2f0bbbdb512cf331d907513051d15b74c0cea6f6861b0ea1407c8"
+        },
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-2-reviews\\proposal.md",
+          "lines": 28,
+          "physical_lines": 37,
+          "sha256": "c06c1f10f0663e0ffc69965ebd75e05bf3c0b5e0338b2f2449ae4274d2cf31f3"
+        },
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-2-reviews\\specs\\product-reviews\\spec.md",
+          "lines": 36,
+          "physical_lines": 51,
+          "sha256": "07b690497beddcd4f766c31da805e272b7bd6f3f02e8e74815168cccfabbb762"
+        },
+        {
+          "path": "Etapa 2\\OpenSpec\\openspec\\changes\\stage-2-reviews\\tasks.md",
+          "lines": 23,
+          "physical_lines": 35,
+          "sha256": "21c343945b6676be379353d79805b7c6d4223cb70152006e614fce6fb2b92856"
+        }
+      ],
+      "coverage_status": "estimated",
+      "functional_compliance": {
+        "etapa": 2,
+        "herramienta": "OpenSpec",
+        "cumple": 10,
+        "no_cumple": 0,
+        "porcentaje": "100.00",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 2,
+      "tool": "Spec Kit",
+      "status": "observed",
+      "tokens_in": 5887368,
+      "tokens_cache": 5268162,
+      "tokens_out": 29612,
+      "thought_tokens": 16483,
+      "tokens_partial": false,
+      "credits": null,
+      "msgs": 1,
+      "tool_calls": 92,
+      "agent_seconds": 799.118,
+      "agent_time_partial": false,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 1.9855412999999997,
+      "actual_billed_cost_usd": null,
+      "coverage": 86.6,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e2-speckit-measures.json",
+      "loc": 2419.0,
+      "bugs": 3.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 21.0,
+      "cognitive_complexity": 142.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 114.0,
+      "rating": "A/B/A",
+      "findings": 24.0,
+      "density_findings": 9.921455146754857,
+      "spec_files": 14,
+      "spec_lines": 1109,
+      "spec_density": 79.21428571428571,
+      "requirements": 138,
+      "ratio_ce": 2.181244364292155,
+      "req_clod": 12.443642921550948,
+      "native_requirement_units": 91,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 78,
+      "nonfunctional_requirements": 60,
+      "added_loc": 683,
+      "deleted_loc": 16,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        14,
+        35.0,
+        55.0,
+        110.5,
+        237
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\001-stage1-ecommerce\\contracts\\api.md",
+          "lines": 149,
+          "physical_lines": 165,
+          "sha256": "e270be6eb37ff45f2a1a32e5e305fcfe9cd18308ebcfd8137c150a14d7cf324d"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\001-stage1-ecommerce\\data-model.md",
+          "lines": 46,
+          "physical_lines": 65,
+          "sha256": "ae9fc878e3d9320b274e936b59793037e32bb8c07928a2aca753db5c871cbe95"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\001-stage1-ecommerce\\plan.md",
+          "lines": 56,
+          "physical_lines": 84,
+          "sha256": "df1f05a88cb33e54cf7ebb864d55b1082f06500a11b01caf05462be47b462d4a"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\001-stage1-ecommerce\\quickstart.md",
+          "lines": 88,
+          "physical_lines": 105,
+          "sha256": "15a63b9fad68a17595f789e8ab03a6f1e10a1499fc89d249a4893a07856b2d1a"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\001-stage1-ecommerce\\research.md",
+          "lines": 19,
+          "physical_lines": 26,
+          "sha256": "35706b0eaeb1c661b0dcf55512725ea3907eae6fbbffed797fa731bebd449a1f"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\001-stage1-ecommerce\\spec.md",
+          "lines": 170,
+          "physical_lines": 223,
+          "sha256": "1cfcac37da2ab1666a84b805883e3da452e462fb31016e38127ef70c2a4e9923"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\001-stage1-ecommerce\\tasks.md",
+          "lines": 237,
+          "physical_lines": 312,
+          "sha256": "a97c9d96169f1fc95b3e6e9b962ac980c39cb1dc00926e26aa004f3491431e78"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\002-product-reviews\\contracts\\api.md",
+          "lines": 118,
+          "physical_lines": 131,
+          "sha256": "1585579e6f3a57993447d82acf8a938530b4c49ebdbc7bc896aacf1568261518"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\002-product-reviews\\data-model.md",
+          "lines": 14,
+          "physical_lines": 18,
+          "sha256": "0f40095a03a784a5d12543ebde80cfcfaae07c1222d5fdedbc00c2e8825bfd4d"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\002-product-reviews\\plan.md",
+          "lines": 41,
+          "physical_lines": 51,
+          "sha256": "90a0041177beb197a198b68b6c30aeb857ce8a367fde01f44874ea23a8582511"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\002-product-reviews\\quickstart.md",
+          "lines": 54,
+          "physical_lines": 66,
+          "sha256": "55ed9be3775023fc6b85a52dcc982283f7e1e9c65b4b88824c00e5b2999a10cd"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\002-product-reviews\\research.md",
+          "lines": 33,
+          "physical_lines": 41,
+          "sha256": "f63117c3a0b52a6031f21a876c7ae2110340e28fec52da324c7d50bb394cf6dd"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\002-product-reviews\\spec.md",
+          "lines": 58,
+          "physical_lines": 91,
+          "sha256": "33b630a6c527c0a6a510ddcd0cd80cedcc418a1a4d5cab611e4a745158ce4958"
+        },
+        {
+          "path": "Etapa 2\\Spec Kit\\specs\\002-product-reviews\\tasks.md",
+          "lines": 26,
+          "physical_lines": 33,
+          "sha256": "6c94df35ec82a26d0395dee693adec83780d703637361ec89828d9c51f52ce25"
+        }
+      ],
+      "coverage_status": "estimated",
+      "functional_compliance": {
+        "etapa": 2,
+        "herramienta": "Spec Kit",
+        "cumple": 10,
+        "no_cumple": 0,
+        "porcentaje": "100.00",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 2,
+      "tool": "Tessl",
+      "status": "observed",
+      "tokens_in": 3105723,
+      "tokens_cache": 2620418,
+      "tokens_out": 23528,
+      "thought_tokens": 14240,
+      "tokens_partial": false,
+      "credits": null,
+      "msgs": 1,
+      "tool_calls": 64,
+      "agent_seconds": 543.754,
+      "agent_time_partial": false,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 1.3327722,
+      "actual_billed_cost_usd": null,
+      "coverage": 54.9,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e2-tessl-measures.json",
+      "loc": 2601.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 21.0,
+      "cognitive_complexity": 144.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 153.0,
+      "rating": "A/A/A",
+      "findings": 21.0,
+      "density_findings": 8.073817762399077,
+      "spec_files": 3,
+      "spec_lines": 153,
+      "spec_density": 51.0,
+      "requirements": 84,
+      "ratio_ce": 17.0,
+      "req_clod": 54.90196078431373,
+      "native_requirement_units": 50,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 49,
+      "nonfunctional_requirements": 35,
+      "added_loc": 1051,
+      "deleted_loc": 8,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        45,
+        47.0,
+        49.0,
+        54.0,
+        59
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 2\\Tessl\\specs\\requirements.md",
+          "lines": 59,
+          "physical_lines": 68,
+          "sha256": "923e77affae9172f7cb935ae93f552e2e48baad525fdc6f16b5c19238cac6273"
+        },
+        {
+          "path": "Etapa 2\\Tessl\\specs\\tasks.md",
+          "lines": 45,
+          "physical_lines": 53,
+          "sha256": "71df1b5718fc29b18bb3fccffa57b14c222801cdf1082bc61b5599b174ae9e05"
+        },
+        {
+          "path": "Etapa 2\\Tessl\\specs\\technical_design.md",
+          "lines": 49,
+          "physical_lines": 63,
+          "sha256": "fd5a3438438e9f5e4d0a17c3096708d8f778eacbcf591c1b953f9cccecc22c57"
+        }
+      ],
+      "coverage_status": "estimated",
+      "functional_compliance": {
+        "etapa": 2,
+        "herramienta": "Tessl",
+        "cumple": 10,
+        "no_cumple": 0,
+        "porcentaje": "100.00",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 2,
+      "tool": "BMAD Method",
+      "status": "not-executed",
+      "legacy_atomic_requirements": null,
+      "revision": "V10"
+    },
+    {
+      "stage": 2,
+      "tool": "Kiro",
+      "status": "observed",
+      "tokens_in": null,
+      "tokens_cache": null,
+      "tokens_out": null,
+      "credits": 49.10875042951908,
+      "credits_partial": false,
+      "msgs": 3,
+      "tool_calls": 144,
+      "agent_seconds": 3243.894,
+      "agent_time_partial": false,
+      "agent_time_basis": "native IDE usage_summary.elapsedTime; three turns including aborted work",
+      "tokens_partial": false,
+      "cost_scenario_usd": 1.4732625128855723,
+      "actual_billed_cost_usd": null,
+      "coverage": 85.5,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e2-kiro-measures.json",
+      "loc": 2690.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 38.0,
+      "cognitive_complexity": 249.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 268.0,
+      "rating": "A/A/A",
+      "findings": 38.0,
+      "density_findings": 14.12639405204461,
+      "spec_files": 6,
+      "spec_lines": 1123,
+      "spec_density": 187.16666666666666,
+      "requirements": 191,
+      "ratio_ce": 2.3953695458593054,
+      "req_clod": 17.008014247551202,
+      "native_requirement_units": 120,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 98,
+      "nonfunctional_requirements": 93,
+      "added_loc": 1096,
+      "deleted_loc": 103,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        124,
+        139.25,
+        180.5,
+        239.75,
+        253
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 2\\Kiro\\.kiro\\specs\\ecommerce-stage1\\design.md",
+          "lines": 247,
+          "physical_lines": 387,
+          "sha256": "94db516f35e332859fe7327b1d95ff3241c17c33c5ec63b5defb6b099b1be0ed"
+        },
+        {
+          "path": "Etapa 2\\Kiro\\.kiro\\specs\\ecommerce-stage1\\requirements.md",
+          "lines": 143,
+          "physical_lines": 208,
+          "sha256": "d74e8be7b61260a1ad9a9e17ec3fbd02e8de7da9df1bf098ccca6a275deb8109"
+        },
+        {
+          "path": "Etapa 2\\Kiro\\.kiro\\specs\\ecommerce-stage1\\tasks.md",
+          "lines": 218,
+          "physical_lines": 273,
+          "sha256": "ccf09aa03ecb9e101724105176059a37be038260908966b17a365446c898b816"
+        },
+        {
+          "path": "Etapa 2\\Kiro\\.kiro\\specs\\ecommerce-stage2\\design.md",
+          "lines": 253,
+          "physical_lines": 362,
+          "sha256": "67ad9cf5130f42d104225c2732280ce173f421097bf53b34a24240c2b51372ef"
+        },
+        {
+          "path": "Etapa 2\\Kiro\\.kiro\\specs\\ecommerce-stage2\\requirements.md",
+          "lines": 124,
+          "physical_lines": 175,
+          "sha256": "90d7ffbc6cff7dfd4d6346e4d4bcec09f1177a87f1279669c9788ebb946867d1"
+        },
+        {
+          "path": "Etapa 2\\Kiro\\.kiro\\specs\\ecommerce-stage2\\tasks.md",
+          "lines": 138,
+          "physical_lines": 163,
+          "sha256": "5bf6021eaaf45711dcf095f5d1aa5b41af632c279bb6fd5dda6b3d20cb9ba639"
+        }
+      ],
+      "coverage_status": "estimated",
+      "functional_compliance": {
+        "etapa": 2,
+        "herramienta": "Kiro",
+        "cumple": 10,
+        "no_cumple": 0,
+        "porcentaje": "100.00",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "available"
+    },
+    {
+      "stage": 3,
+      "tool": "OpenSpec",
+      "status": "observed",
+      "tokens_in": 14639233,
+      "tokens_cache": 12267235,
+      "tokens_out": 35878,
+      "thought_tokens": 69307,
+      "tokens_partial": true,
+      "credits": null,
+      "msgs": 6,
+      "tool_calls": 273,
+      "agent_seconds": 129.112,
+      "agent_time_partial": true,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 5.72098425,
+      "actual_billed_cost_usd": null,
+      "coverage": 12.8,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e3-openspec-measures.json",
+      "loc": 2311.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 19.0,
+      "cognitive_complexity": 141.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 140.0,
+      "rating": "A/A/A",
+      "findings": 19.0,
+      "density_findings": 8.221549112938122,
+      "spec_files": 12,
+      "spec_lines": 445,
+      "spec_density": 37.083333333333336,
+      "requirements": 57,
+      "ratio_ce": 5.193258426966292,
+      "req_clod": 12.808988764044942,
+      "native_requirement_units": 28,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 42,
+      "nonfunctional_requirements": 15,
+      "added_loc": 90,
+      "deleted_loc": 19,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        15,
+        26.75,
+        30.0,
+        36.5,
+        120
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\design.md",
+          "lines": 40,
+          "physical_lines": 53,
+          "sha256": "b20d085701816c6ab9ae98c496f8e2d20e56fe5cbed8c51351a8bc8737c33fce"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\proposal.md",
+          "lines": 15,
+          "physical_lines": 22,
+          "sha256": "f0547bd74784f735707f234aadac1aa25bbf770838abc51ad2ddfd21442936a9"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\specs\\stage-1-ecommerce\\spec.md",
+          "lines": 120,
+          "physical_lines": 168,
+          "sha256": "640df61827d38f3321446fcc1ed01fc16c28fcfe661d3a9f1e5f162c781c2f87"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\tasks.md",
+          "lines": 30,
+          "physical_lines": 42,
+          "sha256": "c133f302e81951941bc8c2ef5d54efc85be8dca24b53f6a3fe2dc252a301bb59"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-2-reviews\\design.md",
+          "lines": 30,
+          "physical_lines": 41,
+          "sha256": "5896863596b2f0bbbdb512cf331d907513051d15b74c0cea6f6861b0ea1407c8"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-2-reviews\\proposal.md",
+          "lines": 28,
+          "physical_lines": 37,
+          "sha256": "c06c1f10f0663e0ffc69965ebd75e05bf3c0b5e0338b2f2449ae4274d2cf31f3"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-2-reviews\\specs\\product-reviews\\spec.md",
+          "lines": 36,
+          "physical_lines": 51,
+          "sha256": "07b690497beddcd4f766c31da805e272b7bd6f3f02e8e74815168cccfabbb762"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-2-reviews\\tasks.md",
+          "lines": 23,
+          "physical_lines": 35,
+          "sha256": "21c343945b6676be379353d79805b7c6d4223cb70152006e614fce6fb2b92856"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-3-delivery\\design.md",
+          "lines": 36,
+          "physical_lines": 48,
+          "sha256": "9f4eaf03e2bcb70d4b236656cf139b9c5f636ea93ffc0195477064cb16d72e69"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-3-delivery\\proposal.md",
+          "lines": 30,
+          "physical_lines": 39,
+          "sha256": "9324cf197ff94285269246b3149905216294a326ad13e471275e9e502940df52"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-3-delivery\\specs\\delivery-automation-and-caching\\spec.md",
+          "lines": 38,
+          "physical_lines": 54,
+          "sha256": "b4295ec0736aa97b9a1af18d0410b3cd2063e726c8b38418d7a1914c4528faad"
+        },
+        {
+          "path": "Etapa 3\\OpenSpec\\openspec\\changes\\stage-3-delivery\\tasks.md",
+          "lines": 19,
+          "physical_lines": 27,
+          "sha256": "770ba2c9205780f71899b4942e15d80736e45ff50133831685d04ad8f38283b0"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 3,
+        "herramienta": "OpenSpec",
+        "cumple": 18,
+        "no_cumple": 0,
+        "porcentaje": "100.00",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 3,
+      "tool": "Spec Kit",
+      "status": "observed",
+      "tokens_in": 9740725,
+      "tokens_cache": 8146018,
+      "tokens_out": 31089,
+      "thought_tokens": 54140,
+      "tokens_partial": true,
+      "credits": null,
+      "msgs": 4,
+      "tool_calls": 189,
+      "agent_seconds": 596.368,
+      "agent_time_partial": true,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 3.8937642,
+      "actual_billed_cost_usd": null,
+      "coverage": 76.3,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e3-speckit-measures.json",
+      "loc": 2466.0,
+      "bugs": 3.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 20.0,
+      "cognitive_complexity": 147.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 113.0,
+      "rating": "A/B/A",
+      "findings": 23.0,
+      "density_findings": 9.326845093268451,
+      "spec_files": 21,
+      "spec_lines": 1451,
+      "spec_density": 69.0952380952381,
+      "requirements": 150,
+      "ratio_ce": 1.6995175740868367,
+      "req_clod": 10.337698139214336,
+      "native_requirement_units": 107,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 78,
+      "nonfunctional_requirements": 72,
+      "added_loc": 56,
+      "deleted_loc": 9,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        14,
+        38.0,
+        53.0,
+        69.0,
+        237
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\001-stage1-ecommerce\\contracts\\api.md",
+          "lines": 149,
+          "physical_lines": 165,
+          "sha256": "e270be6eb37ff45f2a1a32e5e305fcfe9cd18308ebcfd8137c150a14d7cf324d"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\001-stage1-ecommerce\\data-model.md",
+          "lines": 46,
+          "physical_lines": 65,
+          "sha256": "ae9fc878e3d9320b274e936b59793037e32bb8c07928a2aca753db5c871cbe95"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\001-stage1-ecommerce\\plan.md",
+          "lines": 56,
+          "physical_lines": 84,
+          "sha256": "df1f05a88cb33e54cf7ebb864d55b1082f06500a11b01caf05462be47b462d4a"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\001-stage1-ecommerce\\quickstart.md",
+          "lines": 88,
+          "physical_lines": 105,
+          "sha256": "15a63b9fad68a17595f789e8ab03a6f1e10a1499fc89d249a4893a07856b2d1a"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\001-stage1-ecommerce\\research.md",
+          "lines": 19,
+          "physical_lines": 26,
+          "sha256": "35706b0eaeb1c661b0dcf55512725ea3907eae6fbbffed797fa731bebd449a1f"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\001-stage1-ecommerce\\spec.md",
+          "lines": 170,
+          "physical_lines": 223,
+          "sha256": "1cfcac37da2ab1666a84b805883e3da452e462fb31016e38127ef70c2a4e9923"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\001-stage1-ecommerce\\tasks.md",
+          "lines": 237,
+          "physical_lines": 312,
+          "sha256": "a97c9d96169f1fc95b3e6e9b962ac980c39cb1dc00926e26aa004f3491431e78"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\002-product-reviews\\contracts\\api.md",
+          "lines": 118,
+          "physical_lines": 131,
+          "sha256": "1585579e6f3a57993447d82acf8a938530b4c49ebdbc7bc896aacf1568261518"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\002-product-reviews\\data-model.md",
+          "lines": 14,
+          "physical_lines": 18,
+          "sha256": "0f40095a03a784a5d12543ebde80cfcfaae07c1222d5fdedbc00c2e8825bfd4d"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\002-product-reviews\\plan.md",
+          "lines": 41,
+          "physical_lines": 51,
+          "sha256": "90a0041177beb197a198b68b6c30aeb857ce8a367fde01f44874ea23a8582511"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\002-product-reviews\\quickstart.md",
+          "lines": 54,
+          "physical_lines": 66,
+          "sha256": "55ed9be3775023fc6b85a52dcc982283f7e1e9c65b4b88824c00e5b2999a10cd"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\002-product-reviews\\research.md",
+          "lines": 33,
+          "physical_lines": 41,
+          "sha256": "f63117c3a0b52a6031f21a876c7ae2110340e28fec52da324c7d50bb394cf6dd"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\002-product-reviews\\spec.md",
+          "lines": 58,
+          "physical_lines": 91,
+          "sha256": "33b630a6c527c0a6a510ddcd0cd80cedcc418a1a4d5cab611e4a745158ce4958"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\002-product-reviews\\tasks.md",
+          "lines": 26,
+          "physical_lines": 33,
+          "sha256": "6c94df35ec82a26d0395dee693adec83780d703637361ec89828d9c51f52ce25"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\003-delivery-caching\\contracts\\api.md",
+          "lines": 38,
+          "physical_lines": 49,
+          "sha256": "060d3d64a2a0a80c57ab930e4c2b4c82a1853b43acf251e6158d69657991a008"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\003-delivery-caching\\data-model.md",
+          "lines": 53,
+          "physical_lines": 72,
+          "sha256": "32211a8b676544dc91318159613cf12e32b2edbdbb8daa61fed2eae895ca8341"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\003-delivery-caching\\plan.md",
+          "lines": 36,
+          "physical_lines": 46,
+          "sha256": "5f5dd91534ae5352d08df4d78d8a0e3e13723d3da3e0dcc09a2145063f10d396"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\003-delivery-caching\\quickstart.md",
+          "lines": 61,
+          "physical_lines": 94,
+          "sha256": "d538c7d5448caafcd83b0b7c36dde06d6d8aa7466d7abe725b087d5890db43a0"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\003-delivery-caching\\research.md",
+          "lines": 38,
+          "physical_lines": 49,
+          "sha256": "3a75d90072c7785063f1c2c496958fb532cf3ce9eea52be35f8f768866bb5020"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\003-delivery-caching\\spec.md",
+          "lines": 69,
+          "physical_lines": 107,
+          "sha256": "779e8538608a8cfd25e778faa52ebfaffa9eca036b5b66ea18195379d0e3d424"
+        },
+        {
+          "path": "Etapa 3\\Spec Kit\\specs\\003-delivery-caching\\tasks.md",
+          "lines": 47,
+          "physical_lines": 56,
+          "sha256": "3f45ae9d22fc697cf94121ec96d7672aca2004139b3d11f3cd749593d3c621ed"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 3,
+        "herramienta": "Spec Kit",
+        "cumple": 16,
+        "no_cumple": 2,
+        "porcentaje": "88.89",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 3,
+      "tool": "Tessl",
+      "status": "observed",
+      "tokens_in": 7324416,
+      "tokens_cache": 6335261,
+      "tokens_out": 28519,
+      "thought_tokens": 36766,
+      "tokens_partial": false,
+      "credits": null,
+      "msgs": 3,
+      "tool_calls": 122,
+      "agent_seconds": 1060.096,
+      "agent_time_partial": false,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 2.69069265,
+      "actual_billed_cost_usd": null,
+      "coverage": 12.4,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e3-tessl-measures.json",
+      "loc": 2639.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 21.0,
+      "cognitive_complexity": 151.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 153.0,
+      "rating": "A/A/A",
+      "findings": 21.0,
+      "density_findings": 7.957559681697613,
+      "spec_files": 3,
+      "spec_lines": 274,
+      "spec_density": 91.33333333333333,
+      "requirements": 104,
+      "ratio_ce": 9.63138686131387,
+      "req_clod": 37.95620437956204,
+      "native_requirement_units": 66,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 49,
+      "nonfunctional_requirements": 55,
+      "added_loc": 38,
+      "deleted_loc": 0,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        59,
+        77.0,
+        95.0,
+        107.5,
+        120
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 3\\Tessl\\specs\\requirements.md",
+          "lines": 95,
+          "physical_lines": 111,
+          "sha256": "d5fe680399dcd6096af6f742c0b8ea567c6f4a293993be152be1c37a72cff803"
+        },
+        {
+          "path": "Etapa 3\\Tessl\\specs\\tasks.md",
+          "lines": 59,
+          "physical_lines": 69,
+          "sha256": "b75c7856939b552255a7450f4e4515dddb43f390d8eb5807606040172ee046b6"
+        },
+        {
+          "path": "Etapa 3\\Tessl\\specs\\technical_design.md",
+          "lines": 120,
+          "physical_lines": 144,
+          "sha256": "0388dac0e7d139c397141b9e08da7bd9cad4af519071d155372e32b163b762d1"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 3,
+        "herramienta": "Tessl",
+        "cumple": 17,
+        "no_cumple": 1,
+        "porcentaje": "94.44",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 3,
+      "tool": "BMAD Method",
+      "status": "not-executed",
+      "legacy_atomic_requirements": null,
+      "revision": "V10"
+    },
+    {
+      "stage": 3,
+      "tool": "Kiro",
+      "status": "observed",
+      "tokens_in": null,
+      "tokens_cache": null,
+      "tokens_out": null,
+      "tokens_partial": false,
+      "credits": 37.66701762006633,
+      "credits_partial": true,
+      "msgs": 2,
+      "tool_calls": 166,
+      "agent_seconds": null,
+      "agent_time_partial": true,
+      "agent_time_basis": "native comparable processing time unavailable; CLI wall-clock metadata preserved separately",
+      "cost_scenario_usd": 1.13001052860199,
+      "actual_billed_cost_usd": null,
+      "coverage": 81.5,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e3-kiro-measures.json",
+      "loc": 2837.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 39.0,
+      "cognitive_complexity": 281.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 278.0,
+      "rating": "A/A/A",
+      "findings": 39.0,
+      "density_findings": 13.746915756080366,
+      "spec_files": 9,
+      "spec_lines": 1346,
+      "spec_density": 149.55555555555554,
+      "requirements": 215,
+      "ratio_ce": 2.1077265973254087,
+      "req_clod": 15.973254086181276,
+      "native_requirement_units": 148,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 100,
+      "nonfunctional_requirements": 115,
+      "added_loc": 148,
+      "deleted_loc": 1,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        59,
+        85.0,
+        138.0,
+        218.0,
+        253
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage1\\design.md",
+          "lines": 247,
+          "physical_lines": 387,
+          "sha256": "94db516f35e332859fe7327b1d95ff3241c17c33c5ec63b5defb6b099b1be0ed"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage1\\requirements.md",
+          "lines": 143,
+          "physical_lines": 208,
+          "sha256": "d74e8be7b61260a1ad9a9e17ec3fbd02e8de7da9df1bf098ccca6a275deb8109"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage1\\tasks.md",
+          "lines": 218,
+          "physical_lines": 273,
+          "sha256": "ccf09aa03ecb9e101724105176059a37be038260908966b17a365446c898b816"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage2\\design.md",
+          "lines": 253,
+          "physical_lines": 362,
+          "sha256": "67ad9cf5130f42d104225c2732280ce173f421097bf53b34a24240c2b51372ef"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage2\\requirements.md",
+          "lines": 124,
+          "physical_lines": 175,
+          "sha256": "90d7ffbc6cff7dfd4d6346e4d4bcec09f1177a87f1279669c9788ebb946867d1"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage2\\tasks.md",
+          "lines": 138,
+          "physical_lines": 163,
+          "sha256": "5bf6021eaaf45711dcf095f5d1aa5b41af632c279bb6fd5dda6b3d20cb9ba639"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage3\\design.md",
+          "lines": 85,
+          "physical_lines": 112,
+          "sha256": "6e82a849063eacb9652097ec605c37457bb1bc81a1dd176a04ed3799cc95c167"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage3\\requirements.md",
+          "lines": 79,
+          "physical_lines": 120,
+          "sha256": "c1828e70cbca531444eab64e45d32c256999bc0585a64244129ae5f9de5827dd"
+        },
+        {
+          "path": "Etapa 3\\Kiro\\.kiro\\specs\\ecommerce-stage3\\tasks.md",
+          "lines": 59,
+          "physical_lines": 80,
+          "sha256": "b42a7c33fa1f39ae91a09632fea158741bef9b0b1e4dd2258b3fc934080836f4"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 3,
+        "herramienta": "Kiro",
+        "cumple": 18,
+        "no_cumple": 0,
+        "porcentaje": "100.00",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "available"
+    },
+    {
+      "stage": 4,
+      "tool": "OpenSpec",
+      "status": "observed",
+      "tokens_in": 20403787,
+      "tokens_cache": 16845864,
+      "tokens_out": 60974,
+      "thought_tokens": 98990,
+      "tokens_partial": true,
+      "credits": null,
+      "msgs": 4,
+      "tool_calls": 280,
+      "agent_seconds": 1564.722,
+      "agent_time_partial": true,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 8.4125301,
+      "actual_billed_cost_usd": null,
+      "coverage": 14.2,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e4-openspec-measures.json",
+      "loc": 2736.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 22.0,
+      "cognitive_complexity": 238.0,
+      "duplication_percent": 0.0,
+      "technical_debt_minutes": 204.0,
+      "rating": "A/A/A",
+      "findings": 22.0,
+      "density_findings": 8.04093567251462,
+      "spec_files": 16,
+      "spec_lines": 569,
+      "spec_density": 35.5625,
+      "requirements": 67,
+      "ratio_ce": 4.808435852372583,
+      "req_clod": 11.775043936731107,
+      "native_requirement_units": 30,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 42,
+      "nonfunctional_requirements": 25,
+      "added_loc": 725,
+      "deleted_loc": 301,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        15,
+        22.25,
+        30.0,
+        36.5,
+        120
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\design.md",
+          "lines": 40,
+          "physical_lines": 53,
+          "sha256": "b20d085701816c6ab9ae98c496f8e2d20e56fe5cbed8c51351a8bc8737c33fce"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\proposal.md",
+          "lines": 15,
+          "physical_lines": 22,
+          "sha256": "f0547bd74784f735707f234aadac1aa25bbf770838abc51ad2ddfd21442936a9"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\specs\\stage-1-ecommerce\\spec.md",
+          "lines": 120,
+          "physical_lines": 168,
+          "sha256": "640df61827d38f3321446fcc1ed01fc16c28fcfe661d3a9f1e5f162c781c2f87"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-1-ecommerce\\tasks.md",
+          "lines": 30,
+          "physical_lines": 42,
+          "sha256": "c133f302e81951941bc8c2ef5d54efc85be8dca24b53f6a3fe2dc252a301bb59"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-2-reviews\\design.md",
+          "lines": 30,
+          "physical_lines": 41,
+          "sha256": "5896863596b2f0bbbdb512cf331d907513051d15b74c0cea6f6861b0ea1407c8"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-2-reviews\\proposal.md",
+          "lines": 28,
+          "physical_lines": 37,
+          "sha256": "c06c1f10f0663e0ffc69965ebd75e05bf3c0b5e0338b2f2449ae4274d2cf31f3"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-2-reviews\\specs\\product-reviews\\spec.md",
+          "lines": 36,
+          "physical_lines": 51,
+          "sha256": "07b690497beddcd4f766c31da805e272b7bd6f3f02e8e74815168cccfabbb762"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-2-reviews\\tasks.md",
+          "lines": 23,
+          "physical_lines": 35,
+          "sha256": "21c343945b6676be379353d79805b7c6d4223cb70152006e614fce6fb2b92856"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-3-delivery\\design.md",
+          "lines": 36,
+          "physical_lines": 48,
+          "sha256": "9f4eaf03e2bcb70d4b236656cf139b9c5f636ea93ffc0195477064cb16d72e69"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-3-delivery\\proposal.md",
+          "lines": 30,
+          "physical_lines": 39,
+          "sha256": "9324cf197ff94285269246b3149905216294a326ad13e471275e9e502940df52"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-3-delivery\\specs\\delivery-automation-and-caching\\spec.md",
+          "lines": 38,
+          "physical_lines": 54,
+          "sha256": "b4295ec0736aa97b9a1af18d0410b3cd2063e726c8b38418d7a1914c4528faad"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-3-delivery\\tasks.md",
+          "lines": 19,
+          "physical_lines": 27,
+          "sha256": "770ba2c9205780f71899b4942e15d80736e45ff50133831685d04ad8f38283b0"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-4-microservices\\design.md",
+          "lines": 59,
+          "physical_lines": 72,
+          "sha256": "65933c5eb9f32afe8e1bdf3937a3527a8e1ad301e83facc79d5457a00cc26f77"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-4-microservices\\proposal.md",
+          "lines": 20,
+          "physical_lines": 31,
+          "sha256": "1a280036b6d1f2d994c6b06b34f1cad5080741f57749658be69231cb3bda49a3"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-4-microservices\\specs\\product-reviews\\spec.md",
+          "lines": 27,
+          "physical_lines": 38,
+          "sha256": "600a4bdbd16b46204db76bd45cf60b151427536751338893eb69d817d84fc178"
+        },
+        {
+          "path": "Etapa 4\\OpenSpec\\openspec\\changes\\stage-4-microservices\\tasks.md",
+          "lines": 18,
+          "physical_lines": 26,
+          "sha256": "251109ada54d348e1f8c7100685bed18ab22ce966e365e48584bfb8861c9c842"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 4,
+        "herramienta": "OpenSpec",
+        "cumple": 22,
+        "no_cumple": 4,
+        "porcentaje": "84.62",
+        "apoyo": 1,
+        "redundancia": 0,
+        "total_extras": 1
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 4,
+      "tool": "Spec Kit",
+      "status": "observed",
+      "tokens_in": 15476705,
+      "tokens_cache": 13302422,
+      "tokens_out": 79617,
+      "thought_tokens": 58393,
+      "tokens_partial": false,
+      "credits": null,
+      "msgs": 2,
+      "tool_calls": 180,
+      "agent_seconds": 2204.316,
+      "agent_time_partial": false,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 5.9733408,
+      "actual_billed_cost_usd": null,
+      "coverage": 71.6,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e4-speckit-measures.json",
+      "loc": 3107.0,
+      "bugs": 3.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 24.0,
+      "cognitive_complexity": 221.0,
+      "duplication_percent": 1.3,
+      "technical_debt_minutes": 227.0,
+      "rating": "A/B/A",
+      "findings": 27.0,
+      "density_findings": 8.690054715159318,
+      "spec_files": 28,
+      "spec_lines": 1999,
+      "spec_density": 71.39285714285714,
+      "requirements": 169,
+      "ratio_ce": 1.5542771385692846,
+      "req_clod": 8.454227113556778,
+      "native_requirement_units": 121,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 80,
+      "nonfunctional_requirements": 89,
+      "added_loc": 872,
+      "deleted_loc": 311,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        14,
+        37.5,
+        55.0,
+        75.25,
+        237
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\001-stage1-ecommerce\\contracts\\api.md",
+          "lines": 149,
+          "physical_lines": 165,
+          "sha256": "e270be6eb37ff45f2a1a32e5e305fcfe9cd18308ebcfd8137c150a14d7cf324d"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\001-stage1-ecommerce\\data-model.md",
+          "lines": 46,
+          "physical_lines": 65,
+          "sha256": "ae9fc878e3d9320b274e936b59793037e32bb8c07928a2aca753db5c871cbe95"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\001-stage1-ecommerce\\plan.md",
+          "lines": 56,
+          "physical_lines": 84,
+          "sha256": "df1f05a88cb33e54cf7ebb864d55b1082f06500a11b01caf05462be47b462d4a"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\001-stage1-ecommerce\\quickstart.md",
+          "lines": 88,
+          "physical_lines": 105,
+          "sha256": "15a63b9fad68a17595f789e8ab03a6f1e10a1499fc89d249a4893a07856b2d1a"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\001-stage1-ecommerce\\research.md",
+          "lines": 19,
+          "physical_lines": 26,
+          "sha256": "35706b0eaeb1c661b0dcf55512725ea3907eae6fbbffed797fa731bebd449a1f"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\001-stage1-ecommerce\\spec.md",
+          "lines": 170,
+          "physical_lines": 223,
+          "sha256": "1cfcac37da2ab1666a84b805883e3da452e462fb31016e38127ef70c2a4e9923"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\001-stage1-ecommerce\\tasks.md",
+          "lines": 237,
+          "physical_lines": 312,
+          "sha256": "a97c9d96169f1fc95b3e6e9b962ac980c39cb1dc00926e26aa004f3491431e78"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\002-product-reviews\\contracts\\api.md",
+          "lines": 118,
+          "physical_lines": 131,
+          "sha256": "1585579e6f3a57993447d82acf8a938530b4c49ebdbc7bc896aacf1568261518"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\002-product-reviews\\data-model.md",
+          "lines": 14,
+          "physical_lines": 18,
+          "sha256": "0f40095a03a784a5d12543ebde80cfcfaae07c1222d5fdedbc00c2e8825bfd4d"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\002-product-reviews\\plan.md",
+          "lines": 41,
+          "physical_lines": 51,
+          "sha256": "90a0041177beb197a198b68b6c30aeb857ce8a367fde01f44874ea23a8582511"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\002-product-reviews\\quickstart.md",
+          "lines": 54,
+          "physical_lines": 66,
+          "sha256": "55ed9be3775023fc6b85a52dcc982283f7e1e9c65b4b88824c00e5b2999a10cd"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\002-product-reviews\\research.md",
+          "lines": 33,
+          "physical_lines": 41,
+          "sha256": "f63117c3a0b52a6031f21a876c7ae2110340e28fec52da324c7d50bb394cf6dd"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\002-product-reviews\\spec.md",
+          "lines": 58,
+          "physical_lines": 91,
+          "sha256": "33b630a6c527c0a6a510ddcd0cd80cedcc418a1a4d5cab611e4a745158ce4958"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\002-product-reviews\\tasks.md",
+          "lines": 26,
+          "physical_lines": 33,
+          "sha256": "6c94df35ec82a26d0395dee693adec83780d703637361ec89828d9c51f52ce25"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\003-delivery-caching\\contracts\\api.md",
+          "lines": 38,
+          "physical_lines": 49,
+          "sha256": "060d3d64a2a0a80c57ab930e4c2b4c82a1853b43acf251e6158d69657991a008"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\003-delivery-caching\\data-model.md",
+          "lines": 53,
+          "physical_lines": 72,
+          "sha256": "32211a8b676544dc91318159613cf12e32b2edbdbb8daa61fed2eae895ca8341"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\003-delivery-caching\\plan.md",
+          "lines": 36,
+          "physical_lines": 46,
+          "sha256": "5f5dd91534ae5352d08df4d78d8a0e3e13723d3da3e0dcc09a2145063f10d396"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\003-delivery-caching\\quickstart.md",
+          "lines": 61,
+          "physical_lines": 94,
+          "sha256": "d538c7d5448caafcd83b0b7c36dde06d6d8aa7466d7abe725b087d5890db43a0"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\003-delivery-caching\\research.md",
+          "lines": 38,
+          "physical_lines": 49,
+          "sha256": "3a75d90072c7785063f1c2c496958fb532cf3ce9eea52be35f8f768866bb5020"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\003-delivery-caching\\spec.md",
+          "lines": 69,
+          "physical_lines": 107,
+          "sha256": "779e8538608a8cfd25e778faa52ebfaffa9eca036b5b66ea18195379d0e3d424"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\003-delivery-caching\\tasks.md",
+          "lines": 47,
+          "physical_lines": 56,
+          "sha256": "3f45ae9d22fc697cf94121ec96d7672aca2004139b3d11f3cd749593d3c621ed"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\004-stage4-microservices\\contracts\\api.md",
+          "lines": 222,
+          "physical_lines": 248,
+          "sha256": "f7a257283fac84b6297e9efc92ad45fdcc068385663f5a2f2987ccd065f3b2bc"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\004-stage4-microservices\\data-model.md",
+          "lines": 76,
+          "physical_lines": 100,
+          "sha256": "4d71c67b3cd986d48c1378a2a8d3b431a14f81cf926f36e5101e1d2428334d26"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\004-stage4-microservices\\plan.md",
+          "lines": 75,
+          "physical_lines": 88,
+          "sha256": "ce20375f3919e39e3a297c844d3e6411f0abf3861d9f363003d1faef5fbcf766"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\004-stage4-microservices\\quickstart.md",
+          "lines": 69,
+          "physical_lines": 106,
+          "sha256": "3d83765effbc9a5ce6adea4c15dd94d3a008dcfcddcc63739f66f818cef3eadb"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\004-stage4-microservices\\research.md",
+          "lines": 21,
+          "physical_lines": 28,
+          "sha256": "d88d00c7399915de28cb7eff344b73b34f963b968c42cfafd22e9c12ebf0de98"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\004-stage4-microservices\\spec.md",
+          "lines": 60,
+          "physical_lines": 86,
+          "sha256": "234df454670a01bd2328cb88af60b61695c0afb12a824203c4711f7171dfb063"
+        },
+        {
+          "path": "Etapa 4\\Spec Kit\\specs\\004-stage4-microservices\\tasks.md",
+          "lines": 25,
+          "physical_lines": 30,
+          "sha256": "d9b7f5e64045f1f4ae63b48da52e7319a1e06a4801c8c511ee3390f4b86af1da"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 4,
+        "herramienta": "Spec Kit",
+        "cumple": 22,
+        "no_cumple": 4,
+        "porcentaje": "84.62",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 4,
+      "tool": "Tessl",
+      "status": "observed",
+      "tokens_in": 19378294,
+      "tokens_cache": 16608044,
+      "tokens_out": 63864,
+      "thought_tokens": 67869,
+      "tokens_partial": false,
+      "credits": null,
+      "msgs": 2,
+      "tool_calls": 195,
+      "agent_seconds": 1917.559,
+      "agent_time_partial": false,
+      "agent_time_basis": "sum native API latency plus tool duration; missing invocations excluded",
+      "cost_scenario_usd": 7.221357599999999,
+      "actual_billed_cost_usd": null,
+      "coverage": 6.0,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e4-tessl-measures.json",
+      "loc": 3199.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 30.0,
+      "cognitive_complexity": 243.0,
+      "duplication_percent": 1.0,
+      "technical_debt_minutes": 228.0,
+      "rating": "A/A/A",
+      "findings": 30.0,
+      "density_findings": 9.377930603313535,
+      "spec_files": 3,
+      "spec_lines": 368,
+      "spec_density": 122.66666666666667,
+      "requirements": 112,
+      "ratio_ce": 8.692934782608695,
+      "req_clod": 30.434782608695656,
+      "native_requirement_units": 73,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 49,
+      "nonfunctional_requirements": 63,
+      "added_loc": 850,
+      "deleted_loc": 290,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        76,
+        89.5,
+        103.0,
+        146.0,
+        189
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 4\\Tessl\\specs\\requirements.md",
+          "lines": 103,
+          "physical_lines": 121,
+          "sha256": "33694a6de62f341ba0d3629893c4cfa03f4f0df24b039520f57703466b76c772"
+        },
+        {
+          "path": "Etapa 4\\Tessl\\specs\\tasks.md",
+          "lines": 76,
+          "physical_lines": 89,
+          "sha256": "2f585eea689f575d662c81b811ca724476556bc3ca5785915495072599aad73d"
+        },
+        {
+          "path": "Etapa 4\\Tessl\\specs\\technical_design.md",
+          "lines": 189,
+          "physical_lines": 223,
+          "sha256": "74c9dab349c5361174459bf98d3d6c36ad56d31f9c8f42cbeb88a8edccdb46ef"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 4,
+        "herramienta": "Tessl",
+        "cumple": 23,
+        "no_cumple": 3,
+        "porcentaje": "88.46",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "not_applicable"
+    },
+    {
+      "stage": 4,
+      "tool": "BMAD Method",
+      "status": "not-executed",
+      "legacy_atomic_requirements": null,
+      "revision": "V10"
+    },
+    {
+      "stage": 4,
+      "tool": "Kiro",
+      "status": "observed",
+      "tokens_in": null,
+      "tokens_cache": null,
+      "tokens_out": null,
+      "tokens_partial": false,
+      "credits": 58.51697324295191,
+      "credits_partial": false,
+      "msgs": 3,
+      "tool_calls": 239,
+      "agent_seconds": null,
+      "agent_time_partial": true,
+      "agent_time_basis": "native comparable processing time unavailable; CLI wall-clock metadata preserved separately",
+      "cost_scenario_usd": 1.7555091972885573,
+      "actual_billed_cost_usd": null,
+      "coverage": 73.4,
+      "sonar_measurement_utc": "2026-11-09",
+      "sonar_source": "datos_auditados\\sonarqube\\e4-kiro-measures.json",
+      "loc": 3881.0,
+      "bugs": 0.0,
+      "vulnerabilities": 0.0,
+      "code_smells": 42.0,
+      "cognitive_complexity": 366.0,
+      "duplication_percent": 4.3,
+      "technical_debt_minutes": 288.0,
+      "rating": "A/A/A",
+      "findings": 42.0,
+      "density_findings": 10.821953104869879,
+      "spec_files": 13,
+      "spec_lines": 1661,
+      "spec_density": 127.76923076923077,
+      "requirements": 262,
+      "ratio_ce": 2.336544250451535,
+      "req_clod": 15.773630343166767,
+      "native_requirement_units": 184,
+      "legacy_atomic_requirements": null,
+      "revision": "V10",
+      "functional_requirements": 110,
+      "nonfunctional_requirements": 152,
+      "added_loc": 1994,
+      "deleted_loc": 1018,
+      "loc_diff_basis": "Actual inherited stage-start snapshot, including documented earlier corrections; not necessarily frozen first implementation. Scope follows active production files; obsolete monolith excluded at Stage 4.",
+      "distribution": [
+        34,
+        79.0,
+        124.0,
+        143.0,
+        253
+      ],
+      "spec_inventory": [
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage1\\design.md",
+          "lines": 247,
+          "physical_lines": 387,
+          "sha256": "94db516f35e332859fe7327b1d95ff3241c17c33c5ec63b5defb6b099b1be0ed"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage1\\requirements.md",
+          "lines": 143,
+          "physical_lines": 208,
+          "sha256": "d74e8be7b61260a1ad9a9e17ec3fbd02e8de7da9df1bf098ccca6a275deb8109"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage1\\tasks.md",
+          "lines": 218,
+          "physical_lines": 273,
+          "sha256": "ccf09aa03ecb9e101724105176059a37be038260908966b17a365446c898b816"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage2\\design.md",
+          "lines": 253,
+          "physical_lines": 362,
+          "sha256": "67ad9cf5130f42d104225c2732280ce173f421097bf53b34a24240c2b51372ef"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage2\\requirements.md",
+          "lines": 124,
+          "physical_lines": 175,
+          "sha256": "90d7ffbc6cff7dfd4d6346e4d4bcec09f1177a87f1279669c9788ebb946867d1"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage2\\tasks.md",
+          "lines": 138,
+          "physical_lines": 163,
+          "sha256": "5bf6021eaaf45711dcf095f5d1aa5b41af632c279bb6fd5dda6b3d20cb9ba639"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage3\\design.md",
+          "lines": 85,
+          "physical_lines": 112,
+          "sha256": "6e82a849063eacb9652097ec605c37457bb1bc81a1dd176a04ed3799cc95c167"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage3\\requirements.md",
+          "lines": 79,
+          "physical_lines": 120,
+          "sha256": "c1828e70cbca531444eab64e45d32c256999bc0585a64244129ae5f9de5827dd"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage3\\tasks.md",
+          "lines": 59,
+          "physical_lines": 80,
+          "sha256": "b42a7c33fa1f39ae91a09632fea158741bef9b0b1e4dd2258b3fc934080836f4"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage4\\contracts.md",
+          "lines": 54,
+          "physical_lines": 74,
+          "sha256": "bfe3c0817477a5e0ff2daabd7dc3bc67059a3bbcd0cf221dccb39b869d43b583"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage4\\design.md",
+          "lines": 136,
+          "physical_lines": 160,
+          "sha256": "2405aee81b273419babd6b9bce00601ab89e066961dd552ab54c7a2cf73b3687"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage4\\requirements.md",
+          "lines": 91,
+          "physical_lines": 126,
+          "sha256": "fa2349b04a7bcd093d7b8bdadbae7d293f92d8d58fc01e33ff0182a8b6701d4b"
+        },
+        {
+          "path": "Etapa 4\\Kiro\\.kiro\\specs\\ecommerce-stage4\\tasks.md",
+          "lines": 34,
+          "physical_lines": 42,
+          "sha256": "0eda251e3dd39c1bfa3650726bfcb7aa054c5ba52c360f7c545d368d480a372c"
+        }
+      ],
+      "coverage_status": "measured",
+      "functional_compliance": {
+        "etapa": 4,
+        "herramienta": "Kiro",
+        "cumple": 22,
+        "no_cumple": 4,
+        "porcentaje": "84.62",
+        "apoyo": 0,
+        "redundancia": 0,
+        "total_extras": 0
+      },
+      "credits_status": "available"
+    }
+  ],
+  "ledger": "requisitos_atomicos_ledger.csv",
+  "loc_ledger": "loc_por_archivo.csv",
+  "sources": {},
+  "cautions": [
+    "The new normative-obligation count supersedes historical E1 totals, which used heterogeneous native counting rules; retain legacy totals as provenance, not in revised plots.",
+    "This is documentary analysis, not requirement fulfillment and not a new run of application tests.",
+    "LOC additions/deletions use lexical nonblank non-comment code lines, not Sonar new_code metrics; do not force equality with Sonar NCLOC deltas.",
+    "Stage 2 coverage remains the V9 explicitly labeled estimate; no new coverage measurement performed."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "articulo": "Ecommerce_cobertura_estimada_v9",
+  "chat": "Definir flujo para editar LaTeX",
+  "libros": 8,
+  "tablas_articulo": 31,
+  "comparaciones_tabla_celda": 1530,
+  "filas_matriz_funcional": 366,
+  "incidencias_implementacion": 31,
+  "errores_excel": 0,
+  "idiomas_coherentes": true,
+  "cobertura_E2": "estimada, no medida; promedio E1/E3; excluida de cumplimiento y variaciones",
+  "resultado": "OK",
+  "recalculo_aislado": "OK: cambiar C/NC actualiza conteos; cambiar cobertura E1 actualiza estimaci\u00f3n E2; denominador cero muestra n.a.; cambios de prueba no guardados",
+  "revision_visual": "OK: vistas modificadas de los ocho libros renderizadas e inspeccionadas",
+  "manifiestos_fuentes": "OK: hist\u00f3rico y V9",
+  "archivos_excel_sha256": {
+    "Etapa 1/metrics_stage_1.xlsx": "e86df032e30cc3159ac3aec16356b01adcf1191a8bd516bdd0d147b410adc325",
+    "Etapa 1/metrics_stage_1_english.xlsx": "a7f231bc92ff9076cef974a5c2b470b2bb123e6572fb537e1e34bac705a714e8",
+    "Etapa 2/metrics_stage_2.xlsx": "1acfc27970b38b4ed2e05c900b1a119e1c63448e01805df65e3715451a175bb6",
+    "Etapa 2/metrics_stage_2_english.xlsx": "40de9095688a4af375a5d8c927352ca1f2234a9a76d1a92832b7b662e8d8e526",
+    "Etapa 3/metrics_stage_3.xlsx": "f2be4ce269678e2465d94d24972f021d6b0245344fc4dfea4371ffd696d889fa",
+    "Etapa 3/metrics_stage_3_english.xlsx": "50ee70384a1a6fcc1d77ca77ef27bed9a9538a871e182f1678a188155c2d15aa",
+    "Etapa 4/metrics_stage_4.xlsx": "6aa5d572710d8830b902134fd79278a4907df1deace4a17149b7c37c31f9aa6a",
+    "Etapa 4/metrics_stage_4_english.xlsx": "8e222e030d907e585c5615d1afebeb1f167ebc98c1cc00d8d976f4f8fd0421a3"
+  },
+  "is_current": false,
+  "historical_note": "Pre-V10 reconciliation. Current workbooks use actualizacion_v10/metricas_canonicas_v10.json; article V9 requires the documented V10 update."
+}

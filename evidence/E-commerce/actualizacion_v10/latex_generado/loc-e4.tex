@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{Evolución del volumen de código -- E-commerce E4}
+\label{tab:ec-loc-v10-e4}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{LOC Sonar} & \textbf{LOC añadidas$^{*}$} & \textbf{LOC eliminadas$^{*}$} \\
+\midrule
+OpenSpec & \ECDisplay{4}{openspec}{loc} & \ECDisplay{4}{openspec}{loc-added} & \ECDisplay{4}{openspec}{loc-deleted} \\
+Spec Kit & \ECDisplay{4}{speckit}{loc} & \ECDisplay{4}{speckit}{loc-added} & \ECDisplay{4}{speckit}{loc-deleted} \\
+Tessl & \ECDisplay{4}{tessl}{loc} & \ECDisplay{4}{tessl}{loc-added} & \ECDisplay{4}{tessl}{loc-deleted} \\
+BMAD & \ECDisplay{4}{bmad}{loc} & \ECDisplay{4}{bmad}{loc-added} & \ECDisplay{4}{bmad}{loc-deleted} \\
+Kiro & \ECDisplay{4}{kiro}{loc} & \ECDisplay{4}{kiro}{loc-added} & \ECDisplay{4}{kiro}{loc-deleted} \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+{\footnotesize $^{*}$Diferencias léxicas de producción frente al snapshot inicial heredado verificado. Excluyen líneas vacías, comentarios y docstrings. No equivalen a métricas NCLOC/new\_code de SonarQube ni necesariamente a su diferencia neta.}

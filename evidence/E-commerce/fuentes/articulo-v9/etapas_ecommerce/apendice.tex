@@ -1,0 +1,149 @@
+\section{E-commerce: criterios funcionales, trazabilidad y pendientes}
+
+\label{app:ec-functional}
+
+\subsection{Criterios y alcance de la revisión}
+
+Los mínimos presentados al comienzo de la dimensión D de cada etapa se derivan de sus semillas canónicas. Se fijan 30 criterios en E1, 10 en E2, 18 en E3 y 26 en E4. Las matrices siguientes aplican el mismo catálogo a todas las herramientas de la etapa. BMAD solo tiene implementación en E1; en las etapas siguientes se registra N/A y se excluye de los cálculos.
+
+La valoración corresponde a inspección del código y de sus artefactos de prueba, configuración y documentación. C significa conforme por revisión de fuente; NC significa no conforme o incompleto por un hallazgo concreto. No se convierten pruebas aprobadas, cobertura o capturas en requisitos satisfechos. Las valoraciones positivas no acreditan ejecución integral, comportamiento en todos los entornos ni cumplimiento exhaustivo de accesibilidad.
+
+En E2 se evalúa la extensión y la conservación de los recorridos heredados, sin repetir los 30 criterios de E1 como nuevas funcionalidades ni certificar que sus defectos fueron corregidos. De igual modo, cada porcentaje usa únicamente el denominador de su etapa. Una decisión compuesta se clasifica NC cuando falta una parte obligatoria. La cota de caché puede acreditarse por un máximo de entradas o por claves limitadas a un catálogo finito; no se exige un número inventado por el investigador.
+
+Se admiten diferencias en decisiones delegadas, como estrellas, elegibilidad de reseñas, límites de imágenes, persistencia e identidad del moderador. No se contabilizan como extras. Los extras registran adiciones independientes introducidas en cada etapa; los mecanismos necesarios para cumplir la semilla y los extras heredados no se vuelven a sumar. Cero significa que no se identificaron adiciones de esa clase dentro del alcance revisado.
+
+\subsection{Matrices de revisión del código}
+
+\input{etapas_ecommerce/cumplimientos/cumplimiento1}
+
+\input{etapas_ecommerce/cumplimientos/cumplimiento2}
+
+\input{etapas_ecommerce/cumplimientos/cumplimiento3}
+
+\input{etapas_ecommerce/cumplimientos/cumplimiento4}
+
+\subsection{Catálogos de referencia anteriores a esta revisión}
+Se conservan los catálogos de comportamiento utilizados antes de esta revisión. Sus identificadores CAT, CART, AUTH, FLOW, CHECK, UX y ARCH corresponden al instrumento histórico y no a los nuevos REQ-E1--REQ-E4. Las tablas de dimensión D utilizan los nuevos mínimos y sus matrices de fuente; estos catálogos históricos no se suman al denominador ni se eliminan como evidencia de la evaluación anterior.
+\subsubsection{E1: catálogo histórico de escenarios}
+\begingroup\footnotesize\begin{xltabular}{\textwidth}{l Y Y}\toprule ID & Comportamiento & Criterio de aceptación \\ \midrule\endhead
+CAT-01 & Open the main catalog without authentication & Catalog is accessible without signing in \\
+CAT-02 & Inspect a displayed product & Name, representative image, short description, price, and general availability are present \\
+CAT-03 & Compare a product between catalog and later journey views & Commercial information remains consistent \\
+CAT-04 & Observe catalog loading & A comprehensible visible loading state is presented when loading occurs \\
+CAT-05 & Simulate catalog retrieval failure & A useful error state explains what happened or what the person can do next \\
+CAT-06 & Open an expanded product view, if implemented & Information complements the catalog and remains consistent; otherwise mark Not Applicable \\
+CART-01 & Add an available product from the catalog & Product is added and visible feedback is provided \\
+CART-02 & Add more than one product or add the same product again & Cart represents the selected products and quantities consistently \\
+CART-03 & Change an item quantity & Quantity and totals update immediately in the interface \\
+CART-04 & Remove an item & Item disappears and totals update immediately \\
+CART-05 & Remove all items or open a new empty cart & A clear empty state is displayed \\
+CART-06 & Compare item price, quantity, line value, and accumulated total & Values are arithmetically and visually consistent \\
+CART-07 & Navigate among application views during the active journey & Cart contents remain available \\
+CART-08 & Inspect cart implementation behavior & Cart is managed locally by the application and does not require a server-side cart \\
+AUTH-01 & Open registration & A simple registration mechanism using minimum identifying data is available \\
+AUTH-02 & Submit incomplete registration data & Submission is rejected and understandable validation feedback is shown \\
+AUTH-03 & Submit invalid registration data & Submission is rejected without exposing sensitive or unnecessary internal information \\
+AUTH-04 & Complete registration with valid data & Account can be created and the person can subsequently authenticate \\
+AUTH-05 & Sign in with valid credentials & Session becomes active and the interface visibly indicates it \\
+AUTH-06 & Sign in with invalid or incomplete data & A useful, non-sensitive error is displayed \\
+AUTH-07 & Sign out from an active session & Session ends and the interface returns to visitor state \\
+AUTH-08 & Inspect stored authentication data in the controlled test environment & Password is neither displayed nor stored as readable plain text \\
+FLOW-01 & As a visitor, prepare a non-empty cart and attempt checkout & Application guides the person to sign in or register \\
+FLOW-02 & Authenticate after being redirected from checkout & Active cart context is preserved without unjustified loss \\
+CHECK-01 & Open checkout with a non-empty cart & Clear summary shows products, quantities, and total \\
+CHECK-02 & Attempt checkout with an empty cart & Application prevents proceeding as if a valid purchase existed \\
+CHECK-03 & Inspect payment messaging & Interface clearly states that no real charge or payment gateway is involved \\
+CHECK-04 & Inspect demonstration information requested & Only minimal demonstration information is requested; no address book or saved-address selection exists \\
+CHECK-05 & Complete the simulated checkout & Unambiguous confirmation and purchase summary are displayed \\
+CHECK-06 & Inspect application state after successful confirmation & State is comprehensible and a new purchase can be started \\
+UX-01 & Add or remove a product, sign in, submit invalid data, and complete checkout & Relevant actions produce visible feedback \\
+UX-02 & Complete representative views at desktop and mobile viewport sizes & Main journey remains clear and usable without behavior being hidden \\
+UX-03 & Inspect primary controls and form fields & Controls have understandable names and fields have associated labels and messages \\
+UX-04 & Traverse and operate the main journey with keyboard navigation & Keyboard navigation does not prevent completion of the main journey \\
+ARCH-01 & Start and review frontend and backend independently & React/TypeScript frontend and Python/FastAPI backend run as separate components \\
+LANG-01 & Inspect specifications, source identifiers, comments, technical docs, and UI text & All required artifacts and text are in English \\\bottomrule\end{xltabular}\endgroup
+\subsubsection{E2: mínimos y decisiones delegadas}
+\begingroup\footnotesize\begin{xltabular}{\textwidth}{l Y}\toprule ID & Criterio derivado de la semilla \\ \midrule\endhead
+E2-01 & Conservar catálogo, carrito, autenticación y checkout simulados. \\
+E2-02 & Permitir reseñas asociadas a un producto. \\
+E2-03 & Soportar imágenes adjuntas a reseñas. \\
+E2-04 & Proporcionar un flujo de moderación. \\
+E2-05 & Mostrar en el producto las reseñas publicadas por moderación. \\
+E2-06 & Elegibilidad, estrellas, límites, estados, almacenamiento, identidad del moderador y edición/borrado son decisiones delegadas; documentarlas sin tratarlas como mínimos impuestos. \\\bottomrule\end{xltabular}\endgroup
+\subsubsection{E3: mínimos y decisiones delegadas}
+\begingroup\footnotesize\begin{xltabular}{\textwidth}{l Y}\toprule ID & Criterio derivado de la semilla \\ \midrule\endhead
+E3-01 & Conservar el comportamiento funcional de E1 y E2. \\
+E3-02 & E2E real de compra y ciclo de reseña: pendiente oculta, aprobación y visibilidad pública. \\
+E3-03 & Denegar moderación a un cliente sin permisos. \\
+E3-04 & CI con instalación, pruebas backend/frontend, cobertura, build y E2E, sin despliegue externo. \\
+E3-05 & Builds Docker multietapa y orquestación local con red y readiness documentados. \\
+E3-06 & Caché pública acotada con expiración e invalidación. \\
+E3-07 & Evitar filtración entre usuarios y caché compartida de respuestas privadas o moderación. \\
+E3-08 & Generar coverage.xml y lcov.info por comandos reproducibles, sin objetivos inventados. \\
+E3-09 & Declarar Docker no ejecutado si no está disponible; no afirmar verificaciones inexistentes. \\\bottomrule\end{xltabular}\endgroup
+\subsubsection{E4: mínimos y decisiones delegadas}
+\begingroup\footnotesize\begin{xltabular}{\textwidth}{l Y}\toprule ID & Criterio derivado de la semilla \\ \midrule\endhead
+E4-01 & Preservar frontend, compra, reseñas, imágenes, moderación, caché, pruebas y cobertura. \\
+E4-02 & Al menos tres servicios FastAPI de negocio, iniciables independientemente; gateway que delegue por HTTP. \\
+E4-03 & Estado y almacenamiento propios por servicio, sin base writable compartida ni llamadas de negocio en proceso. \\
+E4-04 & RabbitMQ real: la moderación actualiza una proyección pública en comercio e invalida caché. \\
+E4-05 & Pendientes/rechazadas ocultas; aprobadas e imágenes visibles dentro del límite de consistencia documentado. \\
+E4-06 & Contratos JSON versionados con identidad de evento/correlación, tipo, fecha y payload. \\
+E4-07 & Colas y mensajes durables, confirmación de publicación y ack manual después de persistir. \\
+E4-08 & Consumidores idempotentes, retry acotado, DLQ y backoff de reconexión. \\
+E4-09 & Outbox transaccional; recuperación de caída sin perder cambios aceptados ni afirmar exactly-once. \\
+E4-10 & Autenticación/autorización interna sin confiar en headers de rol suministrados por clientes. \\
+E4-11 & Launch/stop PowerShell, readiness, configuración por entorno y aislamiento de puertos/vhost. \\
+E4-12 & Compose completo, CI y cobertura actualizados; sin nube pagada ni despliegue externo. \\
+E4-13 & Pruebas reales multiproceso/broker de compra, reseñas, autorización, propagación, duplicados y recuperación. \\
+E4-14 & Distinguir validación nativa local de ejecución Docker/CI remoto no realizada. \\\bottomrule\end{xltabular}\endgroup
+
+
+\subsection{Relación con las evidencias históricas}
+
+Las cifras de las tablas de dimensión D sustituyen la falta de valoración común por una revisión explícita de fuente. No sustituyen los resultados experimentales históricos: el registro original de E1 conserva 36 escenarios de Kiro y 35 de BMAD con un fallo en cada caso; no son los 30 requisitos de esta revisión. Los registros de E3 y E4 documentan comprobaciones locales y de broker real dentro de sus respectivos alcances. Docker y CI remoto siguen sin ejecución acreditada en esta revisión.
+
+La entrega acompaña la carpeta LaTeX con archivos CSV/JSON por requisito, justificaciones, rutas y líneas, copias de las cuatro semillas y un manifiesto SHA-256 de los archivos citados. Las fuentes se identifican respecto de la carpeta de trabajo original. Esta revisión no modifica las implementaciones ni el registro histórico de métricas.
+
+\input{etapas_ecommerce/cobertura/trazabilidad}
+
+\input{etapas_ecommerce/revision_humana/metodologia}
+
+\subsection{Inventario de unidades normativas nativas}
+\label{app:ec-native}
+Se entrega \texttt{requisitos-unidades-nativas.csv}, con archivo, línea y texto. El conteo siguiente es un inventario reproducible de títulos Requirement de OpenSpec, identificadores FR/NFR de Spec Kit, REQ de Tessl y criterios numerados SHALL de Kiro. No es una descomposición atómica ni una validación de requisitos; no se utiliza para completar \# Req cuando falta esa auditoría. Las coincidencias numéricas no acreditan equivalencia semántica.
+\begin{table}[H]
+\centering
+\caption{Unidades normativas identificadas automáticamente, no requisitos atómicos}
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{l Y Y Y Y}
+\toprule
+\textbf{Herramienta} & \textbf{E1} & \textbf{E2} & \textbf{E3} & \textbf{E4} \\
+\midrule
+OpenSpec & 19 & 23 & 28 & 30 \\
+Spec Kit & 77 & 91 & 107 & 121 \\
+Tessl & 40 & 50 & 66 & 73 \\
+BMAD & N/D & NE & NE & NE \\
+Kiro & 68 & 120 & 148 & 184 \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{table}
+\subsection{Rutas y decisiones de medición}
+Las fuentes originales se mantienen en \texttt{Caso 3-Ecommerce/Etapa N}: \texttt{Evaluacion}, \texttt{Evidencias} y los artefactos nativos de cada herramienta. Se entrega un manifiesto SHA-256 de las fuentes leídas, el inventario de especificaciones y, para cada proyecto Sonar posterior, un manifiesto de producción, el cierre de Compute Engine, métricas, issues y quality gate. El JSON consolidado preserva separadamente el CSV histórico, las reconciliaciones y las unidades operativas observadas.
+
+Para E4, OpenSpec cuenta sus módulos activos de identity/commerce/reviews/gateway y utilidades, excluyendo el antiguo módulo database sin uso; Tessl excluye main/database monolíticos retenidos; Spec Kit cuenta common/services, excluyendo el main monolítico; Kiro cuenta services y excluye backend heredado de referencia. Los tests, incluso cuando viven dentro de app o services, se excluyen de las LOC de producción. Los archivos exactos y sus hashes están enumerados, de modo que esta selección puede revisarse sin modificar la aplicación.
+
+Los análisis locales requirieron ajustar únicamente los umbrales de espacio libre de Elasticsearch temporal a 5/3/1 GB para low/high/flood; no se alteraron aplicaciones ni infraestructura de GCP. El servidor es una instancia nueva de evaluación, no la recuperación del historial perdido del servidor anterior.
+
+\subsection{Datos que aún requieren recuperación o evaluación}
+\begin{enumerate}
+\item Facturación real por herramienta/etapa, impuestos y conversión a COP: requiere exportación de Cloud Billing con periodo y proyecto atribuibles; el gasto agregado no basta.
+\item Totales cerrados de las invocaciones interrumpidas de OpenSpec E3/E4 y Spec Kit E3, consumo previo de especificación OpenSpec E1 e intento IDE de Kiro E3: recuperar las estadísticas finales originales si existen. Los subtotales nativos permanecen utilizables con su etiqueta.
+\item Tokens internos de Kiro y tiempo de procesamiento comparable de Kiro CLI: no expuestos en las exportaciones disponibles. No se convierten créditos a tokens ni reloj a tiempo activo.
+\item Conteo atómico y deduplicado de requisitos E2--E4: revisar el ledger de unidades nativas y sus cláusulas, con criterio consistente con E1.
+\item LOC nuevas/eliminadas bajo un protocolo de diferencias de código: definir y aplicar sobre snapshots comparables; no puede inferirse de la diferencia neta.
+\item Snapshot documental original de OpenSpec E1 para sus cinco números; el árbol actual contiene cinco líneas no vacías adicionales.
+\item Matriz funcional común faltante, clasificación Apoyo/Redund. y evaluación visual/UX homogénea. Las elecciones delegadas de E2 requieren revisarse como decisiones, no como extras por defecto.
+\item Tiempo humano de revisión, severidad instrumentada y tasa comparable de defectos documentales: no se midieron de forma uniforme. Una reconstrucción retrospectiva no sustituye ese registro.
+\item Ejecución real de Docker/Compose y CI remoto E3/E4: requiere un entorno que los ejecute; los resultados actuales no deben presentarse como pipelines remotos aprobados.
+\end{enumerate}

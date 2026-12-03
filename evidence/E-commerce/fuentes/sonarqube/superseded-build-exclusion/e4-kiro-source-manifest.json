@@ -1,0 +1,209 @@
+{
+  "stage": 4,
+  "tool": "Kiro",
+  "date": "2026-11-09T15:58:28.220643+00:00",
+  "scope": "active production roots; tests/configs/retained obsolete monoliths excluded; original source not modified",
+  "roots": [
+    "frontend/src",
+    "services"
+  ],
+  "files": [
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "d3926a47b7df50956f15025641d9d1b1bc04e0060ae0622768251f08d4a9b19a"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "cdc77b81c4c8de8728bad0dc60113a0543fef5ed114f5a207a6069c8d1db6d5a"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "sha256": "99522e2ed7c03dd8b9a245ca384cbccb3ea5235a2cdb9cffcd52dc6c3d026744"
+    },
+    {
+      "path": "frontend/src/types.ts",
+      "sha256": "bee98732ae34b1c52a928a6beb1521ae9fbebf13cce03c1eb88247dfbe9f3a25"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "path": "frontend/src/api/client.ts",
+      "sha256": "96d8337f2b35616db6b47bfd410bd3dbdbae1922353c7fef915375d545362db4"
+    },
+    {
+      "path": "frontend/src/state/cart.ts",
+      "sha256": "0cd03aaba70e9e77bf01ea9047004ceaed6e0bc97615d492b62e242e599b9fff"
+    },
+    {
+      "path": "frontend/src/state/JourneyState.tsx",
+      "sha256": "fe7d564b9f57cef47cf29dd2e677a03c50dddae995e36d5697cf4c4a5f075847"
+    },
+    {
+      "path": "frontend/src/state/reviews.ts",
+      "sha256": "b99b9f713fac12afe0c0a3483f9bae6adbde0e8f1189d07d7ec80de0e620d58f"
+    },
+    {
+      "path": "frontend/src/views/AuthView.tsx",
+      "sha256": "3cdf30d02745410ad9e8d28ce0088c06ffb2e61076ebc65f00e2c6fb86f5a5f6"
+    },
+    {
+      "path": "frontend/src/views/CartView.tsx",
+      "sha256": "2156aaedb630cc4d9f8b7087e3a36c1c6521068450c420c648a1bc1ca9a8a388"
+    },
+    {
+      "path": "frontend/src/views/CatalogView.tsx",
+      "sha256": "f92e95bbaa2ba8a065803a48a4f8c7ffee25dc2d394b61c99f8a368d6a4a6ff2"
+    },
+    {
+      "path": "frontend/src/views/CheckoutView.tsx",
+      "sha256": "45d064c16debbac94a29b75c02e81f05dbc4d5e784b18c0cd4b1d7b029324cf2"
+    },
+    {
+      "path": "frontend/src/views/ModerationView.tsx",
+      "sha256": "345ebaeb40095dd592be95d89c52cf8fff093fd27ceb50e0fccc0cf16649176d"
+    },
+    {
+      "path": "frontend/src/views/ProductReviews.tsx",
+      "sha256": "b1683058c88d24792f6945ecdde4d369bfad7a839efe1b44f6f52d156bdc82c6"
+    },
+    {
+      "path": "frontend/src/views/ReviewForm.tsx",
+      "sha256": "4a889fa0d58670568f912d9f95b3aabfa0aafd1d3229e7005947fee5ed19e09f"
+    },
+    {
+      "path": "services/contracts/envelope.py",
+      "sha256": "eec4228653fade6e716f6ab97991b96f2bde80617ccd523173fb2e2c43737ff4"
+    },
+    {
+      "path": "services/contracts/events.py",
+      "sha256": "869276413aa9359798f40907b29f5949ccd4b4d3fbf1a49768fed251d5f93bba"
+    },
+    {
+      "path": "services/contracts/settings.py",
+      "sha256": "33047597267a8e4a4d12e6460bee2b9eca14ee7b4213d72889c928a149b5b263"
+    },
+    {
+      "path": "services/contracts/tokens.py",
+      "sha256": "04a12dc84b7faf391bba77082b20c9f1c523988d6c25a4f228d069037e747b49"
+    },
+    {
+      "path": "services/contracts/__init__.py",
+      "sha256": "49829aaf4685c93350c51c2076cbe837e1b2da5c94556230e508326bd0303cc4"
+    },
+    {
+      "path": "services/reviews/app/db.py",
+      "sha256": "10ed0abe3819be93583c7cbc0a907c22c90d3321674b38fca40a938ca71757b9"
+    },
+    {
+      "path": "services/reviews/app/images.py",
+      "sha256": "ea6f58d81ca1f2ce53ff40ffdc3728bbd242a57f625425e0af93a8855242e184"
+    },
+    {
+      "path": "services/reviews/app/main.py",
+      "sha256": "49caad972515cc9d9a0920c8edb791db66e4b4b413f4a26fe1ad0b2b2e638da2"
+    },
+    {
+      "path": "services/reviews/app/relay.py",
+      "sha256": "93b1fad3424350a38cc0fd398f3e97f2bee81a16cedf49bab9de7ffa6234463b"
+    },
+    {
+      "path": "services/reviews/app/service.py",
+      "sha256": "3f03555b4c1725e0dee3794db85baedf70f21a32d5901b4772058e096f67562c"
+    },
+    {
+      "path": "services/reviews/app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "services/identity/app/db.py",
+      "sha256": "a1c1fd041f189b9ebe02d4cb9537149037cb7d96ca6da2830e79e86a84b2f6d8"
+    },
+    {
+      "path": "services/identity/app/main.py",
+      "sha256": "84d073b19802662003938d6e924e52cc10536f51abcd84bdcfcfb14b3b37b8a2"
+    },
+    {
+      "path": "services/identity/app/service.py",
+      "sha256": "ea7216c57f4b4bb89cd33f4c68cab2a6660d8463af1b554d81ad61228326a0ab"
+    },
+    {
+      "path": "services/identity/app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "services/gateway/app/cache.py",
+      "sha256": "78a9e6197036cbdefb09b78fc2525215272cfe9c4d117ef3f9294f3e65c9b618"
+    },
+    {
+      "path": "services/gateway/app/main.py",
+      "sha256": "987387b7a77ca2ac78cdae9c1fec5a3cd316e21c2895508b11b9bbf744914c69"
+    },
+    {
+      "path": "services/gateway/app/session.py",
+      "sha256": "938836fd1341eebbd9ec637e200178918c82c29bd492fdba4ba668914921dd6d"
+    },
+    {
+      "path": "services/gateway/app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "services/contracts/build/lib/contracts/envelope.py",
+      "sha256": "eec4228653fade6e716f6ab97991b96f2bde80617ccd523173fb2e2c43737ff4"
+    },
+    {
+      "path": "services/contracts/build/lib/contracts/events.py",
+      "sha256": "869276413aa9359798f40907b29f5949ccd4b4d3fbf1a49768fed251d5f93bba"
+    },
+    {
+      "path": "services/contracts/build/lib/contracts/settings.py",
+      "sha256": "33047597267a8e4a4d12e6460bee2b9eca14ee7b4213d72889c928a149b5b263"
+    },
+    {
+      "path": "services/contracts/build/lib/contracts/tokens.py",
+      "sha256": "04a12dc84b7faf391bba77082b20c9f1c523988d6c25a4f228d069037e747b49"
+    },
+    {
+      "path": "services/contracts/build/lib/contracts/__init__.py",
+      "sha256": "49829aaf4685c93350c51c2076cbe837e1b2da5c94556230e508326bd0303cc4"
+    },
+    {
+      "path": "services/commerce/app/broker.py",
+      "sha256": "d2d20e4fc8c1a0122968b115b51116e5785aa9d9abb10702f371cdfde3d6aba6"
+    },
+    {
+      "path": "services/commerce/app/cache.py",
+      "sha256": "78a9e6197036cbdefb09b78fc2525215272cfe9c4d117ef3f9294f3e65c9b618"
+    },
+    {
+      "path": "services/commerce/app/catalog.py",
+      "sha256": "36f501351a800acde1c5d356e31755f1fb7a3c4fdefd06877292f9af35b40f6b"
+    },
+    {
+      "path": "services/commerce/app/checkout.py",
+      "sha256": "4178ce8ba0425ca784e35405687903fd359b60b559fffa6401a383e21d5b9a4d"
+    },
+    {
+      "path": "services/commerce/app/consumer.py",
+      "sha256": "13b7c258f65f2a0e9b319e7ebcc22972c7734c9f1974d44c63d8aeda74045966"
+    },
+    {
+      "path": "services/commerce/app/db.py",
+      "sha256": "b64267316d2c453f1458557e0d009e9faee4250ac3ae0196ef04453718283e8b"
+    },
+    {
+      "path": "services/commerce/app/main.py",
+      "sha256": "4391a8262dda18a8538b990e1c227b83c0a0095e052f386ea85a053d64467135"
+    },
+    {
+      "path": "services/commerce/app/projection.py",
+      "sha256": "1f060e29ea1a8843a9b6e35ee5c673734e483b8d44be4e7a7fd9140e1119b9cb"
+    },
+    {
+      "path": "services/commerce/app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "coverage_remapping": "Only files present in copied production scope, paths remapped; inherited reports not rerun."
+}

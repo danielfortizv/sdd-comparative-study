@@ -1,0 +1,12 @@
+\subsection{Alcance técnico de la revisión de la implementación}
+\label{app:ec-human-review}
+Las tablas de la dimensión E describen problemas del código de la aplicación y de los archivos de pruebas, compilación, arranque y despliegue incluidos en cada implementación. Cada entrada identifica el comportamiento afectado, su efecto y el estado de la corrección en los archivos revisados. Los fallos corregidos se distinguen de los que permanecen en la entrega; un problema heredado puede aparecer en varias etapas sin representar defectos independientes.
+
+\paragraph{Interfaz, autenticación y catálogo.}
+Se contrastaron los componentes de interfaz con las rutas de autenticación del servidor y la configuración de arranque. La comprobación de archivos requeridos de Create React App confirmó que Spec Kit E1 carece de \path{frontend/public/index.html}. En Kiro, el registro modifica el estado de conexión del cliente sin crear la sesión en el servidor; en E4 se añade la discrepancia entre 127.0.0.1 y localhost. En OpenSpec E4, una consulta de solo lectura encontró un único producto con imagen \url{http://example.com/mug.jpg}, coherente con la inicialización realizada por el código de prueba que elimina las bases normales.
+
+\paragraph{Comprobación del mecanismo de sesión.}
+Una prueba aislada en navegador, con una cookie HttpOnly/SameSite=Lax previamente almacenada, confirmó que una solicitud entre localhost y localhost envía la cookie, mientras que la solicitud desde 127.0.0.1 hacia localhost la omite incluso con credentials: include. Esta comprobación verifica el mecanismo de la configuración identificada; no sustituye una ejecución integral de la aplicación.\footnote{MDN, \emph{Set-Cookie}: \url{https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie}.}
+
+\paragraph{Imágenes y presentación.}
+El catálogo de Kiro conserva seis enlaces de Picsum y carece de respaldo local. La falta de imágenes se observó durante el uso; no se ha determinado la causa exacta de la indisponibilidad del servicio. Una semilla textual de Picsum selecciona una fotografía aleatoria reproducible, pero no garantiza que represente el producto.\footnote{Lorem Picsum, sección \emph{Static Random Image}: \url{https://picsum.photos/}.} La acumulación de vistas en una sola página se describe por la estructura de componentes y su efecto sobre la navegación.

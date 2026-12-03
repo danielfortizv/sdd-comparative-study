@@ -1,0 +1,470 @@
+{
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 35
+  },
+  "baseComponent": {
+    "key": "ecommerce-e4-speckit-20261109",
+    "name": "Ecommerce E4 Spec Kit posthoc 2026-11-09",
+    "qualifier": "TRK",
+    "measures": []
+  },
+  "components": [
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/reviews/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/reviews/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/gateway/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/gateway/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/commerce/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/commerce/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/identity/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/identity/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/common/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "backend/src/common/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/services/api.ts",
+      "name": "api.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/services/api.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "148"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/App.tsx",
+      "name": "App.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/App.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "186"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/context/AuthContext.tsx",
+      "name": "AuthContext.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/context/AuthContext.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "56"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/AuthStatus.tsx",
+      "name": "AuthStatus.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/AuthStatus.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/cache.py",
+      "name": "cache.py",
+      "qualifier": "FIL",
+      "path": "backend/src/cache.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "34"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/Cart.tsx",
+      "name": "Cart.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/Cart.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "91"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/context/CartContext.tsx",
+      "name": "CartContext.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/context/CartContext.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "97"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/Catalog.tsx",
+      "name": "Catalog.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/Catalog.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "91"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/pages/CatalogPage.tsx",
+      "name": "CatalogPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/CatalogPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/CheckoutForm.tsx",
+      "name": "CheckoutForm.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/CheckoutForm.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "87"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/pages/CheckoutPage.tsx",
+      "name": "CheckoutPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/CheckoutPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "98"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/CheckoutSummary.tsx",
+      "name": "CheckoutSummary.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/CheckoutSummary.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/ConfirmationScreen.tsx",
+      "name": "ConfirmationScreen.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/ConfirmationScreen.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "59"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/FeedbackToast.tsx",
+      "name": "FeedbackToast.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/FeedbackToast.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "70"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/index.css",
+      "name": "index.css",
+      "qualifier": "FIL",
+      "path": "frontend/src/index.css",
+      "language": "css",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "312"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/index.tsx",
+      "name": "index.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/index.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/reviews/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/reviews/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "259"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/gateway/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/gateway/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "81"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/commerce/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/commerce/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "397"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/services/identity/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "backend/src/services/identity/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "132"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/ModeratorDashboard.tsx",
+      "name": "ModeratorDashboard.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/ModeratorDashboard.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "181"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/ProductDetails.tsx",
+      "name": "ProductDetails.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/ProductDetails.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "248"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/RegisterForm.tsx",
+      "name": "RegisterForm.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/RegisterForm.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "82"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/common/security.py",
+      "name": "security.py",
+      "qualifier": "FIL",
+      "path": "backend/src/common/security.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "83"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/security.py",
+      "name": "security.py",
+      "qualifier": "FIL",
+      "path": "backend/src/security.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "18"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/setupTests.ts",
+      "name": "setupTests.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/setupTests.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/SignInForm.tsx",
+      "name": "SignInForm.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/SignInForm.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "82"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:frontend/src/components/StateFallbacks.tsx",
+      "name": "StateFallbacks.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/StateFallbacks.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "71"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-speckit-20261109:backend/src/storage.py",
+      "name": "storage.py",
+      "qualifier": "FIL",
+      "path": "backend/src/storage.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "30"
+        }
+      ]
+    }
+  ]
+}

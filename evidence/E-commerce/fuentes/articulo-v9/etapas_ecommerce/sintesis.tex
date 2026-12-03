@@ -1,0 +1,79 @@
+\subsection{Síntesis específica del e-commerce}
+La comparación longitudinal abarca cuatro trayectorias completas y una observación BMAD en E1. No se prolonga la línea de BMAD con ceros ni se interpreta su ausencia como ahorro o mayor calidad. El escenario de costo considera el modelo principal y una valoración convencional de créditos; los subtotales y el cambio de interfaz de Kiro impiden un ranking financiero completo.
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.88\textwidth,height=5.2cm,xlabel={Etapa},ylabel={USD del escenario},xtick={1,2,3,4},xmin=.8,xmax=4.2,ymin=0,legend style={at={(0.5,-0.23)},anchor=north,legend columns=3,font=\scriptsize}]
+\addplot[thick,mark=*,color=darkblue] coordinates {(1,2.8693356) (2,2.2176130499999998) (3,5.72098425) (4,8.4125301)};\addlegendentry{OpenSpec}
+\addplot[thick,mark=*,color=blue] coordinates {(1,12.85408725) (2,1.9855412999999997) (3,3.8937642) (4,5.9733408)};\addlegendentry{Spec Kit}
+\addplot[thick,mark=*,color=lightblue] coordinates {(1,2.82669615) (2,1.3327722) (3,2.69069265) (4,7.221357599999999)};\addlegendentry{Tessl}
+\addplot[thick,mark=*,color=vdarkblue] coordinates {(1,3.2145267000000004)};\addlegendentry{BMAD}
+\addplot[thick,mark=*,color=purple] coordinates {(1,6.1611) (2,1.4732625128855723) (3,1.13001052860199) (4,1.7555091972885573)};\addlegendentry{Kiro}
+\end{axis}
+\end{tikzpicture}
+\caption{Evolución descriptiva de USD del escenario -- E-commerce. Las líneas unen observaciones de entregas sucesivas; no implican ejecución comparable ni causalidad. En costo se unen escenarios observados, incluidos subtotales identificados en las tablas.}
+\label{fig:ec-synthesis-cost_scenario_usd}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.88\textwidth,height=5.2cm,xlabel={Etapa},ylabel={Hal/KLOC},xtick={1,2,3,4},xmin=.8,xmax=4.2,ymin=0,legend style={at={(0.5,-0.23)},anchor=north,legend columns=3,font=\scriptsize}]
+\addplot[thick,mark=*,color=darkblue] coordinates {(1,8.968609865470851) (2,8.482142857142858) (3,8.221549112938122) (4,8.04093567251462)};\addlegendentry{OpenSpec}
+\addplot[thick,mark=*,color=blue] coordinates {(1,8.073817762399077) (2,9.921455146754857) (3,9.326845093268451) (4,8.690054715159318)};\addlegendentry{Spec Kit}
+\addplot[thick,mark=*,color=lightblue] coordinates {(1,5.17799352750809) (2,8.073817762399077) (3,7.957559681697613) (4,9.377930603313535)};\addlegendentry{Tessl}
+\addplot[thick,mark=*,color=vdarkblue] coordinates {(1,7.137192704203014)};\addlegendentry{BMAD}
+\addplot[thick,mark=*,color=purple] coordinates {(1,10.70154577883472) (2,14.12639405204461) (3,13.746915756080366) (4,10.821953104869879)};\addlegendentry{Kiro}
+\end{axis}
+\end{tikzpicture}
+\caption{Evolución descriptiva de Hal/KLOC -- E-commerce. Las líneas unen observaciones de entregas sucesivas; no implican ejecución comparable ni causalidad. En costo se unen escenarios observados, incluidos subtotales identificados en las tablas.}
+\label{fig:ec-synthesis-density_findings}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.88\textwidth,height=5.2cm,xlabel={Etapa},ylabel={Deuda (m)},xtick={1,2,3,4},xmin=.8,xmax=4.2,ymin=0,legend style={at={(0.5,-0.23)},anchor=north,legend columns=3,font=\scriptsize}]
+\addplot[thick,mark=*,color=darkblue] coordinates {(1,109.0) (2,140.0) (3,140.0) (4,204.0)};\addlegendentry{OpenSpec}
+\addplot[thick,mark=*,color=blue] coordinates {(1,77.0) (2,114.0) (3,113.0) (4,227.0)};\addlegendentry{Spec Kit}
+\addplot[thick,mark=*,color=lightblue] coordinates {(1,95.0) (2,153.0) (3,153.0) (4,228.0)};\addlegendentry{Tessl}
+\addplot[thick,mark=*,color=vdarkblue] coordinates {(1,34.0)};\addlegendentry{BMAD}
+\addplot[thick,mark=*,color=purple] coordinates {(1,143.0) (2,268.0) (3,278.0) (4,288.0)};\addlegendentry{Kiro}
+\end{axis}
+\end{tikzpicture}
+\caption{Evolución descriptiva de Deuda (m) -- E-commerce. Las líneas unen observaciones de entregas sucesivas; no implican ejecución comparable ni causalidad. En costo se unen escenarios observados, incluidos subtotales identificados en las tablas.}
+\label{fig:ec-synthesis-technical_debt_minutes}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.88\textwidth,height=5.2cm,xlabel={Etapa},ylabel={Lín. Spec retenidas},xtick={1,2,3,4},xmin=.8,xmax=4.2,ymin=0,legend style={at={(0.5,-0.23)},anchor=north,legend columns=3,font=\scriptsize}]
+\addplot[thick,mark=*,color=darkblue] coordinates {(1,200.0) (2,322) (3,445) (4,569)};\addlegendentry{OpenSpec}
+\addplot[thick,mark=*,color=blue] coordinates {(1,765.0) (2,1109) (3,1451) (4,1999)};\addlegendentry{Spec Kit}
+\addplot[thick,mark=*,color=lightblue] coordinates {(1,109.0) (2,153) (3,274) (4,368)};\addlegendentry{Tessl}
+\addplot[thick,mark=*,color=vdarkblue] coordinates {(1,265.0)};\addlegendentry{BMAD}
+\addplot[thick,mark=*,color=purple] coordinates {(1,608.0) (2,1123) (3,1346) (4,1661)};\addlegendentry{Kiro}
+\end{axis}
+\end{tikzpicture}
+\caption{Evolución descriptiva de Lín. Spec retenidas -- E-commerce. Las líneas unen observaciones de entregas sucesivas; no implican ejecución comparable ni causalidad. En costo se unen escenarios observados, incluidos subtotales identificados en las tablas.}
+\label{fig:ec-synthesis-spec_lines}
+\end{figure}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.88\textwidth,height=5.2cm,xlabel={Etapa},ylabel={Ratio C/E},xtick={1,2,3,4},xmin=.8,xmax=4.2,ymin=0,legend style={at={(0.5,-0.23)},anchor=north,legend columns=3,font=\scriptsize}]
+\addplot[thick,mark=*,color=darkblue] coordinates {(1,6.69) (2,6.956521739130435) (3,5.193258426966292) (4,4.808435852372583)};\addlegendentry{OpenSpec}
+\addplot[thick,mark=*,color=blue] coordinates {(1,2.2666666666666666) (2,2.181244364292155) (3,1.6995175740868367) (4,1.5542771385692846)};\addlegendentry{Spec Kit}
+\addplot[thick,mark=*,color=lightblue] coordinates {(1,14.174311926605505) (2,17.0) (3,9.63138686131387) (4,8.692934782608695)};\addlegendentry{Tessl}
+\addplot[thick,mark=*,color=vdarkblue] coordinates {(1,4.758490566037736)};\addlegendentry{BMAD}
+\addplot[thick,mark=*,color=purple] coordinates {(1,2.7664473684210527) (2,2.3953695458593054) (3,2.1077265973254087) (4,2.336544250451535)};\addlegendentry{Kiro}
+\end{axis}
+\end{tikzpicture}
+\caption{Evolución descriptiva de Ratio C/E -- E-commerce. Las líneas unen observaciones de entregas sucesivas; no implican ejecución comparable ni causalidad. En costo se unen escenarios observados, incluidos subtotales identificados en las tablas.}
+\label{fig:ec-synthesis-ratio_ce}
+\end{figure}
+La refactorización de E4 añade procesos y garantías de mensajería, por lo que el crecimiento de código no representa por sí solo pérdida de eficiencia. La densidad de hallazgos complementa el volumen, y la deuda estática describe reglas de mantenibilidad sin reemplazar las comprobaciones de recuperación, aislamiento o autorización. Los frentes de mejora efectivamente documentados incluyen confiabilidad de eventos, persistencia al reiniciar, configuración CI y empaquetado.
+
+El volumen documental representa contratos retenidos y no el esfuerzo incremental de producirlos. La falta de conteo atómico de las especificaciones nativas de E2--E4 impide comparar su densidad normativa. La dimensión D incorpora ahora una revisión común del código por etapa, con 30, 10, 18 y 26 criterios derivados de las semillas. Sus porcentajes tienen denominadores y alcances diferentes; no demuestran por sí solos menor desviación funcional durante toda la trayectoria ni sustituyen una auditoría dinámica homogénea. El defecto posterior de datos de prueba en OpenSpec demuestra además que tests locales aprobados y buena presentación previa no bastan para afirmar ausencia de regresiones.
+
+La revisión de las implementaciones identificó el frontend inaccesible de Spec Kit E1, la dependencia de imágenes externas de Kiro, el acceso al login de Spec Kit condicionado al checkout y la desincronización de registro de Kiro. En E4 se añaden el catálogo de OpenSpec alterado por sus pruebas y la mezcla de hosts que impide enviar la cookie de Kiro. La interfaz de Kiro acumula catálogo, carrito, cuenta, checkout y moderación en una sola página. Las tablas de la dimensión E describen el efecto de estos problemas y distinguen los fallos vigentes de las correcciones incorporadas al código.
+
+No se agregan puntuaciones globales ni se ordenan las herramientas mezclando créditos, tokens, tiempo de reloj, cobertura y preferencias visuales. La evidencia permite comparaciones descriptivas por métrica y deja explícitas las mediciones necesarias para un análisis concluyente.

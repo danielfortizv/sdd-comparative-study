@@ -1,0 +1,275 @@
+{
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 20
+  },
+  "baseComponent": {
+    "key": "ecommerce-e3-openspec-20261109",
+    "name": "Ecommerce E3 OpenSpec posthoc 2026-11-09",
+    "qualifier": "TRK",
+    "measures": []
+  },
+  "components": [
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/App.tsx",
+      "name": "App.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/App.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:backend/app/auth.py",
+      "name": "auth.py",
+      "qualifier": "FIL",
+      "path": "backend/app/auth.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/context/AuthContext.tsx",
+      "name": "AuthContext.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/context/AuthContext.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:backend/app/cache.py",
+      "name": "cache.py",
+      "qualifier": "FIL",
+      "path": "backend/app/cache.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "39"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/context/CartContext.tsx",
+      "name": "CartContext.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/context/CartContext.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "81"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/pages/CartPage.tsx",
+      "name": "CartPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/CartPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "140"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/pages/CatalogPage.tsx",
+      "name": "CatalogPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/CatalogPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "97"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/pages/CheckoutPage.tsx",
+      "name": "CheckoutPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/CheckoutPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "92"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/pages/ConfirmationPage.tsx",
+      "name": "ConfirmationPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/ConfirmationPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:backend/app/database.py",
+      "name": "database.py",
+      "qualifier": "FIL",
+      "path": "backend/app/database.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "92"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/components/FormInput.tsx",
+      "name": "FormInput.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/FormInput.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/components/Header.tsx",
+      "name": "Header.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/Header.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "171"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/index.css",
+      "name": "index.css",
+      "qualifier": "FIL",
+      "path": "frontend/src/index.css",
+      "language": "css",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/pages/LoginPage.tsx",
+      "name": "LoginPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/LoginPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "202"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:backend/app/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "backend/app/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "208"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/main.tsx",
+      "name": "main.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/main.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/pages/ModerationPage.tsx",
+      "name": "ModerationPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/ModerationPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "269"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/components/ProductCard.tsx",
+      "name": "ProductCard.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/components/ProductCard.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "89"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "name": "ProductDetailPage.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/pages/ProductDetailPage.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "482"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e3-openspec-20261109:backend/app/schemas.py",
+      "name": "schemas.py",
+      "qualifier": "FIL",
+      "path": "backend/app/schemas.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "50"
+        }
+      ]
+    }
+  ]
+}

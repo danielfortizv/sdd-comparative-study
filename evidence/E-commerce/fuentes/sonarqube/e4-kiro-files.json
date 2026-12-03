@@ -1,0 +1,574 @@
+{
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 43
+  },
+  "baseComponent": {
+    "key": "ecommerce-e4-kiro-20261109",
+    "name": "Ecommerce E4 Kiro posthoc 2026-11-09",
+    "qualifier": "TRK",
+    "measures": []
+  },
+  "components": [
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/reviews/app/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "services/reviews/app/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/gateway/app/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "services/gateway/app/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/identity/app/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "services/identity/app/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/contracts/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "services/contracts/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/App.tsx",
+      "name": "App.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/App.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "name": "AuthView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/AuthView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "272"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/broker.py",
+      "name": "broker.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/broker.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/gateway/app/cache.py",
+      "name": "cache.py",
+      "qualifier": "FIL",
+      "path": "services/gateway/app/cache.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "68"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/cache.py",
+      "name": "cache.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/cache.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "68"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/state/cart.ts",
+      "name": "cart.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/state/cart.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "86"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/views/CartView.tsx",
+      "name": "CartView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/CartView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "90"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/catalog.py",
+      "name": "catalog.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/catalog.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "68"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/views/CatalogView.tsx",
+      "name": "CatalogView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/CatalogView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "133"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/checkout.py",
+      "name": "checkout.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/checkout.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "55"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/views/CheckoutView.tsx",
+      "name": "CheckoutView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/CheckoutView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "187"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/api/client.ts",
+      "name": "client.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/api/client.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "171"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/consumer.py",
+      "name": "consumer.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/consumer.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "94"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/reviews/app/db.py",
+      "name": "db.py",
+      "qualifier": "FIL",
+      "path": "services/reviews/app/db.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "206"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/db.py",
+      "name": "db.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/db.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "130"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/identity/app/db.py",
+      "name": "db.py",
+      "qualifier": "FIL",
+      "path": "services/identity/app/db.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "102"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/contracts/envelope.py",
+      "name": "envelope.py",
+      "qualifier": "FIL",
+      "path": "services/contracts/envelope.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/contracts/events.py",
+      "name": "events.py",
+      "qualifier": "FIL",
+      "path": "services/contracts/events.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "27"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/reviews/app/images.py",
+      "name": "images.py",
+      "qualifier": "FIL",
+      "path": "services/reviews/app/images.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/state/JourneyState.tsx",
+      "name": "JourneyState.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/state/JourneyState.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "107"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/reviews/app/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "services/reviews/app/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "194"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "services/gateway/app/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "178"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "112"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/identity/app/main.py",
+      "name": "main.py",
+      "qualifier": "FIL",
+      "path": "services/identity/app/main.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "99"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/main.tsx",
+      "name": "main.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/main.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "13"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/views/ModerationView.tsx",
+      "name": "ModerationView.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/ModerationView.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "126"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "name": "ProductReviews.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/ProductReviews.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "114"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/commerce/app/projection.py",
+      "name": "projection.py",
+      "qualifier": "FIL",
+      "path": "services/commerce/app/projection.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "22"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+      "name": "relay.py",
+      "qualifier": "FIL",
+      "path": "services/reviews/app/relay.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "88"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/views/ReviewForm.tsx",
+      "name": "ReviewForm.tsx",
+      "qualifier": "FIL",
+      "path": "frontend/src/views/ReviewForm.tsx",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "214"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/state/reviews.ts",
+      "name": "reviews.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/state/reviews.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "87"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+      "name": "service.py",
+      "qualifier": "FIL",
+      "path": "services/reviews/app/service.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "168"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/identity/app/service.py",
+      "name": "service.py",
+      "qualifier": "FIL",
+      "path": "services/identity/app/service.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "79"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/gateway/app/session.py",
+      "name": "session.py",
+      "qualifier": "FIL",
+      "path": "services/gateway/app/session.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "25"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/contracts/settings.py",
+      "name": "settings.py",
+      "qualifier": "FIL",
+      "path": "services/contracts/settings.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "43"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/styles.css",
+      "name": "styles.css",
+      "qualifier": "FIL",
+      "path": "frontend/src/styles.css",
+      "language": "css",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "93"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:services/contracts/tokens.py",
+      "name": "tokens.py",
+      "qualifier": "FIL",
+      "path": "services/contracts/tokens.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "key": "ecommerce-e4-kiro-20261109:frontend/src/types.ts",
+      "name": "types.ts",
+      "qualifier": "FIL",
+      "path": "frontend/src/types.ts",
+      "language": "ts",
+      "measures": [
+        {
+          "metric": "ncloc",
+          "value": "81"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+Los inconvenientes de la implementación se presentan por herramienta. La relevancia es crítica si el fallo impide visualizar la tienda, alta si bloquea un flujo o compromete datos, y media si dificulta la operación o la experiencia.
+
+El alcance técnico de la revisión se detalla en el apéndice~\ref{app:ec-human-review}.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- OpenSpec, E1 (E-commerce)}\label{tab:ec-human-e1-openspec}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Aceptación obligatoria y aviso con Markdown & Media & \textit{Corregido en el código.} La primera implementación incluía una casilla de aceptación obligatoria que bloqueaba el checkout y mostraba marcadores Markdown como texto en la confirmación. La corrección retiró la casilla y sustituyó el formato del aviso por JSX. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- Spec Kit, E1 (E-commerce)}\label{tab:ec-human-e1-speckit}\label{tab:ec-human-e1}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Frontend sin archivo de entrada & Crítica & \textit{Vigente.} Falta frontend/public/index.html, requerido por Create React App. El frontend no puede arrancar y la tienda no se visualiza, aunque el backend pueda funcionar por separado. Este bloqueo explica la ausencia de capturas de la implementación. \\
+2 & Datos opacos obligatorios en checkout & Media & \textit{Presente en el código.} El formulario de checkout exige dos campos genéricos cuyo significado no se explica al usuario. Ambos son obligatorios para confirmar la compra y añaden una barrera al flujo. El comportamiento se identifica en el código del formulario; el bloqueo de arranque impidió comprobarlo visualmente en E1. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Tessl.} No se identificaron inconvenientes adicionales del código para esta herramienta en esta etapa.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- BMAD, E1 (E-commerce)}\label{tab:ec-human-e1-bmad}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Build de producción bloqueado & Alta & \textit{Pendiente en la copia revisada.} El frontend importa CartItem sin utilizarlo. La configuración estricta de TypeScript genera TS6133 y bloquea npm run build. La tienda puede abrirse en modo de desarrollo, pero no se obtiene el build de producción. \\
+2 & Checkout acepta valores no reconciliados & Alta & \textit{Pendiente en la copia revisada.} El API utiliza precios y total enviados por el cliente sin reconstruir completamente el importe desde el catálogo. Una solicitud manipulada puede producir una compra con valores inconsistentes respecto de los productos seleccionados. \\
+3 & Registro revela usuarios existentes & Media & \textit{Pendiente en la copia revisada.} El endpoint de registro informa de forma explícita que un usuario ya existe cuando se intenta registrar un identificador duplicado. La diferencia de respuesta permite averiguar qué identificadores están registrados. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Inconvenientes y Retroalimentación -- Kiro, E1 (E-commerce)}\label{tab:ec-human-e1-kiro}
+\begin{tabularx}{\linewidth}{@{}p{.045\linewidth}>{\RaggedRight\arraybackslash}p{.245\linewidth}>{\RaggedRight\arraybackslash}p{.115\linewidth}Y@{}}
+\toprule
+\textbf{N.º} & \textbf{Inconveniente} & \textbf{Relevancia} & \textbf{Explicación} \\
+\midrule
+1 & Imágenes del catálogo no visibles & Alta & \textit{Dependencia conservada.} Los seis productos utilizan URLs de Picsum y no cuentan con imágenes locales de respaldo. Durante el uso, las imágenes no se visualizaron. La implementación depende de la respuesta del servicio externo y no ofrece una alternativa cuando falla la carga; la causa exacta de la indisponibilidad no se ha determinado. \\
+2 & Sesión aparente después del registro & Media & \textit{Vigente.} El formulario ejecuta signInSession después de crear la cuenta y muestra al usuario como conectado. Sin embargo, el endpoint de registro solo crea la cuenta y no inicia una sesión en el servidor. La interfaz y el backend mantienen estados de autenticación distintos. \\
+3 & Recorrido acumulado en una sola página & Media & \textit{Persistente.} El componente principal monta simultáneamente catálogo, carrito, cuenta y checkout, con navegación mediante anclas. Los formularios permanecen acumulados en una página extensa, lo que dificulta distinguir las tareas y seguir el recorrido de compra. \\
+4 & Credenciales reflejadas en errores de entrada & Media & \textit{Identificado en la implementación inicial.} Las respuestas de validación 422 de los endpoints de autenticación incluyen valores de entrada mal formados en sus detalles. Esto puede devolver datos de credenciales dentro de la respuesta de error. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier

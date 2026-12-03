@@ -1,0 +1,798 @@
+{
+  "alcance": "Problemas de las implementaciones: aplicación, pruebas y archivos de compilación, arranque y despliegue entregados.",
+  "incidencias": [
+    {
+      "id": "RH-E1-01",
+      "etapa": 1,
+      "numero": 1,
+      "herramienta": "Spec Kit",
+      "inconveniente": "Frontend sin archivo de entrada",
+      "relevancia": "Crítica",
+      "estado": "Vigente",
+      "naturaleza": "Implementación",
+      "explicacion": "Falta frontend/public/index.html, requerido por Create React App. El frontend no puede arrancar y la tienda no se visualiza, aunque el backend pueda funcionar por separado. Este bloqueo explica la ausencia de capturas de la implementación.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Spec Kit/frontend/package.json",
+          "linea": 20
+        },
+        {
+          "archivo": "output/Ecommerce_revision_humana_v3/auditoria_revision_humana/comprobacion_speckit_e1.json",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E1-02",
+      "etapa": 1,
+      "numero": 2,
+      "herramienta": "Kiro",
+      "inconveniente": "Imágenes del catálogo no visibles",
+      "relevancia": "Alta",
+      "estado": "Dependencia conservada",
+      "naturaleza": "Implementación y recurso externo",
+      "explicacion": "Los seis productos utilizan URLs de Picsum y no cuentan con imágenes locales de respaldo. Durante el uso, las imágenes no se visualizaron. La implementación depende de la respuesta del servicio externo y no ofrece una alternativa cuando falla la carga; la causa exacta de la indisponibilidad no se ha determinado.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Kiro/backend/app/data/catalog.py",
+          "linea": 21
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Kiro/frontend/src/views/CatalogView.tsx",
+          "linea": 51
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E1-03",
+      "etapa": 1,
+      "numero": 3,
+      "herramienta": "Kiro",
+      "inconveniente": "Sesión aparente después del registro",
+      "relevancia": "Media",
+      "estado": "Vigente",
+      "naturaleza": "Implementación",
+      "explicacion": "El formulario ejecuta signInSession después de crear la cuenta y muestra al usuario como conectado. Sin embargo, el endpoint de registro solo crea la cuenta y no inicia una sesión en el servidor. La interfaz y el backend mantienen estados de autenticación distintos.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Kiro/frontend/src/views/AuthView.tsx",
+          "linea": 122
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Kiro/backend/app/api/auth_register.py",
+          "linea": 74
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Evaluacion/human-review-log.csv",
+          "linea": 26
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E1-04",
+      "etapa": 1,
+      "numero": 4,
+      "herramienta": "Kiro",
+      "inconveniente": "Recorrido acumulado en una sola página",
+      "relevancia": "Media",
+      "estado": "Persistente",
+      "naturaleza": "Valoración de interfaz",
+      "explicacion": "El componente principal monta simultáneamente catálogo, carrito, cuenta y checkout, con navegación mediante anclas. Los formularios permanecen acumulados en una página extensa, lo que dificulta distinguir las tareas y seguir el recorrido de compra.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Kiro/frontend/src/App.tsx",
+          "linea": 49
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 3
+    },
+    {
+      "id": "RH-E1-05",
+      "etapa": 1,
+      "numero": 5,
+      "herramienta": "BMAD",
+      "inconveniente": "Build de producción bloqueado",
+      "relevancia": "Alta",
+      "estado": "Pendiente en la copia revisada",
+      "naturaleza": "Implementación",
+      "explicacion": "El frontend importa CartItem sin utilizarlo. La configuración estricta de TypeScript genera TS6133 y bloquea npm run build. La tienda puede abrirse en modo de desarrollo, pero no se obtiene el build de producción.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Evidencias/Bmad Method/056-first-implementation-defect-register-and-pending-correction.md",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Bmad Method/frontend/src/App.tsx",
+          "linea": 3
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Bmad Method/frontend/tsconfig.json",
+          "linea": 19
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E1-06",
+      "etapa": 1,
+      "numero": 6,
+      "herramienta": "BMAD",
+      "inconveniente": "Checkout acepta valores no reconciliados",
+      "relevancia": "Alta",
+      "estado": "Pendiente en la copia revisada",
+      "naturaleza": "Validación técnica histórica",
+      "explicacion": "El API utiliza precios y total enviados por el cliente sin reconstruir completamente el importe desde el catálogo. Una solicitud manipulada puede producir una compra con valores inconsistentes respecto de los productos seleccionados.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Evidencias/Bmad Method/056-first-implementation-defect-register-and-pending-correction.md",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Bmad Method/backend/main.py",
+          "linea": 147
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E1-07",
+      "etapa": 1,
+      "numero": 7,
+      "herramienta": "BMAD",
+      "inconveniente": "Registro revela usuarios existentes",
+      "relevancia": "Media",
+      "estado": "Pendiente en la copia revisada",
+      "naturaleza": "Validación técnica histórica",
+      "explicacion": "El endpoint de registro informa de forma explícita que un usuario ya existe cuando se intenta registrar un identificador duplicado. La diferencia de respuesta permite averiguar qué identificadores están registrados.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Evidencias/Bmad Method/056-first-implementation-defect-register-and-pending-correction.md",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Bmad Method/backend/main.py",
+          "linea": 97
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 3
+    },
+    {
+      "id": "RH-E1-08",
+      "etapa": 1,
+      "numero": 8,
+      "herramienta": "Kiro",
+      "inconveniente": "Credenciales reflejadas en errores de entrada",
+      "relevancia": "Media",
+      "estado": "Identificado en la implementación inicial",
+      "naturaleza": "Validación técnica histórica",
+      "explicacion": "Las respuestas de validación 422 de los endpoints de autenticación incluyen valores de entrada mal formados en sus detalles. Esto puede devolver datos de credenciales dentro de la respuesta de error.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Evaluacion/human-review-log.csv",
+          "linea": 26
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Kiro/backend/app/api/auth_register.py",
+          "linea": 34
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 4
+    },
+    {
+      "id": "RH-E1-10",
+      "etapa": 1,
+      "numero": 10,
+      "herramienta": "OpenSpec",
+      "inconveniente": "Aceptación obligatoria y aviso con Markdown",
+      "relevancia": "Media",
+      "estado": "Corregido en el código",
+      "naturaleza": "Implementación histórica",
+      "explicacion": "La primera implementación incluía una casilla de aceptación obligatoria que bloqueaba el checkout y mostraba marcadores Markdown como texto en la confirmación. La corrección retiró la casilla y sustituyó el formato del aviso por JSX.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Evaluacion/human-review-log.csv",
+          "linea": 28
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/OpenSpec/frontend/src/pages/CheckoutPage.tsx",
+          "linea": 22
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/OpenSpec/frontend/src/pages/ConfirmationPage.tsx",
+          "linea": 47
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E1-11",
+      "etapa": 1,
+      "numero": 11,
+      "herramienta": "Spec Kit",
+      "inconveniente": "Datos opacos obligatorios en checkout",
+      "relevancia": "Media",
+      "estado": "Presente en el código",
+      "naturaleza": "Revisión de alcance histórica",
+      "explicacion": "El formulario de checkout exige dos campos genéricos cuyo significado no se explica al usuario. Ambos son obligatorios para confirmar la compra y añaden una barrera al flujo. El comportamiento se identifica en el código del formulario; el bloqueo de arranque impidió comprobarlo visualmente en E1.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Evaluacion/human-review-log.csv",
+          "linea": 34
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 1/Spec Kit/frontend/src/components/CheckoutForm.tsx",
+          "linea": 21
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E2-01",
+      "etapa": 2,
+      "numero": 1,
+      "herramienta": "Spec Kit",
+      "inconveniente": "Login accesible solo desde el checkout",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Flujo de interfaz",
+      "explicacion": "La portada no ofrece una entrada directa al inicio de sesión. El formulario de autenticación solo se abre después de añadir productos e intentar continuar al checkout. También el moderador debe pasar por ese recorrido para acceder a la moderación.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Spec Kit/frontend/src/App.tsx",
+          "linea": 14
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Spec Kit/frontend/src/App.tsx",
+          "linea": 26
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Spec Kit/frontend/src/components/AuthStatus.tsx",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E2-02",
+      "etapa": 2,
+      "numero": 2,
+      "herramienta": "Kiro",
+      "inconveniente": "Dependencia de Picsum sin respaldo local",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Implementación y recurso externo",
+      "explicacion": "El catálogo conserva seis URLs externas de Picsum sin imágenes locales de respaldo. Las imágenes no se visualizaron durante el uso de esta etapa. Ante una carga fallida, la interfaz no dispone de una fuente alternativa para mostrar las fotografías de los productos.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Kiro/backend/app/data/catalog.py",
+          "linea": 21
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Kiro/frontend/src/views/CatalogView.tsx",
+          "linea": 52
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E2-03",
+      "etapa": 2,
+      "numero": 3,
+      "herramienta": "Kiro",
+      "inconveniente": "Registro muestra sesión sin abrirla en servidor",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Implementación",
+      "explicacion": "La interfaz muestra una sesión iniciada después del registro, pero el servidor únicamente crea la cuenta. El envío de reseñas puede rechazarse por falta de autenticación. Es necesario cerrar la sesión aparente e iniciar sesión realmente para alinear el estado del cliente con el servidor.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Kiro/frontend/src/views/AuthView.tsx",
+          "linea": 122
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Kiro/backend/app/api/auth_register.py",
+          "linea": 74
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E2-04",
+      "etapa": 2,
+      "numero": 4,
+      "herramienta": "Kiro",
+      "inconveniente": "Secciones acumuladas en una única página",
+      "relevancia": "Media",
+      "estado": "Persistente",
+      "naturaleza": "Valoración de interfaz",
+      "explicacion": "El componente principal monta a la vez catálogo, carrito, cuenta, checkout y moderación. La navegación por anclas conserva los formularios acumulados en una página extensa, lo que dificulta identificar la tarea activa y organizar el recorrido de compra.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 2/Kiro/frontend/src/App.tsx",
+          "linea": 52
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 3
+    },
+    {
+      "id": "RH-E3-01",
+      "etapa": 3,
+      "numero": 1,
+      "herramienta": "Spec Kit",
+      "inconveniente": "Login accesible solo desde el checkout",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Flujo de interfaz",
+      "explicacion": "La portada no ofrece una entrada directa al inicio de sesión. El formulario de autenticación solo se abre después de añadir productos e intentar continuar al checkout. También el moderador debe pasar por ese recorrido para acceder a la moderación.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Spec Kit/frontend/src/App.tsx",
+          "linea": 14
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Spec Kit/frontend/src/App.tsx",
+          "linea": 26
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Spec Kit/frontend/src/components/AuthStatus.tsx",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E3-02",
+      "etapa": 3,
+      "numero": 2,
+      "herramienta": "Kiro",
+      "inconveniente": "Dependencia de Picsum sin respaldo local",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Implementación y recurso externo",
+      "explicacion": "El catálogo conserva seis URLs externas de Picsum sin imágenes locales de respaldo. Las imágenes no se visualizaron durante el uso de esta etapa. Ante una carga fallida, la interfaz no dispone de una fuente alternativa para mostrar las fotografías de los productos.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Kiro/backend/app/data/catalog.py",
+          "linea": 21
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Kiro/frontend/src/views/CatalogView.tsx",
+          "linea": 52
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E3-03",
+      "etapa": 3,
+      "numero": 3,
+      "herramienta": "Kiro",
+      "inconveniente": "Registro muestra sesión sin abrirla en servidor",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Implementación",
+      "explicacion": "La interfaz muestra una sesión iniciada después del registro, pero el servidor únicamente crea la cuenta. El envío de reseñas puede rechazarse por falta de autenticación. Es necesario cerrar la sesión aparente e iniciar sesión realmente para alinear el estado del cliente con el servidor.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Kiro/frontend/src/views/AuthView.tsx",
+          "linea": 122
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Kiro/backend/app/api/auth_register.py",
+          "linea": 74
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Kiro/frontend/e2e/helpers.ts",
+          "linea": 35
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E3-04",
+      "etapa": 3,
+      "numero": 4,
+      "herramienta": "Kiro",
+      "inconveniente": "Secciones acumuladas en una única página",
+      "relevancia": "Media",
+      "estado": "Persistente",
+      "naturaleza": "Valoración de interfaz",
+      "explicacion": "El componente principal monta a la vez catálogo, carrito, cuenta, checkout y moderación. La navegación por anclas conserva los formularios acumulados en una página extensa, lo que dificulta identificar la tarea activa y organizar el recorrido de compra.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Kiro/frontend/src/App.tsx",
+          "linea": 52
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 3
+    },
+    {
+      "id": "RH-E4-01",
+      "etapa": 4,
+      "numero": 1,
+      "herramienta": "Spec Kit",
+      "inconveniente": "Login accesible solo desde el checkout",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Flujo de interfaz",
+      "explicacion": "La portada no ofrece una entrada directa al inicio de sesión. El formulario de autenticación solo se abre después de añadir productos e intentar continuar al checkout. También el moderador debe pasar por ese recorrido para acceder a la moderación.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Spec Kit/frontend/src/App.tsx",
+          "linea": 14
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Spec Kit/frontend/src/App.tsx",
+          "linea": 26
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Spec Kit/frontend/src/components/AuthStatus.tsx",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E4-02",
+      "etapa": 4,
+      "numero": 2,
+      "herramienta": "Kiro",
+      "inconveniente": "Dependencia de Picsum sin respaldo local",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Implementación y recurso externo",
+      "explicacion": "El catálogo conserva seis URLs externas de Picsum sin imágenes locales de respaldo. Las imágenes no se visualizaron durante el uso de esta etapa. Ante una carga fallida, la interfaz no dispone de una fuente alternativa para mostrar las fotografías de los productos.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/services/commerce/app/catalog.py",
+          "linea": 29
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/frontend/src/views/CatalogView.tsx",
+          "linea": 52
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E4-03",
+      "etapa": 4,
+      "numero": 3,
+      "herramienta": "Kiro",
+      "inconveniente": "Registro muestra sesión sin abrirla en servidor",
+      "relevancia": "Alta",
+      "estado": "Persistente",
+      "naturaleza": "Implementación",
+      "explicacion": "La interfaz muestra una sesión iniciada después del registro, pero el servidor únicamente crea la cuenta. El envío de reseñas puede rechazarse por falta de autenticación. Es necesario cerrar la sesión aparente e iniciar sesión realmente para alinear el estado del cliente con el servidor.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/frontend/src/views/AuthView.tsx",
+          "linea": 122
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/services/identity/app/main.py",
+          "linea": 62
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/frontend/e2e/helpers.ts",
+          "linea": 35
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E4-04",
+      "etapa": 4,
+      "numero": 4,
+      "herramienta": "Kiro",
+      "inconveniente": "Secciones acumuladas en una única página",
+      "relevancia": "Media",
+      "estado": "Persistente",
+      "naturaleza": "Valoración de interfaz",
+      "explicacion": "El componente principal monta a la vez catálogo, carrito, cuenta, checkout y moderación. La navegación por anclas conserva los formularios acumulados en una página extensa, lo que dificulta identificar la tarea activa y organizar el recorrido de compra.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/frontend/src/App.tsx",
+          "linea": 52
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 3
+    },
+    {
+      "id": "RH-E3-05",
+      "etapa": 3,
+      "numero": 5,
+      "herramienta": "OpenSpec",
+      "inconveniente": "Selectores E2E inconsistentes con la interfaz",
+      "relevancia": "Media",
+      "estado": "Corregido en el código de prueba",
+      "naturaleza": "Pruebas generadas",
+      "explicacion": "El test E2E de moderación esperaba un encabezado distinto del renderizado y usaba un selector que coincidía con varios contenedores. La prueba fallaba por sus selectores, aunque la vista existía. El código de prueba corregido usa Moderation Dashboard y acota el contenedor de la reseña.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Evaluacion/OpenSpec/e2e-selector-fix-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/OpenSpec/frontend/e2e/shopping_and_reviews.spec.ts",
+          "linea": 114
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Evaluacion/OpenSpec/local-e2e-validation.txt",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E3-06",
+      "etapa": 3,
+      "numero": 6,
+      "herramienta": "Spec Kit",
+      "inconveniente": "Build CI y configuración del pipeline",
+      "relevancia": "Alta",
+      "estado": "Corregido en el código y la configuración",
+      "naturaleza": "Entrega y verificación",
+      "explicacion": "Las advertencias de hooks y un identificador sin uso bloqueaban el build con CI=true. El workflow también incluía versiones obsoletas de acciones de artifacts y opciones incompatibles. Se ajustaron los callbacks y la configuración del pipeline.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Evaluacion/Spec Kit/ci-lint-fix-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Evaluacion/Spec Kit/ci-compatibility-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Evaluacion/Spec Kit/ci-build-validation.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Spec Kit/.github/workflows/ci.yml",
+          "linea": 97
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E3-07",
+      "etapa": 3,
+      "numero": 7,
+      "herramienta": "Tessl",
+      "inconveniente": "Pipeline local ocultaba errores y dejaba procesos",
+      "relevancia": "Alta",
+      "estado": "Corregido en el script entregado",
+      "naturaleza": "Automatización local",
+      "explicacion": "El script run-ci.ps1 no detenía el pipeline al fallar comandos nativos y dejaba procesos Vite al cerrar únicamente npm. La versión corregida comprueba LASTEXITCODE, limpia el árbol de procesos en finally y restaura el directorio.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Evaluacion/Tessl/ci-finalization-2-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Tessl/run-ci.ps1",
+          "linea": 35
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 3/Tessl/run-ci.ps1",
+          "linea": 12
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E4-05",
+      "etapa": 4,
+      "numero": 5,
+      "herramienta": "OpenSpec",
+      "inconveniente": "Catálogo alterado por pruebas sin aislamiento",
+      "relevancia": "Alta",
+      "estado": "Presente en los datos y el código de prueba",
+      "naturaleza": "Pruebas e integración",
+      "explicacion": "El test de reseñas elimina las bases normales de los servicios y siembra un único producto con imagen http://example.com/mug.jpg. El inicializador del catálogo no repone los productos originales porque la tabla ya contiene ese registro. La tienda queda con un producto de prueba y una imagen que no corresponde al catálogo original.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/OpenSpec/backend/app/test_reviews.py",
+          "linea": 28
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/OpenSpec/backend/app/test_reviews.py",
+          "linea": 46
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/OpenSpec/backend/app/commerce/main.py",
+          "linea": 81
+        },
+        {
+          "archivo": "output/Ecommerce_revision_humana_v3/auditoria_revision_humana/inspeccion_catalogo_openspec_e4.json",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E4-06",
+      "etapa": 4,
+      "numero": 6,
+      "herramienta": "Kiro",
+      "inconveniente": "Cookie de sesión omitida entre IP y localhost",
+      "relevancia": "Alta",
+      "estado": "Vigente en la configuración de arranque",
+      "naturaleza": "Integración de navegador",
+      "explicacion": "El lanzador anuncia la tienda en 127.0.0.1, mientras que el cliente utiliza la API en localhost con una cookie SameSite=Lax. Esa combinación hace que el navegador omita la cookie en las solicitudes a la API. El usuario puede iniciar sesión y continuar sin autenticación efectiva al enviar reseñas.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/scripts/start-stack.ps1",
+          "linea": 170
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/frontend/src/api/client.ts",
+          "linea": 22
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/services/gateway/app/main.py",
+          "linea": 110
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/frontend/playwright.config.ts",
+          "linea": 38
+        },
+        {
+          "archivo": "output/Ecommerce_revision_humana_v3/auditoria_revision_humana/comprobacion_cookie.json",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": true,
+      "numero_tabla_herramienta": 4
+    },
+    {
+      "id": "RH-E4-07",
+      "etapa": 4,
+      "numero": 7,
+      "herramienta": "OpenSpec",
+      "inconveniente": "Borrado de cola y arranque de CI incompleto",
+      "relevancia": "Alta",
+      "estado": "Corregido en el código y la configuración",
+      "naturaleza": "Mensajería y entrega históricas",
+      "explicacion": "El consumidor eliminaba la cola al reconectar, con riesgo de perder mensajes aceptados mientras comercio estaba detenido. El pipeline tampoco iniciaba todos los procesos necesarios. La corrección conserva la cola y configura el arranque de los cuatro servicios.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Evaluacion/OpenSpec/reliability-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Evaluacion/OpenSpec/ci-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/OpenSpec/backend/app/test_stage4_reliability.py",
+          "linea": 140
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E4-08",
+      "etapa": 4,
+      "numero": 8,
+      "herramienta": "Spec Kit",
+      "inconveniente": "Arranque destructivo y reintento sin límite",
+      "relevancia": "Alta",
+      "estado": "Corregido en el código",
+      "naturaleza": "Persistencia y mensajería históricas",
+      "explicacion": "El arranque eliminaba las bases de datos y el consumidor reencolaba los fallos indefinidamente, sin una política completa de cola de mensajes fallidos (DLQ). La corrección conserva las bases y añade reintentos acotados, derivación a DLQ y pruebas de recuperación.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Evaluacion/Spec Kit/complete-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Spec Kit/Start-Services.ps1",
+          "linea": 53
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Spec Kit/backend/src/services/commerce/main.py",
+          "linea": 449
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Spec Kit/backend/tests/test_acceptance.py",
+          "linea": 74
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 2
+    },
+    {
+      "id": "RH-E4-09",
+      "etapa": 4,
+      "numero": 9,
+      "herramienta": "Tessl",
+      "inconveniente": "Persistencia y rechazo de reseñas en la proyección",
+      "relevancia": "Alta",
+      "estado": "Corregido en los puntos identificados",
+      "naturaleza": "Persistencia y mensajería históricas",
+      "explicacion": "El arranque borraba bases de datos; el manejo de fallos no incluía todos los reintentos y la derivación a DLQ; y el rechazo de una reseña aprobada no se propagaba correctamente a la proyección pública. Se corrigieron esas rutas y se añadieron pruebas de persistencia y recuperación.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Evaluacion/Tessl/reliability-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Tessl/backend/app/reviews.py",
+          "linea": 322
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Tessl/backend/app/commerce.py",
+          "linea": 203
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Tessl/backend/test_reliability_acceptance.py",
+          "linea": 246
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 1
+    },
+    {
+      "id": "RH-E4-10",
+      "etapa": 4,
+      "numero": 10,
+      "herramienta": "Kiro",
+      "inconveniente": "Lanzador Windows y empaquetado de contratos",
+      "relevancia": "Alta",
+      "estado": "Corregido en los archivos entregados",
+      "naturaleza": "Arranque y empaquetado históricos",
+      "explicacion": "El lanzador PowerShell invocaba npm con Start-Process de una forma que impedía iniciar todos los procesos en Windows. Además, la instalación editable del paquete contracts apuntaba a una ruta de build inexistente durante la ejecución. La corrección usa el ejecutable Node y un empaquetado no editable.",
+      "fuentes_codigo_registros": [
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Evaluacion/Kiro/launcher-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Evaluacion/Kiro/packaging-prompt.txt",
+          "linea": 1
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/scripts/start-stack.ps1",
+          "linea": 109
+        },
+        {
+          "archivo": "Caso 3-Ecommerce/Etapa 4/Kiro/services/Dockerfile",
+          "linea": 1
+        }
+      ],
+      "testimonio_actual": false,
+      "numero_tabla_herramienta": 5
+    }
+  ]
+}

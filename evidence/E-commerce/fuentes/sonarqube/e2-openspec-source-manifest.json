@@ -1,0 +1,89 @@
+{
+  "stage": 2,
+  "tool": "OpenSpec",
+  "date": "2026-11-09T15:51:16.228720+00:00",
+  "scope": "active production roots; tests/configs/retained obsolete monoliths excluded; original source not modified",
+  "roots": [
+    "frontend/src",
+    "backend/app"
+  ],
+  "files": [
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "02e17e4c012fa9bbd72ed12813bd6fe09c951e3aefca2040e9891e4e1e984eb2"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "sha256": "cb8508e6f2463d0cc3e3f4c6015a995faf06a53db7a89a07e9c0bb91935d6706"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "5c8277f7a8b95261a085753122820f0b760afa07ac8c0414fc294e60c7afc7dc"
+    },
+    {
+      "path": "frontend/src/components/FormInput.tsx",
+      "sha256": "10e1c0e8faab8915acdf815fa4792bda4f2ffdb5ff968872ba5b2e463269f7d6"
+    },
+    {
+      "path": "frontend/src/components/Header.tsx",
+      "sha256": "94c9ef6ce14ddb55699bae2d6e2fa87c31c594ca32d3573bb304e69284b86b06"
+    },
+    {
+      "path": "frontend/src/components/ProductCard.tsx",
+      "sha256": "05643202245dc3c78958dfa6e8f5eeed6232b326eb4b99e367c2507992bf3ed3"
+    },
+    {
+      "path": "frontend/src/context/AuthContext.tsx",
+      "sha256": "dfeb880e7b153a7466dc131315e16576c0ad8763e9f94735f5e0048168b471e2"
+    },
+    {
+      "path": "frontend/src/context/CartContext.tsx",
+      "sha256": "948478d176d39dd285cf8abcc4a0a72109c3e876bba00abbb52bf35c653a75e9"
+    },
+    {
+      "path": "frontend/src/pages/CartPage.tsx",
+      "sha256": "7b8a7ddbcd9e2a8d33f463c2793a4136b00b4cce91ed59c261a03cde0654f3b0"
+    },
+    {
+      "path": "frontend/src/pages/CatalogPage.tsx",
+      "sha256": "ffa8f794e47938ccfc8a9521c29d23d61a4b6cc0eca9a5b4c3b52b319c142428"
+    },
+    {
+      "path": "frontend/src/pages/CheckoutPage.tsx",
+      "sha256": "0effb73bf919724abb78526450326ceb05826fdeb53a6ef155b246ec9e758a72"
+    },
+    {
+      "path": "frontend/src/pages/ConfirmationPage.tsx",
+      "sha256": "96db3895df1caedee311ff71cd714f0aebfc1ad12a994d136317fe74dd40018f"
+    },
+    {
+      "path": "frontend/src/pages/LoginPage.tsx",
+      "sha256": "b0d630880b05a5fd6261b7fc93676e72ceb4d018cbac5b4d8547cbfb04ed8b6d"
+    },
+    {
+      "path": "frontend/src/pages/ModerationPage.tsx",
+      "sha256": "979006ab26564e36f1038769ce02fdbb225444f8104d028ac8aa1bca317ffda5"
+    },
+    {
+      "path": "frontend/src/pages/ProductDetailPage.tsx",
+      "sha256": "9612b603a7843a5936c568e8169664dc08603e927cea19dd4ac09e53bb475768"
+    },
+    {
+      "path": "backend/app/auth.py",
+      "sha256": "e2ac0bf5e37354e941bbc2a90f295a96aec0dd72458dfec5261c8e069e767037"
+    },
+    {
+      "path": "backend/app/database.py",
+      "sha256": "dede225ad8e2aab3eb15ca72b718e634d3be8864d6ae880e822e0a7530068731"
+    },
+    {
+      "path": "backend/app/main.py",
+      "sha256": "9716fdfeb0c1d5492dec4b8715b42ce81f7f8662393925e58d5e8c1391c03345"
+    },
+    {
+      "path": "backend/app/schemas.py",
+      "sha256": "1669402e6c2df8bb41753f1ffa6650921b8b4ccdd89397564c02131973485a5f"
+    }
+  ],
+  "coverage_remapping": "Only files present in copied production scope, paths remapped; inherited reports not rerun."
+}

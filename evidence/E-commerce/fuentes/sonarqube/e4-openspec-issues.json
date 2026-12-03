@@ -1,0 +1,1729 @@
+{
+  "issues": [
+    {
+      "key": "a88993b1-bca5-4adf-a40d-dbabedd721d4",
+      "rule": "python:S6903",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-openspec-20261109:backend/app/auth.py",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 23,
+      "hash": "647953a516400b5991bd385df80f1c13",
+      "textRange": {
+        "startLine": 23,
+        "endLine": 23,
+        "startOffset": 13,
+        "endOffset": 39
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Don't use `datetime.datetime.utcnow` to create this datetime object.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "datetime",
+        "pitfall"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "1ffbfdc7-8b3f-4b7f-bc79-90aa0bae12bf",
+      "rule": "python:S5886",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:backend/app/auth.py",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 33,
+      "hash": "449f1214372c5738fe3cd1ae063cb034",
+      "textRange": {
+        "startLine": 33,
+        "endLine": 33,
+        "startOffset": 19,
+        "endOffset": 23
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/auth.py",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 4,
+                "endOffset": 23
+              },
+              "msg": "Function definition.",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/auth.py",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 39,
+                "endOffset": 42
+              },
+              "msg": "Type hint.",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Return a value of type \"str\" instead of \"NoneType\" or update function \"verify_access_token\" type hint.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "typing"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "0d7cdc58-db66-4d9a-8f8b-c763ee705154",
+      "rule": "python:S5886",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:backend/app/auth.py",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 36,
+      "hash": "449f1214372c5738fe3cd1ae063cb034",
+      "textRange": {
+        "startLine": 36,
+        "endLine": 36,
+        "startOffset": 15,
+        "endOffset": 19
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/auth.py",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 4,
+                "endOffset": 23
+              },
+              "msg": "Function definition.",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/auth.py",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 39,
+                "endOffset": 42
+              },
+              "msg": "Type hint.",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Return a value of type \"str\" instead of \"NoneType\" or update function \"verify_access_token\" type hint.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "typing"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "332cc9d3-2417-4494-9e8f-74ff7825be8d",
+      "rule": "python:S3776",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 118,
+      "hash": "cfbb14cdad3181e4ff32932b74a36b68",
+      "textRange": {
+        "startLine": 118,
+        "endLine": 118,
+        "startOffset": 4,
+        "endOffset": 25
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 125,
+                "endLine": 125,
+                "startOffset": 4,
+                "endOffset": 9
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 127,
+                "endLine": 127,
+                "startOffset": 12,
+                "endOffset": 14
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 127,
+                "endLine": 127,
+                "startOffset": 34,
+                "endOffset": 36
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 151,
+                "endLine": 151,
+                "startOffset": 16,
+                "endOffset": 22
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 162,
+                "endLine": 162,
+                "startOffset": 20,
+                "endOffset": 26
+              },
+              "msg": "+4 (incl 3 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 185,
+                "endLine": 185,
+                "startOffset": 24,
+                "endOffset": 26
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 188,
+                "endLine": 188,
+                "startOffset": 28,
+                "endOffset": 30
+              },
+              "msg": "+4 (incl 3 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 193,
+                "endLine": 193,
+                "startOffset": 24,
+                "endOffset": 26
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 196,
+                "endLine": 196,
+                "startOffset": 28,
+                "endOffset": 30
+              },
+              "msg": "+4 (incl 3 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 199,
+                "endLine": 199,
+                "startOffset": 32,
+                "endOffset": 34
+              },
+              "msg": "+5 (incl 4 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 202,
+                "endLine": 202,
+                "startOffset": 36,
+                "endOffset": 42
+              },
+              "msg": "+6 (incl 5 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 216,
+                "endLine": 216,
+                "startOffset": 28,
+                "endOffset": 32
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 218,
+                "endLine": 218,
+                "startOffset": 24,
+                "endOffset": 28
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 234,
+                "endLine": 234,
+                "startOffset": 24,
+                "endOffset": 26
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 236,
+                "endLine": 236,
+                "startOffset": 20,
+                "endOffset": 26
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 245,
+                "endLine": 245,
+                "startOffset": 16,
+                "endOffset": 22
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 248,
+                "endLine": 248,
+                "startOffset": 20,
+                "endOffset": 22
+              },
+              "msg": "+4 (incl 3 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 251,
+                "endLine": 251,
+                "startOffset": 24,
+                "endOffset": 26
+              },
+              "msg": "+5 (incl 4 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 254,
+                "endLine": 254,
+                "startOffset": 24,
+                "endOffset": 28
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 258,
+                "endLine": 258,
+                "startOffset": 20,
+                "endOffset": 24
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 267,
+                "endLine": 267,
+                "startOffset": 8,
+                "endOffset": 14
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+              "textRange": {
+                "startLine": 272,
+                "endLine": 272,
+                "startOffset": 8,
+                "endOffset": 14
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 62 to the 15 allowed.",
+      "effort": "52min",
+      "debt": "52min",
+      "author": "",
+      "tags": [
+        "brain-overload"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "8dc699cc-ae3b-4434-932e-1e13ba77199b",
+      "rule": "python:S6903",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-openspec-20261109:backend/app/commerce/main.py",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 198,
+      "hash": "67fcd60bfbb78c48c22804aa0f61cfa4",
+      "textRange": {
+        "startLine": 198,
+        "endLine": 198,
+        "startOffset": 48,
+        "endOffset": 65
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Don't use `datetime.datetime.utcnow` to create this datetime object.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "datetime",
+        "pitfall"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "73542510-0b5a-473b-a176-8031b22ae1ab",
+      "rule": "python:S5886",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:backend/app/gateway/main.py",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 54,
+      "hash": "449f1214372c5738fe3cd1ae063cb034",
+      "textRange": {
+        "startLine": 54,
+        "endLine": 54,
+        "startOffset": 11,
+        "endOffset": 15
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/gateway/main.py",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 4,
+                "endOffset": 22
+              },
+              "msg": "Function definition.",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/gateway/main.py",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 44,
+                "endOffset": 47
+              },
+              "msg": "Type hint.",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Return a value of type \"str\" instead of \"NoneType\" or update function \"resolve_target_url\" type hint.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "typing"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "65600429-e683-4af3-9e1f-58130f059810",
+      "rule": "python:S3776",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 88,
+      "hash": "08f796de5d61c7ee29701bf3bf8e8455",
+      "textRange": {
+        "startLine": 88,
+        "endLine": 88,
+        "startOffset": 4,
+        "endOffset": 25
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 94,
+                "endLine": 94,
+                "startOffset": 4,
+                "endOffset": 9
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 97,
+                "endLine": 97,
+                "startOffset": 12,
+                "endOffset": 14
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 97,
+                "endLine": 97,
+                "startOffset": 34,
+                "endOffset": 36
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 110,
+                "endLine": 110,
+                "startOffset": 16,
+                "endOffset": 19
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 136,
+                "endLine": 136,
+                "startOffset": 20,
+                "endOffset": 26
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 138,
+                "endLine": 138,
+                "startOffset": 20,
+                "endOffset": 26
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 141,
+                "endLine": 141,
+                "startOffset": 12,
+                "endOffset": 18
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 149,
+                "endLine": 149,
+                "startOffset": 8,
+                "endOffset": 14
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:backend/app/reviews/main.py",
+              "textRange": {
+                "startLine": 154,
+                "endLine": 154,
+                "startOffset": 8,
+                "endOffset": 14
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed.",
+      "effort": "8min",
+      "debt": "8min",
+      "author": "",
+      "tags": [
+        "brain-overload"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "4a6b5cff-3cb7-45e5-8a10-537d31944314",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/components/ProductCard.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 63,
+      "hash": "f6296499628e6b20ae593fa1017733a3",
+      "textRange": {
+        "startLine": 63,
+        "endLine": 63,
+        "startOffset": 14,
+        "endOffset": 35
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "504d0c18-7c3f-4a59-9386-fafef4665972",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/components/ProductCard.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 65,
+      "hash": "349879c647cd9e057433da98cab5c3e8",
+      "textRange": {
+        "startLine": 65,
+        "endLine": 67,
+        "startOffset": 18,
+        "endOffset": 95
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "be064ceb-f265-491c-865f-2280b940221a",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/components/ProductCard.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 70,
+      "hash": "f6296499628e6b20ae593fa1017733a3",
+      "textRange": {
+        "startLine": 70,
+        "endLine": 70,
+        "startOffset": 14,
+        "endOffset": 35
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "0c810712-727f-40df-9ded-0f7d7aa351f6",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/components/ProductCard.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 72,
+      "hash": "349879c647cd9e057433da98cab5c3e8",
+      "textRange": {
+        "startLine": 72,
+        "endLine": 74,
+        "startOffset": 18,
+        "endOffset": 56
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "339769c2-24bc-4450-adfa-9c1fdcd1af73",
+      "rule": "typescript:S4325",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/main.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 6,
+      "hash": "2570677257326f571cbd8a13be574d04",
+      "textRange": {
+        "startLine": 6,
+        "endLine": 6,
+        "startOffset": 20,
+        "endOffset": 52
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "This assertion is unnecessary since it does not change the type of the expression.",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "redundant"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "31a211a8-fca4-45a3-96bd-cb03c47c6787",
+      "rule": "typescript:S2486",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/CatalogPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 21,
+      "hash": "9dcd66fc3d98a347c205c43e822e7ebd",
+      "textRange": {
+        "startLine": 21,
+        "endLine": 25,
+        "startOffset": 6,
+        "endOffset": 5
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Handle this exception or don't catch it at all.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "",
+      "tags": [
+        "cwe",
+        "error-handling",
+        "suspicious"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "55a682b8-6169-4ac2-8de1-32fb865b9497",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/LoginPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 90,
+      "hash": "d90c26198ff23a5c54f81269ceed5c01",
+      "textRange": {
+        "startLine": 90,
+        "endLine": 93,
+        "startOffset": 10,
+        "endOffset": 11
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b9e3fe97-ada8-47e2-af06-bef2a5ca9ee4",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/LoginPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 135,
+      "hash": "d90c26198ff23a5c54f81269ceed5c01",
+      "textRange": {
+        "startLine": 135,
+        "endLine": 138,
+        "startOffset": 10,
+        "endOffset": 11
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b7b4c1c4-ff6a-41cc-9d3e-45d16f4d2a28",
+      "rule": "typescript:S3776",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 28,
+      "hash": "9a1b3e106433b96a533988ad02fa9996",
+      "textRange": {
+        "startLine": 28,
+        "endLine": 28,
+        "startOffset": 46,
+        "endOffset": 48
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 189,
+                "endLine": 189,
+                "startOffset": 2,
+                "endOffset": 4
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 198,
+                "endLine": 198,
+                "startOffset": 2,
+                "endOffset": 4
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 254,
+                "endLine": 254,
+                "startOffset": 38,
+                "endOffset": 39
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 261,
+                "endLine": 261,
+                "startOffset": 60,
+                "endOffset": 61
+              },
+              "msg": "+2 (incl. 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 290,
+                "endLine": 290,
+                "startOffset": 18,
+                "endOffset": 19
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 292,
+                "endLine": 292,
+                "startOffset": 18,
+                "endOffset": 19
+              },
+              "msg": "+2 (incl. 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 296,
+                "endLine": 296,
+                "startOffset": 29,
+                "endOffset": 30
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 318,
+                "endLine": 318,
+                "startOffset": 26,
+                "endOffset": 27
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 322,
+                "endLine": 322,
+                "startOffset": 35,
+                "endOffset": 36
+              },
+              "msg": "+2 (incl. 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 372,
+                "endLine": 372,
+                "startOffset": 27,
+                "endOffset": 28
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 428,
+                "endLine": 428,
+                "startOffset": 30,
+                "endOffset": 31
+              },
+              "msg": "+2 (incl. 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+              "textRange": {
+                "startLine": 486,
+                "endLine": 486,
+                "startOffset": 28,
+                "endOffset": 29
+              },
+              "msg": "+2 (incl. 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 17 to the 15 allowed.",
+      "effort": "7min",
+      "debt": "7min",
+      "author": "",
+      "tags": [
+        "brain-overload"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "441327c0-f24f-4263-8df9-83513f9c5d7d",
+      "rule": "typescript:S6582",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 120,
+      "hash": "814dc2eef7ca3882985526f82e586e5e",
+      "textRange": {
+        "startLine": 120,
+        "endLine": 120,
+        "startOffset": 8,
+        "endOffset": 41
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "98bdae69-13d7-47a9-b038-29c2e4a62b9d",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 289,
+      "hash": "f6296499628e6b20ae593fa1017733a3",
+      "textRange": {
+        "startLine": 289,
+        "endLine": 289,
+        "startOffset": 16,
+        "endOffset": 37
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "56aef5cd-e7fe-46e3-93d1-d13550aef8d6",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 291,
+      "hash": "349879c647cd9e057433da98cab5c3e8",
+      "textRange": {
+        "startLine": 291,
+        "endLine": 293,
+        "startOffset": 20,
+        "endOffset": 97
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "fc45af0d-2b2f-4921-bd37-846a17524e4f",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 322,
+      "hash": "73387db6d67549d5e208a3698b701231",
+      "textRange": {
+        "startLine": 322,
+        "endLine": 365,
+        "startOffset": 14,
+        "endOffset": 11
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "ff1e5653-218b-4b0e-ace2-f8609b957634",
+      "rule": "typescript:S6853",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 379,
+      "hash": "38d9da1fcf28db6cf1dd114c371065f1",
+      "textRange": {
+        "startLine": 379,
+        "endLine": 379,
+        "startOffset": 17,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "1609657e-cc90-431f-aed3-a96112fd6028",
+      "rule": "typescript:S6853",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-openspec-20261109:frontend/src/pages/ProductDetailPage.tsx",
+      "project": "ecommerce-e4-openspec-20261109",
+      "line": 424,
+      "hash": "38d9da1fcf28db6cf1dd114c371065f1",
+      "textRange": {
+        "startLine": 424,
+        "endLine": 424,
+        "startOffset": 17,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:56:45-0500",
+      "updateDate": "2026-11-09T10:56:45-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    }
+  ],
+  "total": 22
+}

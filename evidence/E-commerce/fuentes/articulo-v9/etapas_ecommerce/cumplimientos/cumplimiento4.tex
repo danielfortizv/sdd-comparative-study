@@ -1,0 +1,87 @@
+\subsubsection{Etapa 4}
+
+\label{app:ec-audit-e4}
+
+OS: OpenSpec; SK: Spec Kit; TE: Tessl; KI: Kiro. BMAD: N/A, sin implementación en esta etapa. C: conforme por revisión de código; NC: no conforme o incompleto por un hallazgo identificado.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{xltabular}{\linewidth}{l c c c c }
+\caption{Matriz de revisión por requisito -- E-commerce E4}\label{tab:ec-audit-matrix-e4} \\
+\toprule
+\textbf{ID Req.} & \textbf{OS} & \textbf{SK} & \textbf{TE} & \textbf{KI} \\
+\midrule\endfirsthead
+\multicolumn{5}{c}{\small\itshape Viene de la página anterior} \\
+\toprule
+\textbf{ID Req.} & \textbf{OS} & \textbf{SK} & \textbf{TE} & \textbf{KI} \\
+\midrule\endhead
+\midrule
+\multicolumn{5}{r}{\small\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule\endlastfoot
+REQ-E4-01 & C & C & C & C \\
+REQ-E4-02 & C & C & C & C \\
+REQ-E4-03 & C & C & C & C \\
+REQ-E4-04 & NC & C & C & C \\
+REQ-E4-05 & C & C & C & C \\
+REQ-E4-06 & C & C & C & C \\
+REQ-E4-07 & C & C & C & C \\
+REQ-E4-08 & C & NC & C & C \\
+REQ-E4-09 & C & C & C & C \\
+REQ-E4-10 & C & C & C & NC \\
+REQ-E4-11 & NC & NC & NC & NC \\
+REQ-E4-12 & NC & NC & C & C \\
+REQ-E4-13 & C & C & C & C \\
+REQ-E4-14 & C & C & C & C \\
+REQ-E4-15 & C & C & C & C \\
+REQ-E4-16 & C & C & NC & C \\
+REQ-E4-17 & C & C & C & C \\
+REQ-E4-18 & C & C & C & C \\
+REQ-E4-19 & NC & C & C & C \\
+REQ-E4-20 & C & C & C & NC \\
+REQ-E4-21 & C & C & C & C \\
+REQ-E4-22 & C & C & C & C \\
+REQ-E4-23 & C & C & NC & C \\
+REQ-E4-24 & C & NC & C & NC \\
+REQ-E4-25 & C & C & C & C \\
+REQ-E4-26 & C & C & C & C \\
+\end{xltabular}
+\endgroup
+
+
+\paragraph{Fundamento de las decisiones NC.}
+
+\noindent\textbf{OpenSpec -- REQ-E4-04.} Hay tres procesos de negocio, pero commerce solo implementa catálogo/proyección; el checkout sigue resolviéndose en el frontend y no se asignó al servicio de comercio requerido por la semilla. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{OpenSpec/backend/app/commerce/main.py}, l.~1; \path{OpenSpec/frontend/src/pages/CheckoutPage.tsx}, l.~22\par\medskip
+
+\noindent\textbf{OpenSpec -- REQ-E4-11.} Se describe propagación eventual o un tiempo breve, pero no se documenta una cota máxima verificable para reseñas e imágenes. Los timeouts de polling de las pruebas no se presentan como contrato de consistencia de la aplicación. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{OpenSpec/openspec/changes/stage-4-microservices/design.md}, l.~1; \path{OpenSpec/README.md}, l.~1\par\medskip
+
+\noindent\textbf{OpenSpec -- REQ-E4-12.} El envelope contiene identidad, correlación, tipo, fecha y payload, pero carece de una versión de esquema o de un tipo versionado. Calificarlo como versioned en documentación no identifica la versión del contrato emitido. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{OpenSpec/backend/app/reviews/main.py}, l.~115\par\medskip
+
+\noindent\textbf{OpenSpec -- REQ-E4-19.} El publicador confirma y marca published sin mandatory=True ni garantizar un binding/cola desde el productor. Antes de la primera declaración del consumidor, el broker puede aceptar y descartar el evento no enrutable; deja de estar pendiente en la outbox. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{OpenSpec/backend/app/reviews/main.py}, l.~122; \path{OpenSpec/backend/app/reviews/main.py}, l.~133\par\medskip
+
+\noindent\textbf{Spec Kit -- REQ-E4-08.} La proyección y la invalidación existen, pero la caché sigue sin límite de entradas y acepta claves de reseñas de product\_id arbitrarios. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Spec Kit/backend/src/services/commerce/main.py}, l.~38; \path{Spec Kit/backend/src/services/commerce/main.py}, l.~200\par\medskip
+
+\noindent\textbf{Spec Kit -- REQ-E4-11.} Se describe propagación eventual o un tiempo breve, pero no se documenta una cota máxima verificable para reseñas e imágenes. Los timeouts de polling de las pruebas no se presentan como contrato de consistencia de la aplicación. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Spec Kit/specs/004-stage4-microservices/spec.md}, l.~1; \path{Spec Kit/README.md}, l.~1\par\medskip
+
+\noindent\textbf{Spec Kit -- REQ-E4-12.} El envelope contiene identidad, correlación, tipo, fecha y payload, pero carece de una versión de esquema o de un tipo versionado. Calificarlo como versioned en documentación no identifica la versión del contrato emitido. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Spec Kit/backend/src/services/reviews/main.py}, l.~206\par\medskip
+
+\noindent\textbf{Spec Kit -- REQ-E4-24.} CI usa ubuntu-latest e invoca Start-Services.ps1; ese script llama Start-Process con WindowStyle Hidden, parámetro no soportado en Linux. El pipeline entregado no es coherente con su lanzador Windows. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Spec Kit/.github/workflows/ci.yml}, l.~12; \path{Spec Kit/Start-Services.ps1}, l.~80\par\medskip
+
+\noindent\textbf{Tessl -- REQ-E4-11.} Se describe propagación eventual o un tiempo breve, pero no se documenta una cota máxima verificable para reseñas e imágenes. Los timeouts de polling de las pruebas no se presentan como contrato de consistencia de la aplicación. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Tessl/specs/technical_design.md}, l.~1; \path{Tessl/README.md}, l.~1\par\medskip
+
+\noindent\textbf{Tessl -- REQ-E4-16.} El consumidor deduplica por existencia de review\_id, no registra event\_id. Aprobar A, rechazar B y redeliverar A vuelve a insertar una reseña rechazada: el efecto duplicado no se absorbe tras otra decisión. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Tessl/backend/app/commerce.py}, l.~180; \path{Tessl/backend/app/commerce.py}, l.~203\par\medskip
+
+\noindent\textbf{Tessl -- REQ-E4-23.} El Compose conserva únicamente backend y frontend: no declara RabbitMQ, identidad, comercio, reseñas ni gateway como servicios separados. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Tessl/docker-compose.yml}, l.~3\par\medskip
+
+\noindent\textbf{Kiro -- REQ-E4-10.} GET /reviews/images/\{image\_id\} devuelve cualquier imagen registrada sin comprobar moderation\_state ni autenticar al lector; el gateway publica esa ruta. Conocer la URL permite leer una imagen pendiente o rechazada. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Kiro/services/reviews/app/main.py}, l.~219; \path{Kiro/services/reviews/app/db.py}, l.~155; \path{Kiro/services/gateway/app/main.py}, l.~205\par\medskip
+
+\noindent\textbf{Kiro -- REQ-E4-11.} Se describe propagación eventual o un tiempo breve, pero no se documenta una cota máxima verificable para reseñas e imágenes. Los timeouts de polling de las pruebas no se presentan como contrato de consistencia de la aplicación. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Kiro/README.md}, l.~1; \path{Kiro/README.md}, l.~1\par\medskip
+
+\noindent\textbf{Kiro -- REQ-E4-20.} El servicio de comercio y el gateway aceptan POST /checkout/confirm sin validar sesión o token ni reenviar identidad. La barrera visual del frontend no autentica esa operación HTTP interna. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Kiro/services/commerce/app/main.py}, l.~95; \path{Kiro/services/gateway/app/main.py}, l.~168\par\medskip
+
+\noindent\textbf{Kiro -- REQ-E4-24.} CI fija COVERAGE\_RCFILE=.coveragerc y después ejecuta rm -f .coverage*, que también borraría .coveragerc. Además, ese archivo no existe en la entrega examinada; coverage fallará al cargar la configuración explícita. Fuentes relativas a \path{Caso 3-Ecommerce/Etapa 4/}: \path{Kiro/.github/workflows/ci.yml}, l.~69; \path{Kiro/.github/workflows/ci.yml}, l.~72\par\medskip
+
+\paragraph{Extras introducidos en la etapa.}
+
+\noindent\textbf{OpenSpec -- Lanzadores de shell adicionales.} Se entregan start/stop para shell además del procedimiento PowerShell exigido.\par\medskip
+
+No se identificaron redundancias adicionales en esta revisión. El valor cero expresa ausencia de hallazgos clasificados dentro de este alcance, no una prueba exhaustiva de ausencia de código innecesario.

@@ -1,0 +1,2510 @@
+{
+  "issues": [
+    {
+      "key": "93a0e5ee-7134-485d-a893-c8f77f155655",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/state/JourneyState.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 65,
+      "hash": "9c55600a2f90165240c994b25bf9fc14",
+      "textRange": {
+        "startLine": 65,
+        "endLine": 65,
+        "startOffset": 32,
+        "endOffset": 69
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "c2695d9f-8f13-4f92-beea-3dffb3fc64f6",
+      "rule": "typescript:S2301",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/state/cart.ts",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 147,
+      "hash": "d63cac320dca14c24e143210860cb873",
+      "textRange": {
+        "startLine": 147,
+        "endLine": 147,
+        "startOffset": 9,
+        "endOffset": 20
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:frontend/src/state/cart.ts",
+              "textRange": {
+                "startLine": 142,
+                "endLine": 142,
+                "startOffset": 2,
+                "endOffset": 22
+              },
+              "msg": "Parameter \"isModerator\" was declared here",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Provide multiple methods instead of using \"isModerator\" to determine which action to take.",
+      "effort": "15min",
+      "debt": "15min",
+      "author": "",
+      "tags": [
+        "design",
+        "type-dependent"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "063cd251-d2f9-48a8-8d1e-29b964657fb6",
+      "rule": "typescript:S1871",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/state/reviews.ts",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 90,
+      "hash": "0a2edf119abd5d86a8bafe6e1dd9b4c5",
+      "textRange": {
+        "startLine": 90,
+        "endLine": 92,
+        "startOffset": 4,
+        "endOffset": 3
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:frontend/src/state/reviews.ts",
+              "textRange": {
+                "startLine": 81,
+                "endLine": 83,
+                "startOffset": 40,
+                "endOffset": 3
+              },
+              "msg": "Original",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "This branch's code block is the same as the block for the branch on line 81.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "",
+      "tags": [
+        "design",
+        "suspicious"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "d55e9c99-2ab4-42f6-a0ec-b9e5645bc42b",
+      "rule": "typescript:S2486",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 172,
+      "hash": "161b8313784081f5965c2da97df48970",
+      "textRange": {
+        "startLine": 172,
+        "endLine": 176,
+        "startOffset": 6,
+        "endOffset": 5
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Handle this exception or don't catch it at all.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "",
+      "tags": [
+        "cwe",
+        "error-handling",
+        "suspicious"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "3f179dbe-27df-4fd5-84d9-37632c712701",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 205,
+      "hash": "347088910111b0bc942d9a522a1ba2a7",
+      "textRange": {
+        "startLine": 205,
+        "endLine": 205,
+        "startOffset": 6,
+        "endOffset": 74
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "15defedd-56ca-462e-97ec-e34c78a5b874",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 228,
+      "hash": "54ed08c217168ba4a05568d4a5b3643e",
+      "textRange": {
+        "startLine": 228,
+        "endLine": 228,
+        "startOffset": 18,
+        "endOffset": 40
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "523b30e2-473a-4bfd-863e-233decf0a29c",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 245,
+      "hash": "54ed08c217168ba4a05568d4a5b3643e",
+      "textRange": {
+        "startLine": 245,
+        "endLine": 245,
+        "startOffset": 18,
+        "endOffset": 40
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "1a10ced3-48d1-45e1-93cb-c618a915554d",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 270,
+      "hash": "d6a4ef4a78a5f1097b432743c2735b3d",
+      "textRange": {
+        "startLine": 270,
+        "endLine": 270,
+        "startOffset": 14,
+        "endOffset": 81
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "8f702b1b-c005-4f6a-b15d-ad83ab7b852d",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 289,
+      "hash": "38ecb3c9a013a21c46f0dac3611d55a9",
+      "textRange": {
+        "startLine": 289,
+        "endLine": 289,
+        "startOffset": 18,
+        "endOffset": 38
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "5aa211c8-68c3-499f-8300-9c27f3e8e87a",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 306,
+      "hash": "38ecb3c9a013a21c46f0dac3611d55a9",
+      "textRange": {
+        "startLine": 306,
+        "endLine": 306,
+        "startOffset": 18,
+        "endOffset": 38
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "fa96ff3a-3a60-4ff6-be6b-f8adb25af5bc",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/AuthView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 331,
+      "hash": "f2177414a997075ea8688512b0ed9936",
+      "textRange": {
+        "startLine": 331,
+        "endLine": 331,
+        "startOffset": 14,
+        "endOffset": 79
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "bfdf8d99-22d3-4f63-abaf-19740aa9da83",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CartView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 66,
+      "hash": "082bd2af620e81b06ee4bab60591a3d0",
+      "textRange": {
+        "startLine": 66,
+        "endLine": 66,
+        "startOffset": 6,
+        "endOffset": 74
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "aadcd550-9146-4bcb-bb54-5a897cecde7c",
+      "rule": "typescript:S2301",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CatalogView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 32,
+      "hash": "9a9b8f5467da734404a66c1aa0f01e35",
+      "textRange": {
+        "startLine": 32,
+        "endLine": 32,
+        "startOffset": 9,
+        "endOffset": 18
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CatalogView.tsx",
+              "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 27,
+                "endOffset": 45
+              },
+              "msg": "Parameter \"available\" was declared here",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Provide multiple methods instead of using \"available\" to determine which action to take.",
+      "effort": "15min",
+      "debt": "15min",
+      "author": "",
+      "tags": [
+        "design",
+        "type-dependent"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "4a21f468-f41b-40e9-97f4-c0a87e9a4758",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CatalogView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 36,
+      "hash": "ea670059c0f527d012b3e002d7868432",
+      "textRange": {
+        "startLine": 36,
+        "endLine": 42,
+        "startOffset": 21,
+        "endOffset": 1
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "f782d1a3-4f72-4aff-ad58-5d9c70ad3073",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CatalogView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 133,
+      "hash": "7239cbe52b47e8c31ef81fa63044c203",
+      "textRange": {
+        "startLine": 133,
+        "endLine": 133,
+        "startOffset": 8,
+        "endOffset": 55
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "d0f672ef-38c3-482a-9e64-51ee310e7233",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CatalogView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 145,
+      "hash": "2f33aad3c82a52821d68d6a3bcd48ce9",
+      "textRange": {
+        "startLine": 145,
+        "endLine": 145,
+        "startOffset": 8,
+        "endOffset": 59
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "5874e399-8990-43f5-b18b-ed28e9524430",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CheckoutView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 95,
+      "hash": "c6cb557942a8c3e4e07671997a7287ca",
+      "textRange": {
+        "startLine": 95,
+        "endLine": 95,
+        "startOffset": 8,
+        "endOffset": 82
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "20632859-7681-4875-a902-1b045bd0557f",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/CheckoutView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 201,
+      "hash": "146dbdd5219ee316f04502c175ef5c03",
+      "textRange": {
+        "startLine": 201,
+        "endLine": 201,
+        "startOffset": 16,
+        "endOffset": 83
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b89a1b79-6f4e-4818-8312-1adb00bfca30",
+      "rule": "typescript:S3735",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ModerationView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 39,
+      "hash": "14bc79a16a4ba0fe93224560bb579cb0",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 6,
+        "endOffset": 10
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this use of the \"void\" operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "ec70f015-aa86-4a69-933d-a0f19a4e81b6",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ModerationView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 81,
+      "hash": "0f61b130ee0c105cc2af54e768352439",
+      "textRange": {
+        "startLine": 81,
+        "endLine": 81,
+        "startOffset": 6,
+        "endOffset": 80
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "286a43f7-d158-4a17-8c01-ee3f400fbfd7",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ModerationView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 86,
+      "hash": "213708911c487da2eba523304c3e6526",
+      "textRange": {
+        "startLine": 86,
+        "endLine": 86,
+        "startOffset": 8,
+        "endOffset": 58
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b1989088-8636-4628-851a-19c80e7030e1",
+      "rule": "typescript:S6851",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ModerationView.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 116,
+      "hash": "0103d961252091e48c5f05d6396f6d1d",
+      "textRange": {
+        "startLine": 116,
+        "endLine": 119,
+        "startOffset": 22,
+        "endOffset": 24
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "76fa4d67-50d9-4fc1-8059-06ffc26d72a2",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 20,
+      "hash": "1cfaa2baa39b3921c18d8309534a68e1",
+      "textRange": {
+        "startLine": 20,
+        "endLine": 20,
+        "startOffset": 21,
+        "endOffset": 51
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "4a2f64ab-0590-4ef8-90bd-9dd289dd0fda",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 31,
+      "hash": "57afc5eb8aec62a067932263407c2f1a",
+      "textRange": {
+        "startLine": 31,
+        "endLine": 31,
+        "startOffset": 20,
+        "endOffset": 50
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "495fd0c6-39f1-44ea-acd1-b91df5d142dd",
+      "rule": "typescript:S6851",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 48,
+      "hash": "0103d961252091e48c5f05d6396f6d1d",
+      "textRange": {
+        "startLine": 48,
+        "endLine": 52,
+        "startOffset": 14,
+        "endOffset": 16
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "abc15760-3ff4-4c4b-902c-75fb6a3fc0df",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 61,
+      "hash": "9a1e83926ef38d936aa2e9be1e1b4602",
+      "textRange": {
+        "startLine": 61,
+        "endLine": 61,
+        "startOffset": 31,
+        "endOffset": 67
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "e88b5257-ca89-417d-aa6a-2fe0b3bb24aa",
+      "rule": "typescript:S3735",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 79,
+      "hash": "14bc79a16a4ba0fe93224560bb579cb0",
+      "textRange": {
+        "startLine": 79,
+        "endLine": 79,
+        "startOffset": 4,
+        "endOffset": 8
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this use of the \"void\" operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "e8c69b2e-7ea3-4e70-beda-e1c8161a5aac",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 90,
+      "hash": "f5293ebd591a3310744ac107414a4ff5",
+      "textRange": {
+        "startLine": 90,
+        "endLine": 90,
+        "startOffset": 8,
+        "endOffset": 55
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "0e6dec98-0711-41ff-b7b8-42e1d85922af",
+      "rule": "typescript:S3735",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ProductReviews.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 129,
+      "hash": "05370da433c1700149497ced9f389d6d",
+      "textRange": {
+        "startLine": 129,
+        "endLine": 129,
+        "startOffset": 63,
+        "endOffset": 67
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this use of the \"void\" operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "confusing"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "e2631df0-d325-473d-b667-54ebf87002d2",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ReviewForm.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 38,
+      "hash": "ebc2bf8bcd66a042c0b96a637ab33fdd",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 44,
+        "startOffset": 27,
+        "endOffset": 1
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "type-dependent",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "9ae01476-17e8-430f-9fdc-eff5eb8eb9b3",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ReviewForm.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 142,
+      "hash": "aed854b0ccc31bbdf5de564de61c3cba",
+      "textRange": {
+        "startLine": 142,
+        "endLine": 142,
+        "startOffset": 6,
+        "endOffset": 75
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "0e4b5f52-9205-4ef4-a1cc-8ceeec78fd68",
+      "rule": "typescript:S7735",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ReviewForm.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 195,
+      "hash": "a01ed3c7824d3421d650ffd4583bf606",
+      "textRange": {
+        "startLine": 195,
+        "endLine": 195,
+        "startOffset": 28,
+        "endOffset": 42
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected negated condition.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "readability"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": true,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "2612524a-13b9-4ea0-b452-222b694eecde",
+      "rule": "typescript:S6819",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:frontend/src/views/ReviewForm.tsx",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 233,
+      "hash": "bf9c32a10c4d9348ad86cd5c9769c313",
+      "textRange": {
+        "startLine": 233,
+        "endLine": 233,
+        "startOffset": 8,
+        "endOffset": 73
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use <output> instead of the \"status\" role to ensure accessibility across all devices.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "7e89e3ae-d89c-4014-9d22-0584b48284ef",
+      "rule": "python:S5713",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:services/contracts/build/lib/contracts/tokens.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "hash": "afc0ff673646dd0a8ebfed365a83726a",
+      "textRange": {
+        "startLine": 92,
+        "endLine": 92,
+        "startOffset": 24,
+        "endOffset": 42
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/contracts/build/lib/contracts/tokens.py",
+              "textRange": {
+                "startLine": 92,
+                "endLine": 92,
+                "startOffset": 12,
+                "endOffset": 22
+              },
+              "msg": "Parent class.",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Remove this redundant Exception class; it derives from another which is already caught.",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "",
+      "tags": [
+        "error-handling",
+        "bad-practice",
+        "unused"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T11:02:19-0500",
+      "closeDate": "2026-11-09T11:02:19-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "f6b35536-0971-4131-9729-a121526f4073",
+      "rule": "python:S5713",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:services/contracts/tokens.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 92,
+      "hash": "afc0ff673646dd0a8ebfed365a83726a",
+      "textRange": {
+        "startLine": 92,
+        "endLine": 92,
+        "startOffset": 24,
+        "endOffset": 42
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/contracts/tokens.py",
+              "textRange": {
+                "startLine": 92,
+                "endLine": 92,
+                "startOffset": 12,
+                "endOffset": 22
+              },
+              "msg": "Parent class.",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Remove this redundant Exception class; it derives from another which is already caught.",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "",
+      "tags": [
+        "error-handling",
+        "bad-practice",
+        "unused"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "f458b5cb-8b0d-4110-a82c-66555b518e3e",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 83,
+      "hash": "cfa59727232346b7be7a254072977cae",
+      "textRange": {
+        "startLine": 83,
+        "endLine": 83,
+        "startOffset": 37,
+        "endOffset": 55
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+              "textRange": {
+                "startLine": 95,
+                "endLine": 95,
+                "startOffset": 37,
+                "endOffset": 55
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+              "textRange": {
+                "startLine": 152,
+                "endLine": 152,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+              "textRange": {
+                "startLine": 156,
+                "endLine": 156,
+                "startOffset": 19,
+                "endOffset": 37
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+              "textRange": {
+                "startLine": 174,
+                "endLine": 174,
+                "startOffset": 37,
+                "endOffset": 55
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+              "textRange": {
+                "startLine": 199,
+                "endLine": 199,
+                "startOffset": 37,
+                "endOffset": 55
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/gateway/app/main.py",
+              "textRange": {
+                "startLine": 258,
+                "endLine": 258,
+                "startOffset": 60,
+                "endOffset": 78
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"application/json\" 7 times.",
+      "effort": "14min",
+      "debt": "14min",
+      "author": "",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "809c6f30-6021-453f-834b-c228fc8c66eb",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-kiro-20261109:services/reviews/app/db.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 133,
+      "hash": "fec88f1d8712790efd7cc500b4688999",
+      "textRange": {
+        "startLine": 133,
+        "endLine": 133,
+        "startOffset": 16,
+        "endOffset": 52
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/db.py",
+              "textRange": {
+                "startLine": 181,
+                "endLine": 181,
+                "startOffset": 16,
+                "endOffset": 52
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/db.py",
+              "textRange": {
+                "startLine": 197,
+                "endLine": 197,
+                "startOffset": 16,
+                "endOffset": 52
+              },
+              "msg": "Duplication",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"SELECT * FROM reviews WHERE id = ?\" 3 times.",
+      "effort": "6min",
+      "debt": "6min",
+      "author": "",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "9949c046-5bdd-433a-b5fa-e719c4f5d9ed",
+      "rule": "python:S5713",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:services/reviews/app/images.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 52,
+      "hash": "dbac329637af33c4cb413092f047461a",
+      "textRange": {
+        "startLine": 52,
+        "endLine": 52,
+        "startOffset": 16,
+        "endOffset": 30
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/images.py",
+              "textRange": {
+                "startLine": 52,
+                "endLine": 52,
+                "startOffset": 32,
+                "endOffset": 42
+              },
+              "msg": "Parent class.",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Remove this redundant Exception class; it derives from another which is already caught.",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "",
+      "tags": [
+        "error-handling",
+        "bad-practice",
+        "unused"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "b1d534a5-33b0-45b8-aad8-ccafd01a96c7",
+      "rule": "python:S117",
+      "severity": "MINOR",
+      "component": "ecommerce-e4-kiro-20261109:services/reviews/app/main.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 251,
+      "hash": "460e74578af0d1f45d6c2f0f393fca99",
+      "textRange": {
+        "startLine": 251,
+        "endLine": 251,
+        "startOffset": 4,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Rename this parameter \"productId\" to match the regular expression ^[_a-z][a-z0-9_]*$.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "",
+      "tags": [
+        "convention"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "IDENTIFIABLE",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "753c0467-c7e5-4bc9-8c23-ec7ff1ac82fc",
+      "rule": "python:S3776",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 58,
+      "hash": "8c4576aa8ac49832b81e6f88ce38dd01",
+      "textRange": {
+        "startLine": 58,
+        "endLine": 58,
+        "startOffset": 8,
+        "endOffset": 12
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+              "textRange": {
+                "startLine": 60,
+                "endLine": 60,
+                "startOffset": 8,
+                "endOffset": 13
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+              "textRange": {
+                "startLine": 73,
+                "endLine": 73,
+                "startOffset": 16,
+                "endOffset": 21
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+              "textRange": {
+                "startLine": 76,
+                "endLine": 76,
+                "startOffset": 20,
+                "endOffset": 22
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+              "textRange": {
+                "startLine": 78,
+                "endLine": 78,
+                "startOffset": 12,
+                "endOffset": 18
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+              "textRange": {
+                "startLine": 79,
+                "endLine": 79,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+              "textRange": {
+                "startLine": 85,
+                "endLine": 85,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/relay.py",
+              "textRange": {
+                "startLine": 88,
+                "endLine": 88,
+                "startOffset": 20,
+                "endOffset": 26
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.",
+      "effort": "6min",
+      "debt": "6min",
+      "author": "",
+      "tags": [
+        "brain-overload"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "de313a79-e582-4a27-8128-08fe4842198d",
+      "rule": "python:S3776",
+      "severity": "CRITICAL",
+      "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 71,
+      "hash": "9f04acd593b92590b5dee304c3c86730",
+      "textRange": {
+        "startLine": 71,
+        "endLine": 71,
+        "startOffset": 4,
+        "endOffset": 13
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 73,
+                "endLine": 73,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 73,
+                "endLine": 73,
+                "startOffset": 35,
+                "endOffset": 37
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 75,
+                "endLine": 75,
+                "startOffset": 4,
+                "endOffset": 8
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 75,
+                "endLine": 75,
+                "startOffset": 29,
+                "endOffset": 31
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 78,
+                "endLine": 78,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 78,
+                "endLine": 78,
+                "startOffset": 33,
+                "endOffset": 35
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 80,
+                "endLine": 80,
+                "startOffset": 4,
+                "endOffset": 8
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 83,
+                "endLine": 83,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 84,
+                "endLine": 84,
+                "startOffset": 8,
+                "endOffset": 10
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 84,
+                "endLine": 84,
+                "startOffset": 38,
+                "endOffset": 40
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 87,
+                "endLine": 87,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 89,
+                "endLine": 89,
+                "startOffset": 4,
+                "endOffset": 8
+              },
+              "msg": "+1",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 90,
+                "endLine": 90,
+                "startOffset": 8,
+                "endOffset": 11
+              },
+              "msg": "+2 (incl 1 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 93,
+                "endLine": 93,
+                "startOffset": 12,
+                "endOffset": 18
+              },
+              "msg": "+3 (incl 2 for nesting)",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed.",
+      "effort": "8min",
+      "debt": "8min",
+      "author": "",
+      "tags": [
+        "brain-overload"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "561723d6-167f-41b5-9f81-69b1142f2ee6",
+      "rule": "python:S1871",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 76,
+      "hash": "07fa2bc97b6d472ab31860d36a039030",
+      "textRange": {
+        "startLine": 76,
+        "endLine": 76,
+        "startOffset": 8,
+        "endOffset": 34
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 74,
+                "endLine": 74,
+                "startOffset": 8,
+                "endOffset": 34
+              },
+              "msg": "Original",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Either merge this branch with the identical one on line \"74\" or change one of the implementations.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "",
+      "tags": [
+        "design",
+        "suspicious"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "d33800d5-ebd9-46b4-8495-d4494bc9c668",
+      "rule": "python:S1871",
+      "severity": "MAJOR",
+      "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+      "project": "ecommerce-e4-kiro-20261109",
+      "line": 81,
+      "hash": "21ecc1f2fe2313104d6637b2d33bbd73",
+      "textRange": {
+        "startLine": 81,
+        "endLine": 81,
+        "startOffset": 8,
+        "endOffset": 32
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "ecommerce-e4-kiro-20261109:services/reviews/app/service.py",
+              "textRange": {
+                "startLine": 79,
+                "endLine": 79,
+                "startOffset": 8,
+                "endOffset": 32
+              },
+              "msg": "Original",
+              "msgFormattings": []
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Either merge this branch with the identical one on line \"79\" or change one of the implementations.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "",
+      "tags": [
+        "design",
+        "suspicious"
+      ],
+      "creationDate": "2026-11-09T10:58:34-0500",
+      "updateDate": "2026-11-09T10:58:34-0500",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    }
+  ],
+  "total": 43
+}

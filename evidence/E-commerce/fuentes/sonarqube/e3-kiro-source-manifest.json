@@ -1,0 +1,181 @@
+{
+  "stage": 3,
+  "tool": "Kiro",
+  "date": "2026-11-09T15:55:58.285727+00:00",
+  "scope": "active production roots; tests/configs/retained obsolete monoliths excluded; original source not modified",
+  "roots": [
+    "frontend/src",
+    "backend/app"
+  ],
+  "files": [
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "d3926a47b7df50956f15025641d9d1b1bc04e0060ae0622768251f08d4a9b19a"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "cdc77b81c4c8de8728bad0dc60113a0543fef5ed114f5a207a6069c8d1db6d5a"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "sha256": "99522e2ed7c03dd8b9a245ca384cbccb3ea5235a2cdb9cffcd52dc6c3d026744"
+    },
+    {
+      "path": "frontend/src/types.ts",
+      "sha256": "bee98732ae34b1c52a928a6beb1521ae9fbebf13cce03c1eb88247dfbe9f3a25"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "path": "frontend/src/api/client.ts",
+      "sha256": "ef3275f42aeff736630f96d556438d895324481854cf00e0a9d0ecf5c926f163"
+    },
+    {
+      "path": "frontend/src/state/cart.ts",
+      "sha256": "0cd03aaba70e9e77bf01ea9047004ceaed6e0bc97615d492b62e242e599b9fff"
+    },
+    {
+      "path": "frontend/src/state/JourneyState.tsx",
+      "sha256": "fe7d564b9f57cef47cf29dd2e677a03c50dddae995e36d5697cf4c4a5f075847"
+    },
+    {
+      "path": "frontend/src/state/reviews.ts",
+      "sha256": "b99b9f713fac12afe0c0a3483f9bae6adbde0e8f1189d07d7ec80de0e620d58f"
+    },
+    {
+      "path": "frontend/src/views/AuthView.tsx",
+      "sha256": "3cdf30d02745410ad9e8d28ce0088c06ffb2e61076ebc65f00e2c6fb86f5a5f6"
+    },
+    {
+      "path": "frontend/src/views/CartView.tsx",
+      "sha256": "2156aaedb630cc4d9f8b7087e3a36c1c6521068450c420c648a1bc1ca9a8a388"
+    },
+    {
+      "path": "frontend/src/views/CatalogView.tsx",
+      "sha256": "f92e95bbaa2ba8a065803a48a4f8c7ffee25dc2d394b61c99f8a368d6a4a6ff2"
+    },
+    {
+      "path": "frontend/src/views/CheckoutView.tsx",
+      "sha256": "45d064c16debbac94a29b75c02e81f05dbc4d5e784b18c0cd4b1d7b029324cf2"
+    },
+    {
+      "path": "frontend/src/views/ModerationView.tsx",
+      "sha256": "345ebaeb40095dd592be95d89c52cf8fff093fd27ceb50e0fccc0cf16649176d"
+    },
+    {
+      "path": "frontend/src/views/ProductReviews.tsx",
+      "sha256": "b1683058c88d24792f6945ecdde4d369bfad7a839efe1b44f6f52d156bdc82c6"
+    },
+    {
+      "path": "frontend/src/views/ReviewForm.tsx",
+      "sha256": "4a889fa0d58670568f912d9f95b3aabfa0aafd1d3229e7005947fee5ed19e09f"
+    },
+    {
+      "path": "backend/app/main.py",
+      "sha256": "48007c0f6143214b306639b0f9bf87260e82e7473bb3095c09654b19225a1112"
+    },
+    {
+      "path": "backend/app/__init__.py",
+      "sha256": "34eee87d8aecb0dc695ae60c4bceed090c5fa4ba9c41935c2dcd526d8171394f"
+    },
+    {
+      "path": "backend/app/api/auth_register.py",
+      "sha256": "3aa988866be4281e87f314942a99c1489e35322ca602965d158ae0461a82e1f9"
+    },
+    {
+      "path": "backend/app/api/auth_signin.py",
+      "sha256": "10d6ad4922badfc17a3a3ad61ecf81f4d47d0d4b50745517599b39660cae4070"
+    },
+    {
+      "path": "backend/app/api/cache_middleware.py",
+      "sha256": "f37c0572d61ca457e38860e84789bb80af4e25337d61511894ccf98c7e08d59a"
+    },
+    {
+      "path": "backend/app/api/catalog.py",
+      "sha256": "9de293ae7f040dfa073f88d1521662cec88aa3e2da037681ac0716334eeb9cb5"
+    },
+    {
+      "path": "backend/app/api/checkout.py",
+      "sha256": "912fce94a3875ab6036c1b15c3594d82b3b55fe9490f4f1470e6e0fe2c7b26bc"
+    },
+    {
+      "path": "backend/app/api/moderation.py",
+      "sha256": "f0c792d437ba3854e4a145d2dbaa13c4eedb940c8bdc03fa9cfaf82697508161"
+    },
+    {
+      "path": "backend/app/api/reviews.py",
+      "sha256": "fd88919da5b27a76e242f9331b48e17c1da91279e93ec1b9b2450ba766964c12"
+    },
+    {
+      "path": "backend/app/api/__init__.py",
+      "sha256": "335a213d588a0a0dcd4903a8099c79d2a6d694e5c2624b566878fe2dc9ccf120"
+    },
+    {
+      "path": "backend/app/models/checkout.py",
+      "sha256": "b5ed75edc0774d1a8a5d3e100ece37b1feb9a40c7d9c993d8d12e46c599d17eb"
+    },
+    {
+      "path": "backend/app/models/customer.py",
+      "sha256": "faa1544fc9abe9122377fad8dacf7d27cc54c38413e3911b59a1194148b00b7b"
+    },
+    {
+      "path": "backend/app/models/product.py",
+      "sha256": "a82ec18668629d6f30a5e5984d0fe59df657cb36110741d1778951cc00d33953"
+    },
+    {
+      "path": "backend/app/models/review.py",
+      "sha256": "b72b98f2f101bf5acbd9b8edb6fcb02f1207d0a2757f4de4035bebc8a3b906c1"
+    },
+    {
+      "path": "backend/app/models/session.py",
+      "sha256": "29eea4b9dca12e45c8d2fb3bd7f6624e4627a4356acf3d7cad4e78e8ee8a01ea"
+    },
+    {
+      "path": "backend/app/models/__init__.py",
+      "sha256": "81d8e22ba39d1703a6cfc801e86f6569c6c971e50ecbd8d882965eccd425a0f2"
+    },
+    {
+      "path": "backend/app/services/catalog_service.py",
+      "sha256": "790ffeb15015a7975375b07107a1238845b4f42a98fac241fd5e7b7631da07a2"
+    },
+    {
+      "path": "backend/app/services/checkout_service.py",
+      "sha256": "7e4c77a7b27c35afdb4ee130009d08fe1c517401a6e747ed65f0bdc06ca5a7c5"
+    },
+    {
+      "path": "backend/app/services/moderator_seed.py",
+      "sha256": "552f28d4c896b43a26a349dde3a45e383ef5e6a39777d7f725351ecd2a2a0127"
+    },
+    {
+      "path": "backend/app/services/password.py",
+      "sha256": "d41ae136fef217cba1aa777ca9a21f2451a6178d46672036bcdaf72eea8e9644"
+    },
+    {
+      "path": "backend/app/services/password_verify.py",
+      "sha256": "3fda46660280856ad36b4c69dbe3b7ca2dc7af24ef030abc2b2908395a1bdbc1"
+    },
+    {
+      "path": "backend/app/services/registration_service.py",
+      "sha256": "0cdc3ebdb64744d2749191b2a0717cde930044b8f34fc73e869e6f643d97b5d3"
+    },
+    {
+      "path": "backend/app/services/response_cache.py",
+      "sha256": "1a0f0c4d66871da187e8f1c27274d66b4eb1636351bc7f6f7c2590ae568d207c"
+    },
+    {
+      "path": "backend/app/services/review_service.py",
+      "sha256": "0b232a175efaca883504f9be19acaf8e8d04b639965f9bd5e8c1fac7a2ca331a"
+    },
+    {
+      "path": "backend/app/services/signin_service.py",
+      "sha256": "28e915495170f70793c6304100abf13343d8a1a54b55d234e8c5ea4491946c46"
+    },
+    {
+      "path": "backend/app/services/__init__.py",
+      "sha256": "3913494777efffee6fe31ff738de74483f2c1f365f30597e9bd0ccca806927ee"
+    }
+  ],
+  "coverage_remapping": "Only files present in copied production scope, paths remapped; inherited reports not rerun."
+}

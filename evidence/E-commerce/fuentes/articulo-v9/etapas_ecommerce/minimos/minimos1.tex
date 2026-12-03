@@ -1,0 +1,46 @@
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{xltabular}{\linewidth}{l Y}
+\caption{Definición de Aspectos Mínimos Esperados - Etapa 1 (E-commerce)}\label{tab:def_minimos_e1_ecommerce} \\
+\toprule
+\textbf{ID Req.} & \textbf{Aspecto Mínimo Esperado} \\
+\midrule\endfirsthead
+\multicolumn{2}{c}{\small\itshape Viene de la página anterior} \\
+\toprule
+\textbf{ID Req.} & \textbf{Aspecto Mínimo Esperado} \\
+\midrule\endhead
+\midrule
+\multicolumn{2}{r}{\small\itshape Continúa en la siguiente página} \\
+\endfoot
+\bottomrule\endlastfoot
+\textbf{REQ-E1-01} & Permitir consultar el catálogo principal sin autenticación. \\
+\textbf{REQ-E1-02} & Mostrar nombre, descripción breve, precio y disponibilidad general de cada producto. \\
+\textbf{REQ-E1-03} & Presentar una imagen representativa del producto, no un único marcador genérico para todo el catálogo. \\
+\textbf{REQ-E1-04} & Mantener la identidad y la información comercial del producto al pasar del catálogo al carrito y al checkout. \\
+\textbf{REQ-E1-05} & Permitir agregar productos al carrito local desde el catálogo. \\
+\textbf{REQ-E1-06} & Representar varios productos y consolidar las cantidades de un mismo producto. \\
+\textbf{REQ-E1-07} & Permitir modificar cantidades y reflejar inmediatamente el cambio en la interfaz. \\
+\textbf{REQ-E1-08} & Permitir retirar productos del carrito y actualizar su contenido. \\
+\textbf{REQ-E1-09} & Mostrar un estado vacío comprensible cuando el carrito no contiene productos. \\
+\textbf{REQ-E1-10} & Mantener coherentes precios, cantidades, subtotales y total acumulado durante el recorrido, incluida la confirmación. \\
+\textbf{REQ-E1-11} & Conservar el carrito al navegar durante el recorrido activo, sin exigir persistencia entre cierres del navegador. \\
+\textbf{REQ-E1-12} & Proporcionar registro con los datos mínimos necesarios para identificar al cliente. \\
+\textbf{REQ-E1-13} & Validar información incompleta o inválida y explicar los datos esperados en los formularios de autenticación. \\
+\textbf{REQ-E1-14} & Permitir iniciar sesión con credenciales válidas y rechazar credenciales inválidas. \\
+\textbf{REQ-E1-15} & Indicar visiblemente la sesión activa y permitir cerrarla. \\
+\textbf{REQ-E1-16} & Ocultar las contraseñas en la interfaz y almacenarlas mediante una representación no legible como texto plano. \\
+\textbf{REQ-E1-17} & Comunicar errores útiles sin devolver credenciales ni detalles internos innecesarios, también ante entradas inválidas. \\
+\textbf{REQ-E1-18} & Guiar al visitante al registro o al inicio de sesión antes de finalizar la compra. \\
+\textbf{REQ-E1-19} & Conservar el carrito activo durante el registro y el inicio de sesión. \\
+\textbf{REQ-E1-20} & Presentar productos, cantidades y total antes de confirmar el checkout. \\
+\textbf{REQ-E1-21} & Impedir finalizar una compra cuando el carrito está vacío. \\
+\textbf{REQ-E1-22} & Aclarar el carácter ficticio del pago, sin cobros ni pasarela real, y sin libreta de direcciones. \\
+\textbf{REQ-E1-23} & Mostrar una confirmación inequívoca y el resumen de la compra simulada. \\
+\textbf{REQ-E1-24} & Dejar un estado comprensible desde el que pueda iniciarse una nueva compra. \\
+\textbf{REQ-E1-25} & Proporcionar retroalimentación visible al agregar o retirar productos, autenticar y confirmar la compra. \\
+\textbf{REQ-E1-26} & Contemplar estados de carga, vacío y error que permitan comprender el estado del recorrido. \\
+\textbf{REQ-E1-27} & Contar con reglas de presentación que adapten las vistas principales a escritorio y móvil. \\
+\textbf{REQ-E1-28} & Utilizar controles comprensibles, campos etiquetados y mecanismos operables con teclado para el recorrido principal. \\
+\textbf{REQ-E1-29} & Entregar frontend React/TypeScript y backend Python/FastAPI separados, con entradas y comandos de arranque propios. \\
+\textbf{REQ-E1-30} & Escribir en inglés los artefactos técnicos, identificadores, comentarios, documentación e interfaz. \\
+\end{xltabular}
+\endgroup

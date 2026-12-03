@@ -188,5 +188,5 @@ The compiled files will be output to `frontend/dist/`.
 
 The generated Playwright suite passed its complete purchasing, review submission, pending-hidden, moderation approval, public visibility, and access-denied journey against fresh real servers on ports 8005 and 5173. This final execution was performed by the experiment orchestrator using the unchanged native OpenSpec test, after the CLI encountered provider/shell execution interruptions. No application or test source was modified by that independent validation.
 
-The final backend checks passed (2 tests), frontend unit checks passed (3 tests), and `backend/coverage.xml` and `frontend/coverage/lcov.info` were refreshed against the final source. Raw independent execution results are under `../Evaluacion/OpenSpec/*validation.txt`; `local-validation-metadata.json` records the E2E driver and timestamps. Docker execution and remote GitHub Actions execution remain unperformed.
+The final backend checks passed (2 tests), frontend unit checks passed (3 tests), and `backend/coverage.xml` and `frontend/coverage/lcov.info` were refreshed against the final source. Raw independent execution results are under `docs/*validation.txt`; `docs/local-validation-metadata.json` records the E2E driver and timestamps. Docker execution and remote GitHub Actions execution remain unperformed.
 
