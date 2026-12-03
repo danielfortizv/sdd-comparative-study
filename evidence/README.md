@@ -17,6 +17,9 @@ evidence/
 The directory names are `Calculadora`, `Tetris`, `E-commerce`, and `Shift-Bank`; `Etapa 1` through `Etapa 4`; and `OpenSpec`, `Spec Kit`, `Tessl`, `Bmad Method`, and `Kiro`.
 
 Within each case directory, every stage folder also contains an Excel workbook at the same level as the tool folders, consolidating the raw metrics collected from all implementations for that stage. For the Calculator case, the original workbook is named `metrics_stage_X.xlsx`, where X is the stage number; its sheet names and textual values remain in Spanish, the original language. Its English translation is a separate copy named `metrics_stage_X_english.xlsx`.
+## SHIFT Alignment Workbooks
+
+[`shift_alignment_es.xlsx`](shift_alignment_es.xlsx) preserves the five evaluators' responses in Spanish, while [`shift_alignment_en.xlsx`](shift_alignment_en.xlsx) provides their English translation. Each workbook contains one worksheet for each of the 15 SHIFT principles and one table for each of the five SDD tools. Every table records the evaluator, the 0–3 alignment score and level, and the full justification. These workbooks preserve the individual assessments that underpin the synthesized comparison and provide a traceable evidence source for the alignment analysis.
 
 ## Evidence Categories
 

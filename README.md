@@ -24,7 +24,7 @@ This repository preserves the case implementations, shared seeds, tool artifacts
 | [`Tetris/`](Tetris/) | Tetris case implementations across Etapas 1-4. See the [case overview](Tetris/README.md). |
 | [`docs/`](docs/) | [Study methodology](docs/methodology.md), [evaluation criteria](docs/evaluation-criteria.md), and [reproducibility documentation](docs/reproducibility.md), including the shared change-control matrix. |
 | [`seeds/`](seeds/) | Shared seed inputs organized by development stage and case study; see the [seeds README](seeds/README.md). |
-| [`evidence/`](evidence/) | Prompt logs, screenshots, video recordings, and supporting metrics organized by case, stage, and tool; see the [evidence README](evidence/README.md). |
+| [`evidence/`](evidence/) | Prompt logs, screenshots, video recordings, and supporting metrics organized by case, stage, and tool, plus [SHIFT alignment workbooks in Spanish](evidence/shift_alignment_es.xlsx) and [English](evidence/shift_alignment_en.xlsx) with individual scores and justifications for all 15 principles; see the [evidence README](evidence/README.md). |
 | [`package.json`](package.json), [`package-lock.json`](package-lock.json) | Shared JavaScript dependencies and their lockfile. |
 
 Budget limitations prevented some case studies from completing planned BMad Method implementations at different stages. As a result, BMad Method is absent from some case-stage combinations. All four case directories contain implementations organized across Etapas 1-4; tool coverage varies by case and stage.
