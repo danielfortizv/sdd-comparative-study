@@ -13,7 +13,7 @@ The Banking System case represents a security-sensitive financial application. I
 
 ## Experimental evidence
 
-The [Shift Bank evidence index](../evidence/Shift-Bank/README.md) contains the stage workbooks,
+The [Shift Bank evidence index](../evidence/Shift-Bank/Etapa%204/_consolidado/README.md) contains the stage workbooks,
 source and migration manifests, historical sessions, test results, and functional validation.
 The [shared seeds](../seeds/) include the Stage 1 reference, the Stage 2 proposal, and the confirmed Stage 3 and Stage 4 common seeds.
 
